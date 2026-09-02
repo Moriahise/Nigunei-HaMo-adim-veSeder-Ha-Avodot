@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="he-IL">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שְׁנֵי שְׂעִירֵי עִזִּים · חׇכְמָה · מַקָּאם רַאסְט · Jom Kippur I-4 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#08080A;--deep:#0D0D10;--layer:#131316;--card:#0F0F12;
+  --parchment:#f2eee2;--parch-dim:#c8c2b0;
+  --ivory:#f4f0e4;--ivory-dim:#a8a290;
+  --silver:#c8ccd0;--silver-dim:#7a7e86;
+  --text:#a8a49c;
+  /* CHAG JOM KIPPUR — Lavan */
+  --chag:#F4F0E4;--chag-lt:#FFFDF6;--chag-dim:#8a8678;
+  --chag-bg:rgba(244,240,228,.06);--chag-bdr:rgba(244,240,228,.26);--chag-glow:rgba(244,240,228,.16);
+  /* SEKTIONS-NUANCE I — Boker */
+  --bok:#E0D8C0;--bok-lt:#F0E8D4;--bok-bg:rgba(224,216,192,.07);--bok-bdr:rgba(224,216,192,.28);--bok-glow:rgba(240,232,212,.18);
+  --lav:#F4F0E4;--tor:#CCD4D0;--neg:#B8B4A0;
+  /* MAQAM-AKZENT — Rast */
+  --acc:#C8A860;--acc-lt:#E0C88A;
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(244,240,228,.09) 0%,transparent 48%),radial-gradient(ellipse at 82% 28%,rgba(224,216,192,.07) 0%,transparent 42%),radial-gradient(ellipse at 12% 68%,rgba(200,168,96,.08) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(204,212,208,.05) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(13,13,16,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 8% 10%,rgba(244,240,228,.30) 0%,transparent 100%),radial-gradient(1px 1px at 48% 5%,rgba(224,216,192,.32) 0%,transparent 100%),radial-gradient(1px 1px at 82% 16%,rgba(240,232,212,.26) 0%,transparent 100%),radial-gradient(1px 1px at 25% 42%,rgba(224,200,138,.24) 0%,transparent 100%),radial-gradient(1px 1px at 68% 58%,rgba(244,240,228,.22) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 12% 75%,rgba(224,216,192,.28) 0%,transparent 100%),radial-gradient(1px 1px at 90% 78%,rgba(244,240,228,.24) 0%,transparent 100%),radial-gradient(1px 1px at 35% 88%,rgba(240,232,212,.20) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(8,8,10,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(244,240,228,.20);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(244,240,228,.16);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(244,240,228,.08);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--bok-lt);}
+.nav-sec a:hover{border-bottom-color:var(--bok);}
+.wrap{max-width:1080px;margin:0 auto;padding:68px 44px 140px;position:relative;z-index:1;}
+.page-header{text-align:center;margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(244,240,228,.16);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag-dim);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.28em;text-transform:uppercase;margin-bottom:22px;opacity:.75;}
+.sefer-letter{font-family:'Frank Ruhl Libre',serif;font-size:1.35em;color:var(--chag);font-weight:900;display:inline-block;margin-bottom:8px;text-shadow:0 0 30px var(--chag-glow);letter-spacing:.04em;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.6em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.05em;text-shadow:0 0 80px rgba(244,240,228,.26),0 0 140px rgba(244,240,228,.12);margin-bottom:8px;line-height:1.15;}
+.page-sub-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;color:var(--chag-lt);direction:rtl;letter-spacing:.08em;margin-bottom:10px;opacity:.78;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1em;color:var(--silver-dim);margin-bottom:24px;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.meta-box{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:30px 0 0;}
+.meta-item{font-family:'Cormorant Garamond',serif;font-size:.80em;padding:6px 14px;border-radius:12px;background:rgba(244,240,228,.07);color:var(--chag-lt);border:1px solid rgba(244,240,228,.20);letter-spacing:.05em;}
+.meta-item.warn{background:rgba(200,32,32,.10);color:#ff9a8a;border-color:rgba(200,32,32,.28);}
+.song-card{background:var(--layer);border-radius:10px;margin-bottom:40px;overflow:hidden;border:1px solid var(--bok-bdr);transition:border-color .3s,box-shadow .3s;}
+.song-card:hover{border-color:var(--bok);box-shadow:0 8px 32px rgba(0,0,0,.34),0 0 48px var(--bok-glow);}
+.card-top{display:flex;align-items:center;gap:20px;padding:18px 26px;background:rgba(0,0,0,.24);border-bottom:1px solid rgba(255,255,255,.06);}
+.card-num{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;font-weight:700;direction:rtl;display:flex;align-items:center;gap:10px;color:var(--parchment);}
+.card-sefira{font-size:2em;opacity:.30;font-weight:900;}
+.card-titles{flex:1;display:flex;flex-direction:column;gap:4px;}
+.card-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;font-weight:700;direction:rtl;letter-spacing:.04em;color:var(--bok-lt);}
+.card-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);}
+.card-priority{flex-shrink:0;}
+.priority-badge{font-size:.70em;padding:5px 12px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-weight:600;}
+.priority-badge.p-high{background:rgba(200,32,32,.15);color:#ff8080;border:1px solid rgba(200,32,32,.3);}
+.card-body{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid rgba(255,255,255,.05);}
+.col{padding:24px 22px;border-right:1px solid rgba(255,255,255,.05);}
+.col:last-child{border-right:none;}
+.col-head{font-family:'Frank Ruhl Libre',serif;font-size:.82em;font-weight:700;color:var(--parch-dim);letter-spacing:.06em;margin-bottom:12px;text-transform:uppercase;}
+.col-text{font-size:.93em;line-height:1.75;color:var(--text);}
+.col-text strong{color:var(--ivory-dim);font-weight:600;}
+.col-text em{color:var(--silver);font-style:italic;}
+.berachah-box{margin-top:14px;padding:14px 16px;background:rgba(0,0,0,.34);border-left:3px solid var(--chag-dim);border-radius:4px;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.66em;color:var(--chag-lt);letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px;opacity:.80;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;color:var(--parchment);direction:rtl;line-height:1.85;letter-spacing:.02em;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);margin-top:8px;line-height:1.6;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:rgba(224,216,192,.09);color:var(--bok-lt);border:1px solid rgba(224,216,192,.22);}
+.maqam-tag{font-family:'Cormorant Garamond',serif;font-size:.84em;padding:6px 14px;border-radius:12px;background:rgba(200,168,96,.12);color:var(--acc-lt);border:1px solid rgba(200,168,96,.28);display:inline-block;margin-top:10px;}
+.source-row{display:flex;gap:14px;padding:16px 26px;background:rgba(0,0,0,.20);align-items:flex-start;}
+.source-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:2px;color:var(--bok);}
+.source-row > div{flex:1;display:flex;flex-direction:column;gap:6px;}
+.source-he{font-family:'Frank Ruhl Libre',serif;font-size:.88em;direction:rtl;color:var(--parchment);line-height:1.6;}
+.source-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:var(--silver-dim);line-height:1.55;}
+.piyut-box{padding:16px 26px;display:flex;gap:14px;align-items:flex-start;background:rgba(224,216,192,.045);border-top:1px solid rgba(224,216,192,.10);}
+.piyut-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:4px;color:var(--bok);}
+.piyut-he{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;line-height:1.7;flex:1;color:var(--bok-lt);}
+.sec-div{display:flex;align-items:center;gap:26px;margin:76px 0 44px;padding:22px 30px;border-radius:8px;position:relative;overflow:hidden;color:var(--bok-lt);background:var(--bok-bg);border:1px solid var(--bok-bdr);}
+.sec-div::before{content:'';position:absolute;inset:0;opacity:.10;z-index:0;background:radial-gradient(ellipse at 20% 50%,currentColor 0%,transparent 60%);}
+.sec-num{font-family:'Frank Ruhl Libre',serif;font-size:3.2em;font-weight:900;opacity:.18;flex-shrink:0;z-index:1;}
+.sec-info{flex:1;display:flex;flex-direction:column;gap:6px;z-index:1;}
+.sec-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.55em;font-weight:700;direction:rtl;letter-spacing:.06em;}
+.sec-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;opacity:.70;line-height:1.5;}
+.info-box{background:rgba(224,216,192,.05);border:1px solid rgba(224,216,192,.22);border-left:4px solid var(--bok);border-radius:8px;padding:22px 26px;margin:32px 0;}
+.info-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:6px;}
+.info-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-bottom:12px;}
+.info-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.info-body strong{color:var(--ivory-dim);}
+.info-body em{color:var(--bok-lt);font-style:italic;}
+.section-block{margin-bottom:34px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--bok-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:rgba(224,216,192,.08);border:1px solid rgba(224,216,192,.20);border-radius:6px 6px 0 0;border-bottom:none;}
+.section-label-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:rgba(224,216,192,.08);border:1px solid rgba(224,216,192,.20);border-top:none;border-bottom:none;letter-spacing:.04em;}
+.perf-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.83em;color:rgba(200,204,208,.56);line-height:1.7;padding:12px 18px;background:rgba(0,0,0,.28);border-left:1px solid rgba(224,216,192,.20);border-right:1px solid rgba(224,216,192,.20);}
+.lyrics-block{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.22);border:1px solid rgba(224,216,192,.20);border-top:none;border-radius:0 0 6px 6px;}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(122,126,134,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.chazarah-box{background:rgba(244,240,228,.055);border:1px solid rgba(244,240,228,.24);border-radius:8px;padding:18px 22px;margin:30px 0;}
+.chazarah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.20em;text-transform:uppercase;color:var(--chag-lt);margin-bottom:10px;opacity:.85;}
+.chazarah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--ivory);line-height:1.95;text-shadow:0 0 30px var(--chag-glow);}
+.chazarah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-top:8px;}
+.tikkun-box{background:linear-gradient(135deg,rgba(224,216,192,.09),rgba(8,8,10,.88));border:2px solid rgba(224,216,192,.30);border-radius:10px;padding:26px 28px;margin:38px 0;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver);margin-bottom:10px;}
+.tikkun-src{font-family:'Frank Ruhl Libre',serif;font-size:.80em;direction:rtl;color:var(--parch-dim);margin-bottom:16px;line-height:1.7;}
+.tikkun-body{font-size:.95em;color:var(--text);line-height:1.88;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--bok-lt);font-style:italic;}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:38px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.suno-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:24px 28px;margin:38px 0;}
+.suno-title{font-family:'Cormorant Garamond',serif;font-size:.74em;letter-spacing:.20em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:14px;}
+.suno-field{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;color:var(--chag-lt);margin:18px 0 8px;opacity:.80;}
+.suno-body{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:rgba(200,204,208,.62);line-height:1.75;}
+.suno-lyr{font-family:'Cormorant Garamond',serif;font-size:.84em;color:rgba(200,204,208,.55);line-height:1.85;white-space:pre-wrap;}
+.closing-box{background:linear-gradient(135deg,rgba(244,240,228,.10),rgba(224,216,192,.07),rgba(8,8,10,.92));border:3px solid rgba(244,240,228,.30);padding:40px;margin-top:70px;margin-bottom:40px;text-align:center;border-radius:14px;}
+.closing-he{font-family:'Frank Ruhl Libre',serif;font-size:1.55em;font-weight:900;color:var(--ivory);direction:rtl;margin-bottom:18px;text-shadow:0 0 40px var(--chag-glow);line-height:1.6;}
+.closing-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02em;color:var(--silver);margin-bottom:22px;line-height:1.85;}
+.closing-stats{font-family:'Frank Ruhl Libre',serif;font-size:.92em;color:var(--text);direction:rtl;line-height:2.2;text-align:right;max-width:820px;margin:0 auto;}
+.closing-stats strong{color:var(--chag-lt);}
+.footer{margin-top:80px;padding:44px 0;border-top:1px solid rgba(244,240,228,.14);text-align:center;color:var(--silver-dim);}
+.footer-he{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;direction:rtl;color:var(--chag-lt);margin-bottom:20px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--parch-dim);margin-bottom:24px;letter-spacing:.04em;line-height:1.9;}
+.footer p{font-size:.90em;line-height:1.9;max-width:920px;margin:0 auto 18px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.25em;color:var(--chag-lt);direction:rtl;margin-top:24px;letter-spacing:.14em;text-shadow:0 0 30px var(--chag-glow);}
+@media(max-width:720px){
+  .card-body{grid-template-columns:1fr;}
+  .col{border-right:none;border-bottom:1px solid rgba(255,255,255,.05);}
+  .col:last-child{border-bottom:none;}
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(244,240,228,.08);}
+  .page-he{font-size:1.8em;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(122,126,134,.14);padding-top:14px;margin-top:10px;}
+  .closing-he{font-size:1.25em;}
+  .wrap{padding:48px 22px 100px;}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">יוֹם הַכִּפּוּרִים · ב׳</div>
+    <div class="nav-logo-sub">Sefer HaParashot · Chagei Beit HaMikdash · Karte I-4</div>
+  </div>
+  <div class="nav-sec"><a href="#karte">כַּרְטִיס I-4</a></div>
+  <div class="nav-sec"><a href="#piyut">הַפִּיּוּט</a></div>
+  <div class="nav-sec"><a href="#tikkun">מַעֲשֵׂה הַתִּקּוּן</a></div>
+  <div class="nav-sec"><a href="#bikoret">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#suno">Suno</a></div>
+</div>
+
+<div class="wrap">
+
+<div class="page-header">
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · יוֹם הַכִּפּוּרִים · שַׁעַר הַשַּׁחַר · כַּרְטִיס I-4</div>
+  <div class="sefer-letter">ב</div>
+  <div class="page-he">שְׁנֵי שְׂעִירֵי עִזִּים</div>
+  <div class="page-sub-he">חׇכְמָה · מַקָּאם רַאסְט · קׇרְבָּן וּבְרָכָה · הַגְרָלוֹת · קַלְפִּי · לְשׁוֹן שֶׁל זְהוֹרִית</div>
+  <div class="page-de">Chochma — Zwei gleiche Böcke, und ein Los entscheidet · der Blitz ohne Gewicht</div>
+  <p class="page-desc">
+    <strong>Zwei Tiere, die einander gleichen sollen, und ein Zettel aus einer Urne.</strong>
+    Der eine geht zum Mizbeach, der andere in die Wüste — und was sie voneinander unterscheidet,
+    kommt nicht aus ihnen. Die Mischna verlangt sogar, dass sie sich <em>gleichen</em>: in Aussehen,
+    in Höhe, im Preis, und dass sie am selben Tag erworben werden. Der ganze Unterschied ist eine
+    Handbewegung, die keine Wahl ist.
+    <br><br>
+    Dieses Einzellied ist in <strong>Text-Modus B</strong> gebaut: der Piyut wurde für diese Karte
+    neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar
+    <em>קׇרְבָּן ↔ בְּרָכָה</em>, und sie liegt hier eigentümlich: das Korban wird von niemandem
+    gewählt, und die Berachah wird von <em>allen</em> gesprochen — denn wenn der Kohen Gadol das Los
+    auflegt und den Namen nennt, antwortet die ganze Azarah <em>Baruch Schem kewod malchuto le'olam
+    wa'ed</em>. Kein Mensch entscheidet, und alle bekennen.
+    <br><br>
+    Die Chatimah schließt <strong>ohne Kadenz</strong>: Chochma gehört nicht zu den auflösenden
+    Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1.
+    Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.
+  </p>
+  <div class="meta-box">
+    <span class="meta-item">סְפִירָה · חׇכְמָה</span>
+    <span class="meta-item">מַקָּאם רַאסְט</span>
+    <span class="meta-item">~64 BPM</span>
+    <span class="meta-item">TEMPEL-AVODAH</span>
+    <span class="meta-item">Tikkun: ERSATZ</span>
+    <span class="meta-item warn">Kadenz: nicht erlaubt — offener Schluss</span>
+    <span class="meta-item">Text-Modus B → ab jetzt A</span>
+  </div>
+</div>
+
+<!-- ══ KARTE I-4 — DER GEPRÜFTE BESTAND AUS DEM FAHRPLAN ══ -->
+<div class="sec-div" id="karte">
+  <span class="sec-num">א</span>
+  <div class="sec-info">
+    <span class="sec-title-he">שַׁעַר הַשַּׁחַר וְהַוִּדּוּי — Tor des Morgens und des Bekenntnisses</span>
+    <span class="sec-sub">Sektion I · vier Einheiten · Tamid Schachar · Par Chatat des Kohen Gadol · der dreifache Widuj · Hagralot der beiden Böcke · Jesod → Gevurah → Binah → Chochma · Saba · Hijaz · Bayat · Rast · alles, was geschieht, bevor der Vorhang sich öffnet</span>
+  </div>
+</div>
+
+<div class="song-card">
+  <div class="card-top">
+    <div class="card-num"><span class="card-sefira">ד</span>חׇכְמָה</div>
+    <div class="card-titles">
+      <span class="card-title-he">שְׁנֵי שְׂעִירֵי עִזִּים — הַגְרָלוֹת</span>
+      <span class="card-title-de">Chochma — Zwei gleiche Böcke, und ein Los entscheidet · der Blitz ohne Gewicht</span>
+    </div>
+    <div class="card-priority"><span class="priority-badge p-high">Scheidung</span></div>
+  </div>
+  <div class="card-body">
+    <div class="col">
+      <div class="col-head">Die Halacha</div>
+      <p class="col-text">Vayikra 16:5, 7–10: zwei Ziegenböcke der Gemeinde werden vor den Eingang
+      des Ohel Mo'ed gestellt; über sie werden Lose geworfen — <em>goral echad LaAdonai wegoral
+      echad la'Azazel</em>. <strong>Mischna Yoma 6:1</strong> verlangt, dass beide in Aussehen,
+      Größe und Preis gleich sein sollen und am selben Tag gekauft. Die Lose lagen in einer
+      <em>Kalpi</em>; der Kohen Gadol griff mit beiden Händen zugleich hinein
+      (Yoma 3:9 · 4:1). Fiel das Los LaAdonai in die Rechte, rief der Segan:
+      <em>hagbah jemincha</em>. Der Talmud (Yoma 39a) überliefert, dass es in den vierzig Jahren
+      des Schim'on HaTzaddik stets in die rechte Hand fiel. Auf den Kopf des Bocks für Azazel wurde
+      ein karmesinroter Faden gebunden (Yoma 4:2), auf den Hals des Bocks für Adonai ein zweiter
+      Faden.
+      <br><br><strong>Präzisierung für dieses Lied:</strong> Mischna Yoma 6:1 setzt fort
+      <em>ואף על פי שאינן שוין, כשרין</em> — die Gleichheit ist Mitzwah lechatchilah, nicht
+      Gültigkeitsbedingung. Und der <em>Sifra</em> zu 16:8 verlangt dieselbe Gleichheit für die
+      beiden <em>Lose</em>: nicht eines groß und eines klein, nicht eines silbern und eines golden.
+      Der Piyut folgt beidem. Siehe Quellenprüfung.
+      <br><br><strong>Ergänzung (Achse Korban ↔ Berachah):</strong> Die Box trägt keinen
+      Segensspruch, sondern den <em>Wortlaut des Loses</em> — eine Formel aus dem Pasuk. Die
+      Berachah dieser Karte steht nicht in der Box, sondern im Piyut: nach dem Auflegen der Lose
+      nennt der Kohen Gadol den Namen, und die ganze Azarah antwortet
+      <em>בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד</em> (Mischna Yoma 4:1–2 · Sifra zu
+      Vayikra 16). Das ist die einzige Stelle des Fahrplans, an der ein Korban durch niemandes Wahl
+      bestimmt und von allen zugleich bekannt wird.</p>
+      <div class="berachah-box">
+        <div class="berachah-tag">נֻסַּח הַגּוֹרָל · Wortlaut des Loses (Vayikra 16:8)</div>
+        <div class="berachah-he">גּוֹרָל אֶחָד לַאדֹנָי וְגוֹרָל אֶחָד לַעֲזָאזֵל.</div>
+        <div class="berachah-de">Überlieferte Formel aus dem Pasuk, <em>keine Berachah</em> — die
+        Beschriftung sagt das ausdrücklich und wird nicht geändert. Für einzelne Korbanot ist keine
+        Kohanim-Berachah überliefert.</div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">Sephardische Praxis</div>
+      <p class="col-text"><strong>חׇכְמָה — הַהַכְרָעָה שֶׁאֵינָהּ שֶׁלִּי — Die Entscheidung, die nicht meine ist</strong><br>
+      Chochma ist der Blitz ohne Gewicht: eine Entscheidung, die fällt, bevor man sie denken kann.
+      Zwei identische Tiere, und was sie unterscheidet, kommt nicht aus ihnen. Ramak (Pardes
+      Rimonim, Scha'ar Erchei HaKinuyim) beschreibt Chochma als den Punkt vor der Ausbreitung — da,
+      wo noch nichts erklärt ist. Rashash (Sidur HaRashash, Kawanot Jom HaKippurim) sieht in der
+      Hagralot das Bild der Scheidung, die von oben geschieht und die der Mensch nur vollzieht.
+      Ramchal (Derech Hashem Teil 2, über die Haschgachah) hält fest: das Los ist im Judentum kein
+      Zufall, sondern die Form, in der die Entscheidung unbestreitbar wird.
+      <br><br><strong>Tikkun-Handlung:</strong> An Jom Kippur eine Entscheidung, die man seit
+      Monaten aufschiebt, an diesem Tag benennen — schriftlich, in einem Satz — und ein Datum
+      davorschreiben, bis wann sie fällt. Nicht die Entscheidung selbst, nur ihr Datum. Zwei
+      gleiche Möglichkeiten werden nicht dadurch verschieden, dass man länger wartet.</p>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">הַגְרָלָה</span><span class="mitzva-tag">קַלְפִּי</span>
+        <span class="mitzva-tag">לְשׁוֹן שֶׁל זְהוֹרִית</span><span class="mitzva-tag">חׇכְמָה</span>
+        <span class="mitzva-tag">שָׁוִין בְּמַרְאֶה</span>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">מַקָּאם — Maqam</div>
+      <p class="col-text"><strong>Maqam Rast</strong> — Chochma ist klar, offen, mittelgebahnt und
+      ohne Gewicht; Rast ist der Modus, der nichts dramatisiert. Für einen Moment, der in einer
+      Sekunde vorbei ist und den ganzen Tag bestimmt, wäre jede Steigerung falsch. Musikalisch:
+      zwei identische Phrasen, deren zweite an genau einer Note abweicht — mehr Unterschied gibt es
+      zwischen den beiden Böcken nicht.
+      <br><br><strong>Stellung im Fahrplan:</strong> davor I-3 (Bayat), danach II-1 (Saba) — kein
+      Maqam-Konflikt. Rast trägt an Jom Kippur außerdem III-1, IV-3 und IV-5; diese Karte ist die
+      erste davon und muss deshalb die schmalste bleiben. Sie ist zugleich die letzte Karte, bevor
+      der Vorhang sich öffnet: <em>alles, was danach kommt, ist bereits entschieden</em>. Wer sie
+      groß anlegt, nimmt der folgenden Sektion ihren Rang.</p>
+      <span class="maqam-tag">Rast · ~64 BPM · Zwei gleiche Phrasen, eine Note Differenz</span>
+    </div>
+  </div>
+  <div class="source-row">
+    <span class="source-tag">מָקוֹר</span>
+    <div>
+      <span class="source-he">וַיִּקְרָא ט״ז:ה׳, ז׳–י׳ · סִפְרָא אַחֲרֵי מוֹת עַל ט״ז:ח׳ · מִשְׁנָה יוֹמָא ג׳:ט׳ · ד׳:א׳–ב׳ · ו׳:א׳ · יוֹמָא ל״ט ע״א–ע״ב · ס״ב ע״ב · רמב״ם הלכות עֲבוֹדַת יוֹם הַכִּפּוּרִים ג׳:א׳–ג׳ · ה׳:י״ד · רמ״ק פרדס רמונים שער ערכי הכינויים · רשש סידור הרשש כונות יום הכיפורים · רמח״ל דֶּרֶךְ הַשֵּׁם ב׳ · אור החיים על וַיִּקְרָא ט״ז · שד״ל בְּפֵרוּשׁ עַל וַיִּקְרָא ט״ז</span>
+      <span class="source-de">Vayikra 16:5, 7–10 · Sifra Acharei Mot zu 16:8 · Mischna Yoma 3:9 ·
+      4:1–2 · 6:1 · Talmud Yoma 39a–b · 62b · Rambam Hilchot Avodat Jom HaKippurim 3:1–3 · 5:14 ·
+      Ramak Pardes Rimonim, Scha'ar Erchei HaKinuyim · Rashash Sidur HaRashash, Kawanot Jom
+      HaKippurim · Ramchal Derech Hashem Teil 2 · Or HaChaim auf Vayikra 16 · Shadal Pirusch zu
+      Vayikra 16</span>
+    </div>
+  </div>
+  <div class="piyut-box">
+    <span class="piyut-tag">פָּסוּק</span>
+    <span class="piyut-he">וַיִּקְרָא ט״ז:ח׳ — „וְנָתַן אַהֲרֹן עַל שְׁנֵי הַשְּׂעִירִם גֹּרָלוֹת, גּוֹרָל אֶחָד לַאדֹנָי וְגוֹרָל אֶחָד לַעֲזָאזֵל"</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">אַף הַגּוֹרָלוֹת שָׁוִים — וְלֹא רַק הַשְּׂעִירִים</div>
+  <div class="info-title-de">Warum auch die beiden Zettel einander gleichen müssen — und warum die Kalpi nur zwei Hände fasst</div>
+  <div class="info-body">
+    Die Gleichheit der beiden Böcke ist bekannt: <em>שָׁוִין בְּמַרְאֶה וּבְקוֹמָה וּבְדָמִים
+    וּבִלְקִיחָתָן כְּאֶחָד</em> (Mischna Yoma 6:1). Weniger bekannt ist, dass der <strong>Sifra</strong>
+    zu Vayikra 16:8 dieselbe Forderung an die <em>Lose</em> stellt: nicht eines groß und eines
+    klein, nicht eines aus Silber und eines aus Gold, nicht eines aus Marmor und eines aus Buchsbaum.
+    Die Gleichheit hört also nicht bei den Tieren auf — sie geht bis in das Werkzeug hinein, mit
+    dem geschieden wird.
+    <br><br>
+    Dazu kommt eine Bauvorschrift, die dieselbe Aussage trägt: die Kalpi
+    <strong>fasst nur zwei Hände</strong> — <em>כִּי הֵיכִי דְּלָא לִיכַוֵּין וְלִישְׁקוֹל</em>,
+    damit er nicht zielen und greifen kann (Yoma 39a). Der Behälter ist so gebaut, dass Auswahl
+    unmöglich wird. Das ist die halachische Form dessen, was die Karte Chochma nennt: eine
+    Entscheidung, die fällt, bevor jemand sie denken kann.
+    <br><br>
+    <strong>Die Grenze der Karte.</strong> Mischna Yoma 6:1 setzt fort:
+    <em>וְאַף עַל פִּי שֶׁאֵינָן שָׁוִין, כְּשֵׁרִין</em> — auch wenn sie einander nicht gleichen,
+    ist es gültig. Die Gleichheit ist Mitzwah, nicht Bedingung. Der Piyut darf daraus also keine
+    metaphysische Notwendigkeit machen; er sagt, was vorgeschrieben ist, und nicht mehr. Ebenso
+    gilt: <strong>keine Dramatisierung.</strong> Der Original-Prompt verlangt zwei identische
+    Phrasen, deren zweite an genau einer Note abweicht. Die beiden Böcke sind gleich, der ganze
+    Unterschied ist ein Zettel — und das muss der Piyut aushalten, ohne es zu deuten.
+  </div>
+</div>
+
+<!-- ══ DER PIYUT — SIEBEN ABSCHNITTE ══ -->
+<div class="sec-div" id="piyut">
+  <span class="sec-num">ב</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הַפִּיּוּט — קׇרְבָּן וּבְרָכָה</span>
+    <span class="sec-sub">Sieben Abschnitte nach Teil D · Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah · Maqam Rast · ~64 BPM · ohne Kadenz</span>
+  </div>
+</div>
+
+<div class="chazarah-box">
+  <div class="chazarah-tag">חֲזָרָה · Die wiederkehrende Zeile — nach Abschnitt II, IV und VI</div>
+  <div class="chazarah-he">שְׁנַיִם שָׁוִים נִצְּבוּ, וְאֶחָד עָלָה — קׇרְבָּן שֶׁלֹּא בָּחַר בּוֹ אִישׁ, וּבְרָכָה שֶׁעָנוּ כֻּלָּם.</div>
+  <div class="chazarah-de">Zwei Gleiche standen da, und über einen stieg das Los auf — ein Korban, das kein Mensch gewählt hat, und eine Berachah, die alle geantwortet haben.</div>
+  <div class="berachah-de" style="margin-top:12px;">Diese Zeile ist kein achter Abschnitt. Sie ist
+  die dritte Zeile der Petichah und wird als <em>Chazarah</em> dreimal wiederaufgenommen — nach
+  <em>Ma'aseh</em>, nach <em>Penim</em>, nach <em>Tikkun</em>. Das Verb <em>עָלָה</em> ist der
+  technische Ausdruck der Mischna (<em>שֶׁעָלָה עָלָיו הַגּוֹרָל</em>) und darf nicht gegen ein
+  aktives Verb getauscht werden: niemand legt das Los auf einen Bock, es <em>steigt auf</em> ihn.
+  Alle drei Durchgänge exakt gleich laut und exakt gleich schnell — dieses Lied kennt keine
+  Steigerung, weil sein Gegenstand eine Sekunde ist. Auf <em>כֻּלָּם</em> jedes Mal derselbe Ton,
+  ohne Verzierung.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">א · פְּתִיחָה — Petichah · Anruf des Tages</div>
+  <div class="section-label-de">[OPENING — Maqam Rast, solo male voice, moderate flowing pace, rubato, no dramatisation — between the first confession and the second, two goats stand at the entrance of the Tent and nothing distinguishes them]</div>
+  <div class="perf-note">Stimme allein, Rast-Grundton, ohne Anlauf — nach dem Bayat von I-3 muss der
+  Modenwechsel hörbar sein, aber er wird nicht angekündigt. Zeile 1 nennt die Stellung im Seder und
+  wird beiläufig gesungen: <em>zwischen Widuj und Widuj</em> ist eine Zeitangabe, keine Spannung.
+  Zeile 2 ist die Voraussetzung der ganzen Karte und bleibt tonlos gleichmäßig. Die dritte Zeile ist
+  die Chazarah, hier zum ersten Mal exponiert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">בֵּין וִדּוּי לְוִדּוּי, לִפְנֵי פֶּתַח אֹהֶל מוֹעֵד,</span>
+      <span class="line">עוֹמְדִים שְׁנֵי שְׂעִירִים, וְאֵין הֶבְדֵּל בֵּינֵיהֶם.</span>
+      <span class="line">שְׁנַיִם שָׁוִים נִצְּבוּ, וְאֶחָד עָלָה — קׇרְבָּן שֶׁלֹּא בָּחַר בּוֹ אִישׁ, וּבְרָכָה שֶׁעָנוּ כֻּלָּם.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Zwischen Widuj und Widuj, vor dem Eingang des Ohel Mo'ed,</span>
+      <span class="line">stehen zwei Böcke, und es ist kein Unterschied zwischen ihnen.</span>
+      <span class="line">Zwei Gleiche standen da, und über einen stieg das Los auf — ein Korban, das kein Mensch gewählt hat, und eine Berachah, die alle geantwortet haben.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht</div>
+  <div class="section-label-de">[VERSE I — Mischna Yoma 3:9 · 4:1–2 — he puts both hands into the urn at once and raises two lots, one for Adonai and one for Azazel; the Segan says: my master High Priest, raise your right hand; he places them on the two heads and binds the crimson thread, plainly narrated, no dramatisation]</div>
+  <div class="perf-note">Vier Zeilen, vier Handgriffe, gleiche Länge. Der Ruf des Segan in Zeile 3
+  wird <strong>nicht</strong> als Ausruf gesungen — er ist eine Dienstanweisung an einen Mann, der
+  gerade beide Hände in einer Urne hat. Kein Melisma auf <em>יְמִינְךָ</em>. Zeile 4 nennt die
+  beiden Fäden nebeneinander und macht keinen Unterschied in der Betonung: der rote Faden ist ein
+  Kennzeichen, kein Vorzeichen. Danach die Chazarah, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">הִכְנִיס שְׁתֵּי יָדָיו כְּאַחַת לְתוֹךְ הַקַּלְפִּי,</span>
+      <span class="line">וְהֶעֱלָה שְׁנֵי גוֹרָלוֹת — אֶחָד לַאדֹנָי וְאֶחָד לַעֲזָאזֵל,</span>
+      <span class="line">וְאָמַר הַסְּגָן: אִישִׁי כֹּהֵן גָּדוֹל, הַגְבַּהּ יְמִינְךָ,</span>
+      <span class="line">וְנָתַן אוֹתָם עַל שְׁנֵי הָרָאשִׁים, וְקָשַׁר לָשׁוֹן שֶׁל זְהוֹרִית.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Er führte beide Hände zugleich in die Kalpi,</span>
+      <span class="line">und hob zwei Lose heraus — eines für Adonai und eines für Azazel,</span>
+      <span class="line">und der Segan sagte: mein Herr Kohen Gadol, hebe deine Rechte,</span>
+      <span class="line">und er legte sie auf die beiden Köpfe und band den karmesinroten Faden.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten</div>
+  <div class="section-label-de">[VERSE II — Mischna Yoma 6:1 · Sifra on Vayikra 16:8 · Yoma 39a — equal in appearance, in height, in price, bought on the same day; and the two lots equal as well; and the urn holds only two hands, so that he cannot aim and take, evenly counted]</div>
+  <div class="perf-note">Streng gleichmäßig, jede Angabe ein Ton, keine Verzierung — hier wird
+  aufgezählt, was gleich sein soll, und die Aufzählung selbst muss gleich klingen. <strong>Zeile 3
+  und 4 gehören zusammen und dürfen nicht getrennt werden</strong>: die Bauform der Kalpi ist die
+  Begründung, nicht eine Zusatzangabe. Auf <em>וְיִטֹּל</em> kein Nachdruck; der Satz endet
+  nüchtern. Kein Ritardando am Strophenende.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">שָׁוִין בְּמַרְאֶה וּבְקוֹמָה וּבְדָמִים, וּלְקוּחִים כְּאֶחָד,</span>
+      <span class="line">וְאַף שְׁנֵי הַגּוֹרָלוֹת שָׁוִים — לֹא זֶה גָּדוֹל וְזֶה קָטָן,</span>
+      <span class="line">וְהַקַּלְפִּי אֵינָהּ מַחֲזִיקָה אֶלָּא שְׁתֵּי יָדַיִם,</span>
+      <span class="line">כְּדֵי שֶׁלֹּא יְכַוֵּן וְיִטֹּל.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Gleich in Aussehen, in Höhe und im Preis, und am selben Tag erworben,</span>
+      <span class="line">und auch die beiden Lose gleich — nicht eines groß und eines klein,</span>
+      <span class="line">und die Kalpi fasst nicht mehr als zwei Hände,</span>
+      <span class="line">damit er nicht zielen und greifen kann.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ד · פְּנִים — Penim · was innen geschieht und niemand sieht</div>
+  <div class="section-label-de">[VERSE III — Ramak on Chochma · Ramchal Derech Hashem II on providence — no one sees what is decided in that instant; neither the hand chose nor the eye, and the difference between the two is not in them, very quiet]</div>
+  <div class="perf-note">Die leiseste Passage des Stücks — hier verlässt der Text die sichtbare
+  Handlung, obwohl die Handlung selbst nur eine Sekunde gedauert hat. Zeile 2 ohne Emphase auf den
+  Verneinungen: <em>nicht die Hand, nicht das Auge</em> ist eine Feststellung, keine Abwehr.
+  Zeile 4 ist der Kern der Karte und wird am schlichtesten von allen gesungen; wer <em>מִלְמַעְלָה</em>
+  hervorhebt, hat aus einem Zettel ein Wunder gemacht. Danach die Chazarah.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וְאֵין רוֹאֶה מָה נִגְזַר בְּאוֹתוֹ רֶגַע,</span>
+      <span class="line">כִּי לֹא הַיָּד בָּחֲרָה וְלֹא הָעַיִן,</span>
+      <span class="line">וְהַהֶבְדֵּל בֵּין הַשְּׁנַיִם אֵינֶנּוּ בָּהֶם —</span>
+      <span class="line">פֶּתֶק אֶחָד, וְהוּא בָּא מִלְמַעְלָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und keiner sieht, was in jenem Augenblick entschieden wird,</span>
+      <span class="line">denn nicht die Hand hat gewählt und nicht das Auge,</span>
+      <span class="line">und der Unterschied zwischen den beiden ist nicht in ihnen —</span>
+      <span class="line">ein Zettel, und er kommt von oben.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ה · חֶסְרוֹן — Chesron · was heute fehlt</div>
+  <div class="section-label-de">[VERSE IV — no urn, no lot, no two goats, no Segan to say raise your right hand; and our own decisions are pushed from year to year, as if postponement were a decision, spoken more than sung]</div>
+  <div class="perf-note">Die ersten beiden Zeilen im Sprechton, fast ohne Melodie — die Aufzählung
+  wird festgestellt, nicht beklagt. <strong>Zeile 3 ist der Umschlag der Karte</strong>: sie
+  verlässt den Mikdasch und benennt das Fehlen im Hörer selbst, und sie ist der einzige Ort des
+  Stücks, an dem der Sänger von sich spricht. Ohne Selbstmitleid. Auf <em>הַכְרָעָה</em> in Zeile 4
+  ein kurzer Liegeton, der nicht aufgelöst wird.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">אֵין קַלְפִּי וְאֵין גּוֹרָל וְאֵין שְׁנֵי שְׂעִירִים,</span>
+      <span class="line">וְאֵין סְגָן שֶׁיֹּאמַר הַגְבַּהּ יְמִינְךָ.</span>
+      <span class="line">וְהַהַכְרָעוֹת שֶׁלָּנוּ נִדְחוֹת מִשָּׁנָה לְשָׁנָה,</span>
+      <span class="line">כְּאִלּוּ הַדְּחִיָּה הִיא הַכְרָעָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Keine Kalpi und kein Los und keine zwei Böcke,</span>
+      <span class="line">und kein Segan, der sagt: hebe deine Rechte.</span>
+      <span class="line">Und unsere Entscheidungen werden von Jahr zu Jahr verschoben,</span>
+      <span class="line">als wäre der Aufschub eine Entscheidung.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ו · תִּקּוּן — Tikkun · was an seine Stelle tritt</div>
+  <div class="section-label-de">[VERSE V — the Tikkun of this card — write down today, in one sentence, what you keep postponing, and put a date in front of it; not the answer, only the date; two equal possibilities do not become different by waiting longer]</div>
+  <div class="perf-note">Etwas fester als die vorangehende Strophe, aber nicht lauter — der Tikkun
+  dieser Karte ist eine Schreibbewegung, keine Erhebung. Zeile 3 trägt die eigentliche Anweisung
+  und muss klar artikuliert werden: <em>nicht die Antwort, sondern das Datum</em>. Zeile 4 wieder
+  ganz nüchtern; sie ist ein Satz über die Zeit, kein Vorwurf. Danach die Chazarah zum dritten und
+  letzten Mal, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">עַל כֵּן נִכְתֹּב הַיּוֹם מִשְׁפָּט אֶחָד עַל הַנְּיָר:</span>
+      <span class="line">מַה שֶּׁאֲנִי דּוֹחֶה, וְעַד מָתַי,</span>
+      <span class="line">לֹא אֶת הַתְּשׁוּבָה — אֶלָּא אֶת הַתַּאֲרִיךְ,</span>
+      <span class="line">כִּי שְׁנַיִם שָׁוִים לֹא יִשְׁתַּנּוּ בְּאֹרֶךְ הַהַמְתָּנָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Darum schreiben wir heute einen einzigen Satz auf das Papier:</span>
+      <span class="line">was ich aufschiebe, und bis wann,</span>
+      <span class="line">nicht die Antwort — sondern das Datum,</span>
+      <span class="line">denn zwei Gleiche werden durch längeres Warten nicht verschieden.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz</div>
+  <div class="section-label-de">[CLOSING — no cadence, no target tone — the lot came up and no sound was heard, and all answered Baruch Schem; Chochma does not explain, it divides, unresolved]</div>
+  <div class="perf-note">Zeile 1 sehr knapp: das Entscheidende hat kein Geräusch. Zeile 2 ist die
+  Berachah dieser Karte und wird im sephardischen Duktus der Azarah-Antwort angesetzt, nicht als
+  Zitat markiert — <strong>aber ohne Anschwellen</strong>: es antworten alle, und trotzdem bleibt
+  es leise. Zeile 3 ist die Anweisung an den Sänger: Chochma erklärt nicht, sie scheidet.
+  <strong>Die Auflösung ist verboten.</strong> Der letzte Ton auf <em>הַהַגְרָלָה</em> wird
+  gehalten, bis der Atem endet, und <em>nicht</em> zur Finalis geführt; danach Stille, mindestens
+  vier Sekunden, ohne Ritardando davor. Unmittelbar danach beginnt II-1 in Saba — der Wechsel wird
+  nicht vorbereitet.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">עָלָה הַגּוֹרָל, וְלֹא נִשְׁמַע קוֹל,</span>
+      <span class="line">וְעָנוּ כֻּלָּם: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד.</span>
+      <span class="line">חׇכְמָה אֵינָהּ מְפָרֶשֶׁת — הִיא מַבְדִּילָה,</span>
+      <span class="line">וְהַבְּרָכָה נִשְׁאֶרֶת פְּתוּחָה — עַד שֶׁתָּשׁוּב הַהַגְרָלָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Das Los stieg auf, und kein Laut wurde gehört,</span>
+      <span class="line">und alle antworteten: Gesegnet sei der Name der Herrlichkeit seines Königtums in Ewigkeit.</span>
+      <span class="line">Chochma erklärt nicht — sie scheidet,</span>
+      <span class="line">und die Berachah bleibt offen — bis die Hagralot zurückkehrt.</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══ TIKKUN ══ -->
+<div class="sec-div" id="tikkun">
+  <span class="sec-num">ג</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מַעֲשֵׂה הַתִּקּוּן — Tikkun-Status: ERSATZ</span>
+    <span class="sec-sub">Was heute an die Stelle der Hagralot tritt · ausführbar, mit Verb und Objekt</span>
+  </div>
+</div>
+
+<div class="tikkun-box">
+  <div class="tikkun-title-he">מַעֲשֵׂה הַתִּקּוּן ד — לִכְתֹּב בְּיוֹם הַכִּפּוּרִים הַכְרָעָה אַחַת נִדְחֵית, וּלְקָבֹּעַ לָהּ תַּאֲרִיךְ</div>
+  <div class="tikkun-title-de">Tikkun IV — An Jom Kippur eine seit Monaten aufgeschobene Entscheidung schriftlich in einem Satz benennen und ein Datum davorschreiben, bis wann sie fällt</div>
+  <div class="tikkun-src">וַיִּקְרָא ט״ז:ז׳–י׳ · מִשְׁנָה יוֹמָא ג׳:ט׳ · ד׳:א׳ · ו׳:א׳ · יוֹמָא ל״ט ע״א · סִפְרָא אַחֲרֵי מוֹת · רמב״ם הלכות עֲבוֹדַת יוֹם הַכִּפּוּרִים ג׳:א׳–ג׳ · רמח״ל דֶּרֶךְ הַשֵּׁם ב׳ · רמ״ק פרדס רמונים שער ערכי הכינויים</div>
+  <div class="tikkun-body">
+    <strong>Warum Ersatz:</strong> Alle fünfzehn Karten des Jom-Kippur-Fahrplans tragen den Status
+    <em>Ersatz</em> — es gibt an diesem Tag keine Avodah, die heute noch im Vollzug stünde. Für
+    diese Karte heißt das: keine Kalpi, kein Los, keine zwei Böcke, kein Segan. Der Piyut sagt das
+    im Abschnitt <em>חֶסְרוֹן</em> ausdrücklich.
+    <br><br>
+    <strong>Die Handlung, in drei Schritten:</strong>
+    <br>
+    <strong>1 · Benennen.</strong> An Jom Kippur eine Entscheidung, die man seit Monaten
+    aufschiebt, in <em>einem</em> Satz aufschreiben. Nicht mehrere, nicht eine Liste — eine. Der
+    Satz beschreibt die Sache, nicht ihre Lösung.
+    <br>
+    <strong>2 · Ein Datum davorschreiben.</strong> Nicht die Entscheidung selbst wird heute
+    getroffen, sondern der Tag, bis zu dem sie fällt. Das ist der ganze Tikkun, und er ist absichtlich
+    klein: die Hagralot war eine Handbewegung, die eine Sekunde dauerte und den ganzen Tag bestimmte.
+    <br>
+    <strong>3 · Das Aufheben stehen lassen.</strong> Zwei gleiche Möglichkeiten werden nicht dadurch
+    verschieden, dass man länger wartet. Das ist keine fromme Mahnung, sondern die Bauform der
+    Kalpi: sie fasst nur zwei Hände, damit niemand zielen kann (Yoma 39a). Wer wartet, bis eine
+    Möglichkeit besser <em>aussieht</em>, wartet auf etwas, das die Halachah gerade ausgeschlossen
+    hat.
+    <br><br>
+    <strong>Was der Tikkun nicht ist:</strong> keine Nachbildung des Losverfahrens. Es wird nichts
+    gezogen, nichts geworfen und nichts dem Zufall überlassen — die Karte handelt vom Gegenteil.
+    Es sind zwei nüchterne Handlungen: einen Satz schreiben und ein Datum davorsetzen.
+  </div>
+</div>
+
+<!-- ══ QUELLENPRÜFUNG ══ -->
+<div class="sec-div" id="bikoret">
+  <span class="sec-num">ד</span>
+  <div class="sec-info">
+    <span class="sec-title-he">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung</span>
+    <span class="sec-sub">Der Jom-Kippur-Fahrplan trägt bereits eine crit-box; diese Prüfung ergänzt sie um die Stellen dieser einen Karte</span>
+  </div>
+</div>
+
+<div class="crit-box">
+  <div class="crit-title">כׇּל מָקוֹר נִבְדַּק לְחוּד</div>
+  <div class="crit-title-de">Jede genannte Stelle einzeln geprüft. Was nicht verifizierbar war, ist als solches ausgewiesen — nicht weggelassen und nicht stillschweigend übernommen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft</span><strong>Mischna Yoma 6:1 · Talmud Yoma 62b.</strong>
+  Wortlaut: <em>שְׁנֵי שְׂעִירֵי יוֹם הַכִּפּוּרִים, מִצְוָתָן שֶׁיִּהְיוּ שְׁנֵיהֶן שָׁוִין
+  בְּמַרְאֶה וּבְקוֹמָה וּבְדָמִים וּבִלְקִיחָתָן כְּאֶחָד</em>. Die Gemara leitet es aus dem
+  dreimaligen <em>שְׁנֵי שְׂעִירִים</em> in Vayikra 16:5, 7 und 8 her — je einmal für Aussehen,
+  Höhe und Preis. Damit trägt <strong>16:5 tatsächlich zwei Angaben</strong>, wie der Sonderfall der
+  Vorlage sagt: die Beschaffung der beiden Böcke und, über die Derascha, ihre Gleichheit. Die
+  Vorlage nennt <em>Yoma 62a–b</em>; belegt ist der Text auf <strong>62b</strong>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">präzisiert</span><strong>Die Gleichheit ist Mitzwah, nicht Bedingung.</strong>
+  Dieselbe Mischna setzt fort: <em>וְאַף עַל פִּי שֶׁאֵינָן שָׁוִין, כְּשֵׁרִין</em>. Der
+  Kartenbestand sagt „sollen gleich sein" und ist damit richtig; wer daraus eine
+  Gültigkeitsbedingung macht, überzieht. Der Piyut formuliert entsprechend
+  <em>שָׁוִין בְּמַרְאֶה וּבְקוֹמָה וּבְדָמִים</em> als Vorschrift und nicht als Wesensaussage,
+  und die info-box benennt die Grenze ausdrücklich.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">ergänzt</span><strong>Sifra (Torat Kohanim), Acharei Mot zu Vayikra 16:8 — auch die Lose müssen gleich sein.</strong>
+  <em>אִם כֵּן לָמָּה נֶאֱמַר גּוֹרָלוֹת? שֶׁיִּהְיוּ שָׁוִים — שֶׁלֹּא יַעֲשֶׂה גּוֹרָל אֶחָד
+  גָּדוֹל וְגוֹרָל אֶחָד קָטָן, אֶחָד שֶׁל כֶּסֶף וְאֶחָד שֶׁל זָהָב</em>. Diese Stelle stand nicht
+  im Kartenbestand und ist der stärkste Beleg für die Aussage der Karte: die Gleichheit reicht bis
+  in das Werkzeug hinein. Sie trägt Zeile 2 des Abschnitts <em>מִדָּה</em> und die info-box.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">ergänzt</span><strong>Yoma 39a — die Bauform der Kalpi.</strong>
+  Rawina: die Urne fasst nur zwei Hände, <em>כִּי הֵיכִי דְּלָא לִיכַוֵּין וְלִישְׁקוֹל</em> —
+  damit er nicht zielen und greifen kann. Ebenfalls neu gegenüber dem Kartenbestand und die
+  halachische Form dessen, was die Karte theologisch behauptet. Trägt die Zeilen 3–4 des Abschnitts
+  <em>מִדָּה</em> und den dritten Schritt des Tikkun.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft</span><strong>Mischna Yoma 4:1 · Yoma 39a — „hagbah jemincha" und die vierzig Jahre.</strong>
+  Der Ruf des Segan ist wörtlich <em>אִישִׁי כֹּהֵן גָּדוֹל, הַגְבַּהּ יְמִינְךָ</em>; fiel das
+  Los in die Linke, sprach ihn der Rosch Beit Aw. Und: <em>אַרְבָּעִים שָׁנָה שֶׁשִּׁמֵּשׁ שִׁמְעוֹן
+  הַצַּדִּיק הָיָה גּוֹרָל עוֹלֶה בְּיָמִין</em>, danach mal rechts, mal links. Die Karte gibt
+  beides richtig wieder. Der Piyut nennt den Ruf, aber <strong>nicht</strong> die vierzig Jahre —
+  das wäre ein Vorzeichen, und diese Karte kennt keine.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">ergänzt — die Berachah-Seite der Achse</span><strong>Mischna Yoma 4:1–2 · Sifra Acharei Mot.</strong>
+  Nach dem Auflegen der Lose spricht der Kohen Gadol <em>לַאֲדֹנָי חַטָּאת</em> unter Nennung des
+  Schem HaMeforasch, und die ganze Azarah antwortet
+  <em>בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד</em> — dieselbe Antwort wie beim Widuj.
+  Diese Berachah stand nicht im Kartenbestand; sie ist der Grund, warum die Chazarah dieses Liedes
+  von einer Berachah sprechen kann, die <em>alle</em> geantwortet haben, obwohl die Box selbst nur
+  eine Formel trägt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Regel bestätigt</span><strong>Die Berachah-Box trägt keine Berachah.</strong>
+  <em>גּוֹרָל אֶחָד לַאדֹנָי וְגוֹרָל אֶחָד לַעֲזָאזֵל</em> (Vayikra 16:8) ist eine überlieferte
+  Formel, kein Segensspruch. Die Beschriftung sagt das und wurde nicht zu „Berachah" geändert. Der
+  Gottesname erscheint in Box, Karte und Piyut ausschließlich als אֲדֹנָי; die Mischna-Ausnahme
+  הַשֵּׁם gilt für den Widuj-Wortlaut (Yoma 3:8, 4:2, 6:2) und wird hier nicht in Anspruch genommen,
+  weil der Piyut den Namen nicht zitiert, sondern die <em>Antwort</em> der Azarah.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft</span><strong>Der Faden von Zehorit — Mischna Yoma 4:2.</strong>
+  Er wurde auf den Kopf des Bocks für Azazel gebunden und dieser dem Ort seiner Entsendung
+  gegenübergestellt, der zu schlachtende dem Ort seiner Schechitah. „Auf den Hals" ist die übliche
+  Auslegung von <em>כְּנֶגֶד בֵּית שְׁחִיטָתוֹ</em> und im Kartenbestand als solche stehengeblieben;
+  der Piyut nennt den Faden nur einmal und ohne Ortsangabe, um die Deutung nicht zur Quelle zu
+  machen. <em>Nicht verwendet:</em> das Weißwerden des Fadens (Yoma 39a) — das gehört zu Karte II-3
+  und ist hier ein Vorzeichen, das die Karte nicht trägt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Werk korrigiert</span><strong>Rashash — „Nahar Shalom, Drusch Jom HaKippurim".</strong>
+  Ein eigens so betitelter Drusch konnte nicht bestätigt werden — dieselbe Lage wie bei „Drusch
+  HaTamid" in Karte I-1 und bei den entsprechenden Angaben der Rosch-Haschana-Karten. Der Sidur
+  HaRashash mit Kawanot zu Jom Kippur ist dagegen unstrittig; die Quellenzeile führt ihn jetzt so.
+  <em>Warnung für spätere Nachprüfungen:</em> die Randglosse „רש״ש" auf Talmudseiten stammt von
+  R. Schmuel Straschun aus Wilna und nicht vom Rashash des Sidur.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">nicht auffindbar</span><strong>Or HaChaim auf Vayikra 16:8.</strong>
+  In Vayikra 16 ließ sich ein Or-HaChaim-Kommentar zu Vers 26 nachweisen (zu <em>עזאזל</em>), zu
+  Vers 8 nicht. Dieselbe Lage wie bei den Karten I-2, I-3 und III-3 des Rosch-Haschana-Fahrplans, wo
+  die jeweils genannten Or-HaChaim-Verse ebenfalls nicht auffindbar waren. Die Versangabe ist aus
+  der Quellenzeile entfernt, Werk und Perek bleiben stehen. Die inhaltliche Aussage der Karte
+  braucht ihn nicht: sie ruht auf Sifra, Mischna Yoma 6:1 und Yoma 39a.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Werk gesichert, Eintrag nicht verifiziert</span><strong>Ramak, Pardes Rimonim — Scha'ar Erchei HaKinuyim.</strong>
+  Dieser Scha'ar existiert; er ist das alphabetische Begriffs-Lexikon des Pardes. Ob dort der
+  Eintrag steht, den die Karte ihm zuschreibt — Chochma als Punkt vor der Ausbreitung —, wurde nicht
+  verifiziert. Die Zuordnung bleibt im Kartenbestand, wird aber im Piyut nicht als Beleg verwendet.
+  Gleiches gilt für <strong>Ramchal, Derech Hashem Teil 2</strong>: Teil 2 behandelt tatsächlich die
+  Haschgachah, der genaue Wortlaut wurde nicht gegengelesen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">aus dem Fahrplan übernommen, Wortlaut nicht gegengelesen</span><strong>Rambam Hilchot Avodat Jom HaKippurim 3:1–3 und 5:14 · Shadal zu Vayikra 16:8 · Mischna Yoma 3:9.</strong>
+  Alle als Werk und Stelle plausibel und im geprüften Bestand der Karte enthalten; der genaue
+  Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Shadals Tora-Pirusch
+  existiert; die Stelle zu 16:8 wurde nicht einzeln geprüft und ist ohne Versangabe geführt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Abgrenzung geprüft</span><strong>Was in diesem Lied nicht vorkommt.</strong>
+  Kein Hallel (Arachin 10b) · kein Lulav, kein Etrog, keine Sukkah · keine Nisuch HaMayim · keine
+  Hakafot · kein Schofar. <strong>Das Seil am Fuß des Kohen Gadol</strong> wird nicht verwendet,
+  auch nicht als Bild. Die Karte bleibt außerdem <em>vor</em> dem Vorhang: was mit den beiden Böcken
+  danach geschieht, gehört zu II-2 und II-3 und wird hier nicht vorweggenommen — die Hagralot hat
+  ihre eigene Karte, weil sie im Seder zwischen Widuj I und Widuj II steht.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Regelkonformität</span><strong>Verbotsliste = 0 Treffer.</strong>
+  Tetragramm ausschließlich als אֲדֹנָי · Maschiach ben David only, keine der ausgeschlossenen
+  Bezeichnungen kommt vor · keine Hörer-Tarchischim · <strong>die Box trägt eine belegte Formel</strong>,
+  ausdrücklich nicht als Berachah beschriftet · keine BPM-Zahl im Suno-Style-Feld, nur
+  Rubato-Formulierungen · <strong>vier</strong> Schluss-Tags, wie für Jom Kippur vorgeschrieben ·
+  Instrumentierung <em>solo male voice</em>, nicht auf Oud, Nay oder Kanun umgestellt ·
+  Chochma → Rast, Adjazenz gewahrt (Nachbarn Bayat und Saba) · <strong>keine Kadenz</strong>, weil
+  Chochma nicht zu den auflösenden Sefirot gehört · Tempel-Avodah und Nach-Tempel-Brauch getrennt
+  ausgewiesen · keine Dramatisierung, wie der Original-Prompt verlangt.</div>
+</div>
+
+<!-- ══ SUNO ══ -->
+<div class="sec-div" id="suno">
+  <span class="sec-num">ה</span>
+  <div class="sec-info">
+    <span class="sec-title-he">סוּנוֹ — Suno-Prompt</span>
+    <span class="sec-sub">Style-Feld wortgleich aus dem Fahrplan · Lyrics-Feld in lateinischer Umschrift · solo male voice, vier Schluss-Tags, keine BPM-Zahl</span>
+  </div>
+</div>
+
+<div class="suno-box">
+  <div class="suno-title">Suno AI · Karte I-4 · Schnei Se'irei Izim — Hagralot</div>
+
+  <div class="suno-field">Style-Feld — wortgleich aus dem Fahrplan, nicht umformuliert</div>
+  <div class="suno-body">[Maqam Rast — Chochma — two identical goats and a lot drawn from an urn decides which goes to the altar and which to the wilderness. Clear balanced regal Sephardic chant, solo male voice, two identical phrases where the second differs by exactly one note, moderate flowing pace, rubato, no dramatisation. Weightless, instantaneous, decisive. NO Western drums, NO percussion, NO choir, NO beat.]</div>
+
+  <div class="suno-field">Lyrics-Feld — lateinische Umschrift (Hebräisch mit Nikkud erzeugt in Suno Stille)</div>
+  <div class="suno-lyr">[Opening — solo male voice, Rast, moderate flowing pace, rubato, no dramatisation]
+Bein widuy le-widuy, lifnei petach ohel mo'ed,
+Omdim shnei se'irim, ve-ein hevdel beineihem.
+Shnayim shavim nitzvu, ve-echad alah — korban she-lo bachar bo ish, u-verachah she-anu kulam.
+
+[Verse I — four steps, equal length, plainly narrated]
+Hichnis shtei yadav ke-achat le-toch ha-kalpi,
+Ve-he'elah shnei goralot — echad la-Adonai ve-echad la-Azazel,
+Ve-amar ha-segan: ishi kohen gadol, hagbah yemincha,
+Ve-natan otam al shnei ha-rashim, ve-kashar lashon shel zehorit.
+
+[Refrain — unchanged]
+Shnayim shavim nitzvu, ve-echad alah — korban she-lo bachar bo ish, u-verachah she-anu kulam.
+
+[Verse II — evenly counted, one tone per item, no ornament]
+Shavin be-mar'eh u-ve-komah u-ve-damim, u-lekuchim ke-echad,
+Ve-af shnei ha-goralot shavim — lo zeh gadol ve-zeh katan,
+Ve-ha-kalpi einah machzeket ela shtei yadayim,
+Kedei she-lo yechaven ve-yitol.
+
+[Verse III — inward, very quiet, no emphasis]
+Ve-ein ro'eh mah nigzar be-oto rega,
+Ki lo ha-yad bacharah ve-lo ha-ayin,
+Ve-ha-hevdel bein ha-shnayim einenu bahem —
+Petek echad, ve-hu ba mi-lemalah.
+
+[Refrain — unchanged]
+Shnayim shavim nitzvu, ve-echad alah — korban she-lo bachar bo ish, u-verachah she-anu kulam.
+
+[Verse IV — what is missing, spoken more than sung]
+Ein kalpi ve-ein goral ve-ein shnei se'irim,
+Ve-ein segan she-yomar hagbah yemincha.
+Ve-ha-hachra'ot shelanu nidchot mi-shanah le-shanah,
+Ke-ilu ha-dechiyah hi hachra'ah.
+
+[Verse V — the tikkun, firmer but not louder]
+Al ken nichtov ha-yom mishpat echad al ha-neyar:
+Mah she-ani doche, ve-ad matai,
+Lo et ha-teshuvah — ela et ha-ta'arich,
+Ki shnayim shavim lo yishtanu be-orech ha-hamtanah.
+
+[Refrain — unchanged, third and last time]
+Shnayim shavim nitzvu, ve-echad alah — korban she-lo bachar bo ish, u-verachah she-anu kulam.
+
+[Closing — no cadence, unresolved, held until the breath ends]
+Alah ha-goral, ve-lo nishma kol,
+Ve-anu kulam: Baruch shem kevod malchuto le-olam va'ed.
+Chochmah einah mefareshet — hi mavdilah,
+Ve-ha-berachah nish'eret petuchah — ad she-tashuv ha-hagralah.</div>
+
+  <div class="suno-field">Regelabgleich</div>
+  <div class="suno-body">Instrumentierung <em>solo male voice</em> — nicht auf Oud, Nay oder Kanun
+  umgestellt und nicht mit einem gehaltenen Ton unterlegt; erlaubt sind für Jom Kippur
+  ausschließlich solo male voice, Oud, Nay, Kanun und unbegleitet, und diese Karte führt die erste
+  Variante. <strong>Vier</strong> Schluss-Tags, wortgleich: NO Western drums, NO percussion, NO
+  choir, NO beat. Keine BPM-Zahl im Style-Feld, nur die Rubato-Formulierung <em>moderate flowing
+  pace, rubato</em>. Die Maqam-Beschreibung <em>clear balanced regal Sephardic chant</em> ist fest
+  und wird nicht variiert. <strong>Die wichtigste Anweisung des Stücks ist
+  <em>no dramatisation</em></strong> zusammen mit <em>two identical phrases where the second differs
+  by exactly one note</em>: beide dürfen in keiner Variante wegfallen. Kein Crescendo, auch nicht
+  auf der Berachah-Zeile der Chatimah. <strong>Der Schluss darf nicht auskadenzieren</strong> —
+  falls Suno eine Schlusswendung erzwingt, wird der letzte Takt im Schnitt entfernt und durch Stille
+  ersetzt. Kein Schofar an irgendeiner Stelle.</div>
+</div>
+
+<div class="closing-box">
+  <div class="closing-he">קׇרְבָּן שֶׁלֹּא בָּחַר בּוֹ אִישׁ, וּבְרָכָה שֶׁעָנוּ כֻּלָּם</div>
+  <div class="closing-de">Karte I-4 von fünfzehn · die letzte, bevor der Vorhang sich öffnet. Zwei
+  Böcke, die einander gleichen sollen, zwei Lose, die einander gleichen müssen, und eine Urne, die
+  nur zwei Hände fasst, damit niemand zielen kann. Der ganze Unterschied ist ein Zettel — und heute
+  ein Satz auf Papier mit einem Datum davor.</div>
+  <div class="closing-stats">
+    <strong>חׇכְמָה</strong> · מַקָּאם <strong>רַאסְט</strong> · ‎~64 BPM · עֲבוֹדַת הַמִּקְדָּשׁ · תִּקּוּן: <strong>הַחְלָפָה</strong> · קָדֶנְצָה: <strong>אֲסוּרָה</strong><br>
+    שִׁבְעָה חֲלָקִים · חֲזָרָה שָׁלֹשׁ פְּעָמִים · בְּלִי הַגְבָּרָה וּבְלִי דְּרָמָה<br>
+    שָׁוִין בְּמַרְאֶה וּבְקוֹמָה וּבְדָמִים · וּלְקוּחִים כְּאֶחָד · אַף הַגּוֹרָלוֹת שָׁוִים<br>
+    קַלְפִּי שֶׁאֵינָהּ מַחְזֶקֶת אֶלָּא שְׁתֵּי יָדַיִם · שֶׁלֹּא יְכַוֵּן וְיִטֹּל<br>
+    קוֹל גֶּבֶר יְחִידִי · בְּלִי תֻּפִּים · בְּלִי מַקְהֵלָה
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-he">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · יוֹם הַכִּפּוּרִים · כַּרְטִיס א׳–ד׳</div>
+  <div class="footer-chain">יְסוֹד · גְּבוּרָה · בִּינָה · <strong>חׇכְמָה</strong> · כֶּתֶר · גְּבוּרָה · הוֹד · תִּפְאֶרֶת · מַלְכוּת · חֶסֶד · נֶצַח · תִּפְאֶרֶת · בִּינָה · חׇכְמָה · הוֹד</div>
+  <p>
+    Quellen: Vayikra 16:5, 7–10 · Sifra Acharei Mot zu Vayikra 16:8 · Mischna Yoma 3:9 · 4:1–2 ·
+    6:1 · Talmud Yoma 39a–b · 62b · Rambam, Mishneh Torah (Hilchot Avodat Jom HaKippurim 3:1–3 ·
+    5:14) · Ramak (Pardes Rimonim, Scha'ar Erchei HaKinuyim) · Rashash (Sidur HaRashash, Kawanot
+    Jom HaKippurim) · Ramchal (Derech Hashem Teil 2) · Or HaChaim auf Vayikra 16 · Shadal, Pirusch
+    zu Vayikra 16.
+  </p>
+  <p>
+    Nussach Zadoq · sephardische Autorität · Maqam-Tradition Aleppo–Yerushalayim ·
+    Tetragramm durchgängig als אֲדֹנָי · Maschiach ben David · Text-Modus B: Piyut für diese Karte
+    neu geschrieben, ab jetzt fix nach Modus A · Kadenz nicht erlaubt, weil Chochma nicht zu den
+    auflösenden Sefirot gehört; an Jom Kippur tragen eine echte Kadenz ausschließlich II-3 und
+    IV-1 · Status TEMPEL-AVODAH · Tikkun-Status ERSATZ, wie bei allen fünfzehn Karten dieses
+    Fahrplans · die Box trägt den Wortlaut des Loses, keine Berachah ·
+    Quellenprüfung ergänzend zur crit-box des Fahrplans · Stand August 2026.
+  </p>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+</div>
+</body>
+</html>

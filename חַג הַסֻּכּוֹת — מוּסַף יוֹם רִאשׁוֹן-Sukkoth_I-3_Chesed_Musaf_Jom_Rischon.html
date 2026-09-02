@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>מוּסַף יוֹם רִאשׁוֹן · חֶסֶד · מַקָּאם עַ׳גַ׳ם · Sukkot I-3 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#070A07;--deep:#0B0F0B;--layer:#101510;--card:#0D120D;
+  --parchment:#eef2e2;--parch-dim:#bcc8ac;
+  --ivory:#f0f4e6;--ivory-dim:#a4b094;
+  --silver:#c4ccc4;--silver-dim:#78827a;
+  --text:#a2a89e;
+  /* CHAG SUKKOT — Lulav-Gruen */
+  --chag:#5C8A3E;--chag-lt:#8CBE6A;--chag-dim:#3A5A28;
+  --chag-bg:rgba(92,138,62,.08);--chag-bdr:rgba(92,138,62,.30);--chag-glow:rgba(140,190,106,.20);
+  /* SEKTIONS-NUANCE I — Musafim */
+  --mus:#7FA860;--mus-lt:#A8CC88;--mus-bg:rgba(127,168,96,.08);--mus-bdr:rgba(127,168,96,.28);--mus-glow:rgba(168,204,136,.18);
+  /* MAQAM-AKZENT */
+  --acc:#7A9050;--acc-lt:#a8c880;--acc-bg:rgba(122,144,80,.13);--acc-bdr:rgba(122,144,80,.32);
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(168,204,136,.12) 0%,transparent 48%),radial-gradient(ellipse at 82% 26%,rgba(92,138,62,.09) 0%,transparent 42%),radial-gradient(ellipse at 12% 70%,rgba(122,144,80,.10) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(58,90,40,.10) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(11,15,11,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 11%,rgba(140,190,106,.30) 0%,transparent 100%),radial-gradient(1px 1px at 47% 6%,rgba(92,138,62,.32) 0%,transparent 100%),radial-gradient(1px 1px at 81% 17%,rgba(188,200,172,.24) 0%,transparent 100%),radial-gradient(1px 1px at 26% 43%,rgba(140,190,106,.22) 0%,transparent 100%),radial-gradient(1px 1px at 67% 57%,rgba(92,138,62,.24) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 13% 76%,rgba(140,190,106,.26) 0%,transparent 100%),radial-gradient(1px 1px at 90% 79%,rgba(92,138,62,.22) 0%,transparent 100%),radial-gradient(1px 1px at 36% 89%,rgba(188,200,172,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,10,7,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(92,138,62,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(92,138,62,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(92,138,62,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--mus-lt);}
+.nav-sec a:hover{border-bottom-color:var(--mus);}
+.wrap{max-width:1080px;margin:0 auto;padding:60px 44px 130px;position:relative;z-index:1;}
+.priority-badge{font-family:'Cormorant Garamond',serif;font-size:.70em;padding:4px 12px;border-radius:12px;letter-spacing:.10em;margin-left:10px;}
+.p-high{background:rgba(200,32,32,.15);color:#ff8080;border:1px solid rgba(200,32,32,.30);}
+.chag-tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.24em;text-transform:uppercase;color:var(--chag-lt);border:1px solid var(--chag-bdr);background:var(--chag-bg);border-radius:14px;padding:5px 16px;margin-bottom:20px;}
+.page-header{text-align:center;margin-bottom:44px;padding-bottom:48px;border-bottom:1px solid rgba(92,138,62,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;opacity:.82;}
+.song-crest{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--mus-bdr);background:var(--mus-bg);border-radius:10px;padding:10px 22px;margin-bottom:20px;}
+.crest-num{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--mus-lt);}
+.crest-sep{color:var(--silver-dim);opacity:.5;}
+.crest-sef{font-family:'Frank Ruhl Libre',serif;font-size:1.15em;color:var(--acc-lt);direction:rtl;}
+.crest-av{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;color:var(--parchment);direction:rtl;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.4em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.04em;text-shadow:0 0 70px rgba(92,138,62,.32),0 0 130px rgba(140,190,106,.16);margin-bottom:8px;line-height:1.18;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.06em;color:var(--silver-dim);margin-bottom:22px;}
+.epigraph{max-width:760px;margin:0 auto 26px;padding:18px 24px;border-top:1px solid rgba(92,138,62,.22);border-bottom:1px solid rgba(92,138,62,.22);}
+.epigraph-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--parchment);line-height:1.9;}
+.epigraph-src{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);letter-spacing:.10em;margin-top:8px;}
+.sec-graphic{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0;}
+.sec-chip{font-family:'Cormorant Garamond',serif;font-size:.78em;padding:5px 14px;border-radius:12px;border:1px solid rgba(120,130,122,.28);color:var(--silver-dim);background:rgba(255,255,255,.02);}
+.sec-chip.on{border-color:var(--mus-bdr);color:var(--mus-lt);background:var(--mus-bg);font-weight:600;}
+.sefirot-ladder{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 24px;direction:rtl;}
+.sef-step{font-family:'Frank Ruhl Libre',serif;font-size:.82em;padding:4px 11px;border-radius:10px;border:1px solid rgba(120,130,122,.24);color:var(--silver-dim);}
+.sef-step.on{border-color:var(--acc-bdr);color:var(--acc-lt);background:var(--acc-bg);font-weight:700;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.chag-chain{font-family:'Frank Ruhl Libre',serif;font-size:.92em;direction:rtl;color:var(--parch-dim);margin-top:24px;letter-spacing:.03em;line-height:1.9;}
+.gen-header{background:linear-gradient(135deg,rgba(92,138,62,.10),rgba(7,10,7,.9));border:1px solid var(--chag-bdr);border-radius:10px;padding:24px 28px;margin:34px 0;}
+.gh-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--chag-lt);direction:rtl;margin-bottom:8px;}
+.gh-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;color:var(--silver);line-height:1.7;margin-bottom:12px;}
+.gh-src{font-size:.84em;color:var(--text);line-height:1.75;margin-bottom:14px;}
+.gh-verse{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;direction:rtl;color:var(--parchment);line-height:1.85;padding:12px 16px;background:rgba(0,0,0,.28);border-left:3px solid var(--chag);border-radius:4px;margin-bottom:12px;}
+.gh-pair{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--chag-lt);letter-spacing:.05em;}
+.meta-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:30px 0;}
+.meta-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.bpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;}
+.bpm-cell{text-align:center;padding:14px 8px;border:1px solid var(--acc-bdr);background:var(--acc-bg);border-radius:8px;}
+.bpm-val{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--acc-lt);}
+.bpm-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;color:var(--silver-dim);letter-spacing:.10em;margin-top:4px;}
+.kw-row{font-size:.88em;color:var(--text);line-height:1.8;margin-bottom:6px;}
+.kw-row b{color:var(--ivory-dim);font-weight:600;}
+.suno-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:rgba(196,204,196,.58);margin-top:12px;line-height:1.7;}
+.sec-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 34px;}
+.sec-nav a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;text-decoration:none;color:var(--mus-lt);border:1px solid var(--mus-bdr);background:var(--mus-bg);border-radius:12px;padding:6px 16px;transition:background .2s;}
+.sec-nav a:hover{background:rgba(255,255,255,.05);}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:34px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.clean-note{font-size:.90em;color:var(--text);line-height:1.8;padding:12px 16px;background:rgba(0,0,0,.24);border-radius:6px;margin-bottom:16px;}
+.clean-note strong{color:var(--ivory-dim);}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;}
+.add-cell{font-size:.85em;color:var(--text);padding:10px 14px;background:rgba(0,0,0,.22);border-radius:6px;border:1px solid rgba(255,255,255,.06);line-height:1.65;}
+.add-cell b{color:var(--acc-lt);font-weight:600;}
+.vocal-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:rgba(196,204,196,.60);line-height:1.75;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);}
+.song-section{margin:38px 0;}
+.section-block{margin-bottom:30px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--mus-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:var(--mus-bg);border:1px solid var(--mus-bdr);border-radius:6px 6px 0 0;border-bottom:none;}
+.instr-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:var(--mus-bg);border:1px solid var(--mus-bdr);border-top:none;border-bottom:none;letter-spacing:.03em;line-height:1.6;}
+.strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid var(--mus-bdr);border-top:none;}
+.refrain-box{background:var(--acc-bg);border-color:var(--acc-bdr);}
+.climax-box{background:rgba(0,0,0,.30);}
+.coda-box{background:rgba(0,0,0,.26);}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,130,122,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.coda-whisper .lyrics-he .line{opacity:.86;}
+.piyut-ref{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.78em;color:rgba(196,204,196,.56);padding:9px 18px;background:rgba(0,0,0,.30);border:1px solid var(--mus-bdr);border-top:none;border-radius:0 0 6px 6px;line-height:1.6;}
+.tikkun-box{background:linear-gradient(135deg,var(--acc-bg),rgba(7,10,7,.88));border:2px solid var(--acc-bdr);border-radius:10px;padding:24px 26px;margin:0;border-top:none;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver);margin-bottom:12px;}
+.tikkun-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--acc-lt);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:var(--mus-bg);color:var(--mus-lt);border:1px solid var(--mus-bdr);}
+.berachah-box{padding:16px 20px;background:rgba(0,0,0,.34);border:1px solid var(--chag-bdr);border-left:3px solid var(--chag);border-radius:6px;margin:26px 0;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;color:var(--chag-lt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.04em;color:var(--parchment);direction:rtl;line-height:1.9;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;color:var(--silver-dim);margin-top:8px;line-height:1.65;}
+.perf-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.10);border-radius:10px;padding:22px 26px;margin:34px 0;}
+.perf-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.perf-field{margin-bottom:14px;}
+.perf-field:last-child{margin-bottom:0;}
+.perf-lbl{font-family:'Cormorant Garamond',serif;font-size:.70em;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-lt);opacity:.85;margin-bottom:5px;}
+.perf-txt{font-size:.90em;color:var(--text);line-height:1.78;}
+.perf-txt strong{color:var(--ivory-dim);}
+.ornament{text-align:center;color:var(--chag);font-size:.7em;letter-spacing:.7em;margin:44px 0 0;opacity:.55;}
+.footer{margin-top:34px;padding:38px 0;border-top:1px solid rgba(92,138,62,.16);text-align:center;color:var(--silver-dim);}
+.footer-chag{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--chag-lt);margin-bottom:14px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;color:var(--parch-dim);margin-bottom:18px;letter-spacing:.04em;line-height:1.9;}
+.footer-de{font-size:.88em;line-height:1.85;max-width:860px;margin:0 auto 16px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;color:var(--chag-lt);direction:rtl;margin-top:18px;letter-spacing:.12em;text-shadow:0 0 28px var(--chag-glow);}
+.sources-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:34px 0 0;}
+.src-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.src-item{font-size:.88em;color:var(--text);line-height:1.75;margin-bottom:9px;padding-left:14px;border-left:1px solid rgba(255,255,255,.08);}
+.src-item:last-child{margin-bottom:0;}
+.src-item b{color:var(--ivory-dim);font-weight:600;}
+.src-flag{font-family:'Cormorant Garamond',serif;font-size:.66em;letter-spacing:.13em;text-transform:uppercase;padding:2px 8px;border-radius:8px;margin-right:7px;}
+@media(max-width:720px){
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(92,138,62,.10);}
+  .page-he{font-size:1.7em;}
+  .bpm-grid{grid-template-columns:repeat(2,1fr);}
+  .add-grid{grid-template-columns:1fr;}
+  .strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,130,122,.14);padding-top:14px;margin-top:10px;}
+  .song-crest{flex-direction:column;gap:6px;}
+  .wrap{padding:44px 20px 90px;}
+}</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">מוּסַף יוֹם רִאשׁוֹן</div>
+    <div class="nav-logo-sub">Sukkot · I-3 · Chesed · Ajam · 66 BPM</div>
+  </div>
+  <div class="nav-sec"><a href="#chag">הֶחָג</a></div>
+  <div class="nav-sec"><a href="#meta">נְתוּנֵי בִּצּוּעַ</a></div>
+  <div class="nav-sec"><a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#shir">הַשִּׁיר</a></div>
+  <div class="nav-sec"><a href="#mekorot">אִמּוּת מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<!-- ══ [3] SPEZIFISCHER HEADER ══ -->
+<div class="page-header">
+  <div class="chag-tag">סֻכּוֹת · Sukkot · Karte I-3 von 13<span class="priority-badge p-high">Höhepunkt</span></div>
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · שַׁעַר הַתְּמִידִים וְהַמּוּסָפִים</div>
+  <div class="song-crest">
+    <span class="crest-num">ג</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-sef">חֶסֶד</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-av">מוּסַף יוֹם רִאשׁוֹן</span>
+  </div>
+  <div class="page-he">מוּסַף יוֹם רִאשׁוֹן</div>
+  <div class="page-de">Chesed — Die größte Zahl des Jahres · dreizehn Parim, zwei Eilim, vierzehn Kevasim</div>
+
+  <div class="epigraph">
+    <div class="epigraph-he">וְהִקְרַבְתֶּם עֹלָה אִשֵּׁה רֵיחַ נִיחֹחַ לַאדֹנָי, פָּרִים בְּנֵי בָקָר שְׁלֹשָׁה עָשָׂר</div>
+    <div class="epigraph-src">בַּמִּדְבָּר כ״ט:י״ג · Bamidbar 29:13</div>
+  </div>
+
+  <div class="sec-graphic">
+    <span class="sec-chip on">I · שַׁעַר הַתְּמִידִים וְהַמּוּסָפִים</span>
+    <span class="sec-chip">II · שַׁעַר הַנְּסָכִים וְהַמַּיִם</span>
+    <span class="sec-chip">III · שַׁעַר הַשִּׂמְחָה וְהַקָּהָל</span>
+  </div>
+
+  <div class="sefirot-ladder">
+    <span class="sef-step">כֶּתֶר</span><span class="sef-step">חׇכְמָה</span><span class="sef-step">בִּינָה</span>
+    <span class="sef-step on">חֶסֶד</span><span class="sef-step">גְּבוּרָה</span><span class="sef-step">תִּפְאֶרֶת</span>
+    <span class="sef-step">נֵצַח</span><span class="sef-step">הוֹד</span>
+    <span class="sef-step">יְסוֹד</span><span class="sef-step">מַלְכוּת</span>
+  </div>
+
+  <p class="page-desc">
+    <strong>Dreißig Tiere in einem einzigen Musaf — die größte Einzeltags-Opferzahl des ganzen
+    Jahres.</strong> Dreizehn Parim, zwei Eilim, vierzehn Kevasim als Olot, dazu ein Sa'ir Izim als
+    Chatat. Und nach Sukkah 55b geht diese Gabe nicht nach innen, sondern nach außen: für die
+    Völker.
+    <br><br>
+    Chesed ist nicht das Genaue, sondern das Überfließende — und genau darum trägt diese Karte die
+    Sefirah der Güte, obwohl sie die längste Zahlenreihe des Fahrplans enthält. Die Achse
+    <em>קׇרְבָּן ↔ בְּרָכָה</em> läuft entsprechend auseinander: ein Korban, das hinausgeht, und
+    die Musaf-Formel <em>וְשָׁם נַעֲשֶׂה לְפָנֶיךָ</em>, die um Rückkehr bittet.
+    <br><br>
+    <strong>Diese Karte darf auflösen.</strong> Die Grundvorlage nennt die Chesed-Karten
+    ausdrücklich als begründete Ausnahme: die Gabe und der Tisch stellen keine offene Frage. Der
+    Tikkun-Typ ist <em>Lesung.</em><br></p>
+
+  <div class="chag-chain">
+    יְסוֹד · הוֹד · חֶסֶד · תִּפְאֶרֶת · גְּבוּרָה · בִּינָה · חׇכְמָה · כֶּתֶר · נֵצַח · תִּפְאֶרֶת · חֶסֶד · מַלְכוּת · כֶּתֶר
+  </div>
+</div>
+
+<!-- ══ [4] GENERELLER HEADER — in allen dreizehn Sukkot-Liedern wortgleich ══ -->
+<div class="gen-header" id="chag">
+  <div class="gh-he">סֻכּוֹת — זְמַן שִׂמְחָתֵנוּ · חַג הָאָסִיף</div>
+  <div class="gh-de">Sukkot — Zeman Simchatenu · Avodat Beit HaMikdash · Fokus: Musafim ·
+  Nesachim · Nisuch HaMayim · Aravah · Lulav · Schemini Atzeret · Hakhel</div>
+  <div class="gh-src">Quellen: Vayikra 23:33–43 · Bamidbar 29:12–38 · Devarim 16:13–17, 31:10–13 ·
+  Mischna Sukkah 3–5 · Sotah 7:8 · Talmud Sukkah 43b–56a · Ta'anit 2b–3a · Rambam Temidin
+  uMussafin 10 · Schofar Sukkah weLulav 6–8 · Chagigah 1–3 · Raschasch Nahar Schalom · Ramchal ·
+  Or HaChaim · Ben Isch Chai · Kaf HaChaim</div>
+  <div class="gh-verse">וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה — יְשַׁעְיָהוּ י״ב:ג׳</div>
+  <div class="gh-pair">הַמִּקְדָּשׁ הַשְּׁלִישִׁי / Dritter Tempel</div>
+</div>
+
+<!-- ══ [5] TEMPO & SCHLAGWÖRTER ══ -->
+<div class="meta-box" id="meta">
+  <div class="meta-title">נְתוּנֵי בִּצּוּעַ — Tempo &amp; Schlagwörter</div>
+  <div class="bpm-grid">
+    <div class="bpm-cell"><div class="bpm-val">66</div><div class="bpm-lbl">BPM</div></div>
+    <div class="bpm-cell"><div class="bpm-val">עַ׳גַ׳ם</div><div class="bpm-lbl">Maqam</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4/4</div><div class="bpm-lbl">frei</div></div>
+    <div class="bpm-cell"><div class="bpm-val">5:00</div><div class="bpm-lbl">Dauer ca.</div></div>
+  </div>
+  <div class="kw-row"><b>Musik &amp; Klang:</b> Solo-Oud · Ajam · dur-artig, warm, ohne Spannung ·
+  fließend, rubato · <b>löst ohne Dramatik auf</b> · keine Steigerung trotz der großen Zahl</div>
+  <div class="kw-row"><b>Inhalt &amp; Thema:</b> Dreißig Tiere in einem Musaf · dreizehn Parim ·
+  hinaus statt hinein · milvad olat hatamid · Temurah-Verbot bei großer Menge</div>
+  <div class="kw-row"><b>עִבְרִית:</b> מוּסָף · שְׁלֹשָׁה עָשָׂר פָּרִים · חֶסֶד · מִלְּבַד עֹלַת הַתָּמִיד · אִסּוּר תְּמוּרָה</div>
+</div>
+
+<!-- ══ [6] SEKTIONS-NAV ══ -->
+<div class="sec-nav">
+  <a href="#chag">הֶחָג</a>
+  <a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a>
+  <a href="#shir">הַשִּׁיר</a>
+  <a href="#mekorot">אִמּוּת מְקוֹרוֹת</a>
+</div>
+
+<!-- ══ [7] QUELLENPRÜFUNG ══ -->
+<div class="crit-box" id="bdika">
+  <div class="crit-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung dieser Karte</div>
+  <div class="crit-title-de">Nur die Punkte, die Karte I-3 betreffen — dazu die Ableitungen, die nötig waren.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Abgeleitet, nicht vorgegeben</span><strong>Fehlende Prompt-Vorlage für diese Karte.</strong>
+  Für I-3 lag keine eigene Vorlage vor. <strong>Der gesamte inhaltliche Bestand — Halacha,
+  sephardische Praxis, Maqam-Begründung, Berachah-Box, Piyut-Box, mitzva-tags, Quellen und
+  Kurz-Prompt — ist unverändert aus der Karte I-3 des Fahrplans übernommen.</strong> Abgeleitet
+  wurden nur: Sefirah, Maqam und BPM (aus der Referenztabelle der übrigen Vorlagen), Sektion und
+  Sektions-Nuance (Karten I-1 bis I-5 tragen Sektion I mit <em>--mus</em>), Ziffer im Fahrplan
+  (<em>ג</em>, aus der card-sefira der Karte), priority-badge (p-high „Höhepunkt", aus dem
+  Fahrplan), Tikkun-Typ (Lesung, Sonderfall D nennt I-3 ausdrücklich) und die Auflösung (Ja, siehe
+  nächster Punkt). <strong>Takt und Dauer</strong> waren nirgends festgelegt und sind aus der
+  Systematik der Nachbarkarten gesetzt: 4/4 frei, ca. 5:00 — sie sind eine Setzung dieses Liedes und
+  keine Vorgabe.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Diese Karte darf auflösen.</strong>
+  Die Grundvorlage nennt unter <em>[LÖST AUF?]</em> die begründeten Ausnahmen ausdrücklich:
+  <em>Chesed-Karten (I-3, III-2) — die Gabe und der Tisch stellen keine offene Frage.</em> Der
+  Kurz-Prompt des Fahrplans bestätigt es mit <em>resolving without drama</em>. Die Coda kadenziert
+  deshalb, aber ohne Schlussgeste.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Bamidbar 29:12–16 — die Zahlen des ersten Tages.</strong>
+  Dreizehn Parim bnei Bakar, zwei Eilim, vierzehn einjährige Kevasim, alle als Olot, dazu ein Sa'ir
+  Izim als Chatat — alles <em>milvad olat hatamid</em>. Rambam, Hilchot Temidin u'Mussafin 10:3,
+  kodifiziert genau diese Aufstellung und hält fest, dass der Sa'ir von den Kohanim in der Azarah
+  gegessen wird. <strong>Die Summe dreißig</strong> (13+2+14+1) steht in der Petichah und ist
+  geprüft.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sukkah 55b–56a — die vierundzwanzig Mischmarot.</strong>
+  Die Wachen teilten sich die Parim des Chag so, dass jede mindestens zwei opferte. Trägt Strophe
+  II. <strong>Abgrenzung:</strong> die Deutung der siebzig Parim auf die siebzig Völker
+  (R. Elazar, Sukkah 55b) gehört zu Karte I-4 und wird hier nur als Richtung angedeutet — die Gabe
+  geht nach außen —, nicht ausgeführt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Punkt 13 · אִסּוּר תְּמוּרָה.</strong>
+  Vayikra 27:10 und Rambam, Hilchot Temurah 1:1: ein einmal geweihter Par darf nicht gegen einen
+  anderen getauscht werden. Bei dreißig Tieren an einem Tag ist das eine praktisch bedeutsame Regel,
+  und die Halacha-Spalte des Fahrplans hebt das ausdrücklich hervor. <strong>Anders als bei den
+  meisten Karten steht der Punkt hier im Liedtext</strong>, in Strophe II.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>Punkt 12 · בְּרָכוֹת שֶׁל הַכֹּהֲנִים עַל כָּל קָרְבָּן.</strong>
+  Für die einzelnen Korbanot ist keine eigene Kohanim-Berachah überliefert. In der Berachah-Box
+  steht deshalb die belegte <em>Musaf-Formel</em> <em>temidim kesidram u'mussafim kehilchatam</em> —
+  der Ort, an dem die Musaf-Opfer heute genannt werden, und zwar als Bitte, nicht als Vollzug.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Ajam, nicht Rast.</strong>
+  Die Maqam-Spalte des Fahrplans hält das ausdrücklich fest: Ajam ist hier bewusst gesetzt, weil
+  Rast Chochma und Tiferet vorbehalten bleibt und zwei benachbarte Karten denselben Maqam nicht
+  teilen dürfen. Ajam ist im sephardischen System der einzige Modus, der ohne Spannung tragen
+  kann — und genau das braucht die größte Gabe des Jahres.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht unabhängig verifiziert</span><strong>Raschasch — „Nahar Schalom, Drusch HaMussaf".</strong>
+  Der Sidur HaRaschasch ist als Werk gesichert; ein eigens so betitelter Drusch im Nahar Schalom
+  konnte nicht bestätigt werden — dieselbe Lage wie bei den Drusch-Titeln der übrigen Karten. Das
+  Bild vom Öffnen des Chesed-Kanals nach außen bleibt im Bestand der Karte, wird aber nicht als
+  Beleg im Liedtext verwendet.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Wortlaut nicht gegengelesen</span><strong>Ramak Pardes Rimonim, Scha'ar Erchei HaKinuyim · Ramchal Mishkney Elyon · Or HaChaim auf Bamidbar 29:13 · Kaf HaChaim Orach Chaim 664.</strong>
+  Alle als Werk und Stelle plausibel und im geprüften Bestand der Karte enthalten; der genaue
+  Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Der Scha'ar-Name in Pardes
+  Rimonim ist im Projekt etabliert und ohne Scha'ar-Nummer geführt; Mishkney Elyon ohne Kapitelzahl,
+  Kaf HaChaim mit Siman ohne Se'if — alles nach Projekt-Regel.</div>
+
+  <div class="add-grid">
+    <div class="add-cell"><b>Ergänzt:</b> Menachot 110a und Hoschea 14:3 als Grundlage des
+    Lesungs-Tikkun (Sonderfall D) — im Karten-Bestand nicht eigens genannt.</div>
+    <div class="add-cell"><b>Ergänzt:</b> die Summe <em>dreißig</em> aus 13+2+14+1, für die
+    Petichah errechnet und geprüft.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> die Siebzig-Völker-Deutung im Wortlaut — gehört
+    zu Karte I-4.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> der eine Par des achten Tages — gehört zu Karte
+    III-3.</div>
+  </div>
+
+  <div class="vocal-note">
+    <strong>Zur Vokalisierung:</strong> Voller Niqqud in allen Strophen. Kamatz-Katan-Risiko
+    gemieden; die offenen Kamatz-Enden (<em>מְלֵאָה · הַתָּמִיד · לָשׁוּב · בְּרָכָה</em>) tragen
+    die gehaltenen Töne und sind in der Vokalführung genannt. Das Verbatim-Zitat
+    <em>פָּרִים בְּנֵי בָקָר שְׁלֹשָׁה עָשָׂר</em> (Bamidbar 29:13) steht zeichengenau im Epigraph,
+    in Strophe I und im Refrain; das Epigraph führt den Vers vollständig, mit dem Gottesnamen als
+    <em>לַאדֹנָי</em>.
+  </div>
+</div>
+
+<!-- ══ [8] DER LIEDTEXT ══ -->
+<div class="song-section" id="shir">
+
+<div class="section-block">
+  <div class="section-label">I · פְּתִיחָה — Intro</div>
+  <div class="instr-note">[Solo oud, Maqam Ajam, moderate flowing pace, rubato. Major-coloured and
+  open from the first note — no tension anywhere in this song. Whispered. The number in line two is
+  spoken, not sung.]</div>
+  <div class="coda-box coda-whisper">
+    <div class="lyrics-he">
+      <span class="line">בַּחֲמִשָּׁה עָשָׂר לַחֹדֶשׁ הַשְּׁבִיעִי, וְהָעֲזָרָה מְלֵאָה,</span>
+      <span class="line">שְׁלֹשִׁים בְּהֵמוֹת בְּמוּסָף אֶחָד,</span>
+      <span class="line">וְאֵין אַף אַחַת מֵהֶן בִּשְׁבִילֵנוּ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Am fünfzehnten des siebten Monats, und der Vorhof ist voll,</span>
+      <span class="line">dreißig Tiere in einem einzigen Musaf,</span>
+      <span class="line">und keines von ihnen ist für uns.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 29:12–16 · Vayikra 23:33–36. Die Summe dreißig ergibt sich aus
+  13 Parim + 2 Eilim + 14 Kevasim + 1 Sa'ir und ist geprüft. Die dritte Zeile nimmt die Richtung
+  vorweg, die Sukkah 55b nennt — hinaus, nicht hinein — ohne die Deutung auszuführen; die gehört zu
+  Karte I-4.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">II · בֵּית א — Strophe I</div>
+  <div class="instr-note">[Plain, even plucking. The list is read out, not celebrated — the largest
+  number of the year gets the smallest gesture. One tone per number, no melisma. Line four falls
+  back to the level of the Tamid.]</div>
+  <div class="strophe-a">
+    <div class="lyrics-he">
+      <span class="line">פָּרִים בְּנֵי בָקָר שְׁלֹשָׁה עָשָׂר, וְאֵילִם שְׁנַיִם,</span>
+      <span class="line">וּכְבָשִׂים בְּנֵי שָׁנָה אַרְבָּעָה עָשָׂר — כֻּלָּם עוֹלוֹת,</span>
+      <span class="line">וּשְׂעִיר עִזִּים אֶחָד לְחַטָּאת, וְנֶאֱכָל לַכֹּהֲנִים,</span>
+      <span class="line">וְהַכֹּל מִלְּבַד עֹלַת הַתָּמִיד.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Dreizehn junge Stiere, und zwei Widder,</span>
+      <span class="line">und vierzehn einjährige Lämmer — alle als Ganzopfer,</span>
+      <span class="line">und ein Ziegenbock als Sündopfer, und er wird von den Kohanim gegessen,</span>
+      <span class="line">und alles außer dem ständigen Ganzopfer.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 29:12–16 · Rambam, Hilchot Temidin u'Mussafin 10:3 — dieselbe
+  Aufstellung und der Hinweis, dass der Sa'ir von den Kohanim in der Azarah gegessen wird. Verbatim
+  aus 29:13: <em>פָּרִים בְּנֵי בָקָר שְׁלֹשָׁה עָשָׂר</em>. Die Schlusszeile nimmt die Leitstelle
+  der Karte I-1 auf: <em>מִלְּבַד עֹלַת הַתָּמִיד</em>.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">III · בֵּית ב — Strophe II</div>
+  <div class="instr-note">[Slightly wider, still without drama. Lines one and two describe an
+  organisation, not a crowd. The last line is the turn of the whole song and must be sung plainly —
+  it is a definition, not a paradox.]</div>
+  <div class="strophe-b">
+    <div class="lyrics-he">
+      <span class="line">וְאַרְבַּע וְעֶשְׂרִים מִשְׁמָרוֹת חָלְקוּ בֵּינֵיהֶן,</span>
+      <span class="line">שֵׁשׁ מִשְׁמָרוֹת הִקְרִיבוּ שְׁנַיִם, וּשְׁתַּיִם הִקְרִיבוּ אֶחָד,</span>
+      <span class="line">וּמַה שֶּׁהֻקְדַּשׁ אֵינוֹ מִתְחַלֵּף — לֹא טוֹב בְּרַע,</span>
+      <span class="line">כִּי בְּמִנְיָן כָּזֶה, הַדִּיּוּק הוּא הַחֶסֶד.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und vierundzwanzig Mischmarot teilten unter sich,</span>
+      <span class="line">sodass keine Wache war, die nicht zwei darbrachte,</span>
+      <span class="line">und was geweiht wurde, wird nicht getauscht — nicht gut gegen schlecht,</span>
+      <span class="line">denn bei einer solchen Zahl ist die Genauigkeit die Güte.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Talmud Sukkah 55b–56a: die Verteilung auf die vierundzwanzig Mischmarot, so
+  dass jede Wache mindestens zwei Parim opferte. Vayikra 27:10 · Rambam, Hilchot Temurah 1:1: das
+  Temurah-Verbot, bei dieser Menge eine praktisch bedeutsame Regel. Die vierte Zeile ist eine
+  Formulierung des Liedes, kein Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">IV · פִּזְמוֹן — Refrain ×3</div>
+  <div class="instr-note">[Three times, identical, warm and unhurried. The oud opens underneath but
+  never pushes. This refrain may breathe — Ajam carries without tension — but it does not grow.]</div>
+  <div class="refrain-box">
+    <div class="lyrics-he">
+      <span class="line">פָּרִים בְּנֵי בָקָר שְׁלֹשָׁה עָשָׂר —</span>
+      <span class="line">קׇרְבָּן שֶׁיּוֹצֵא הַחוּצָה, וּבְרָכָה שֶׁמְּבַקֶּשֶׁת לָשׁוּב.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Dreizehn junge Stiere —</span>
+      <span class="line">ein Korban, das hinausgeht, und eine Berachah, die um Rückkehr bittet.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 29:13, zeichengenau. Die zweite Zeile ist die Achse dieses Liedes:
+  die Gabe geht nach außen, die Musaf-Formel der Berachah-Box bittet um Rückkehr
+  (<em>וְשָׁם נַעֲשֶׂה לְפָנֶיךָ</em>). Beide Richtungen stehen nebeneinander und werden nicht
+  ineinander geführt.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן</div>
+  <div class="instr-note">[Oud silent for the question, returning under the last two lines. The pause
+  at "thirteen" is written into the text and must be audible — it is the whole tikkun.]</div>
+  <div class="tikkun-box">
+    <div class="tikkun-title-he">מָה נַעֲשֶׂה עַכְשָׁו — לִקְרֹא אֶת הַפְּסוּקִים בִּמְלוֹאָם, וְלַעֲמֹד בִּשְׁלֹשָׁה עָשָׂר</div>
+    <div class="tikkun-title-de">Die eine ausführbare Handlung: am ersten Tag von Sukkot im Musaf-Gebet Bamidbar 29:12–16 <em>vollständig</em> laut mitlesen — und bei den Worten <em>schloschah asar</em> innehalten</div>
+    <div class="tikkun-body">
+      Der Tikkun-Typ dieser Karte ist <strong>Lesung</strong>. Nach Menachot 110a und Hoschea 14:3 —
+      <em>וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</em> — tritt das Lesen an die Stelle des Darbringens.
+      <br><br>
+      <strong>Vollständig, auch wenn gekürzt wird.</strong> Die Pesukim des ersten Tages sind lang
+      und zahlenreich, und viele Gemeinden gehen im Musaf schnell darüber hinweg. Der Tikkun besteht
+      darin, sie trotzdem ganz mitzulesen — nicht überspringen, auch wenn der Vorbeter kürzt.
+      <br><br>
+      <strong>Und der eine Halt.</strong> Bei den Worten <em>שְׁלֹשָׁה עָשָׂר</em> innehalten, mit
+      der Kawanah für die Völker, für die dieser Tag mit-opfert. Das ist die einzige Stelle des
+      Jahres, an der Israel dreizehn Parim auf einmal hinaufgibt — und nach Sukkah 55b nicht für
+      sich. Ramak (Pardes Rimonim, Scha'ar Erchei HaKinuyim) ordnet die Zahl der Gabe der
+      <em>Chesed</em>-Sefirah zu: Chesed ist nicht das Genaue, sondern das Überfließende.
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">מוּסָף</span>
+        <span class="mitzva-tag">שְׁלֹשָׁה עָשָׂר פָּרִים</span>
+        <span class="mitzva-tag">חֶסֶד</span>
+        <span class="mitzva-tag">מִלְּבַד עֹלַת הַתָּמִיד</span>
+        <span class="mitzva-tag">אִסּוּר תְּמוּרָה</span>
+      </div>
+    </div>
+  </div>
+  <div class="bridge-box">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְאֵין שְׁלֹשִׁים וְאֵין אֶחָד?</span>
+      <span class="line">נִקְרָא אֶת הַפְּסוּקִים בַּמּוּסָף בִּמְלוֹאָם,</span>
+      <span class="line">וְלֹא נְקַצֵּר אַף שֶׁהַשְּׁלִיחַ מְקַצֵּר,</span>
+      <span class="line">וּבִשְׁלֹשָׁה עָשָׂר נַעֲמֹד רֶגַע — בִּשְׁבִיל הָאֻמּוֹת.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, wo keine dreißig sind und nicht einer?</span>
+      <span class="line">Wir lesen die Pesukim im Musaf vollständig,</span>
+      <span class="line">und kürzen nicht, auch wenn der Vorbeter kürzt,</span>
+      <span class="line">und bei „dreizehn" halten wir einen Augenblick inne — für die Völker.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Talmud Menachot 110a · Hoschea 14:3 · Sukkah 55b. Sonderfall D: diese Karte
+  besteht heute nur als Lesung. Die Handlung ist aus der Tikkun-Spalte des Fahrplans übernommen und
+  in der Formulierung präzisiert.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VI · שִׂיא — Klimax</div>
+  <div class="instr-note">[First person, once. This is the warmest passage of the song and still the
+  quietest — Chesed does not argue. Line three states a fact about the nations and must stay
+  neutral; the lament belongs to card I-4.]</div>
+  <div class="climax-box">
+    <div class="lyrics-he">
+      <span class="line">אֲנִי הַמְבַקֵּשׁ עַל עַצְמִי בְּכָל תְּפִלָּה,</span>
+      <span class="line">וְיֵשׁ יוֹם אֶחָד שֶׁכֻּלּוֹ נָתוּן לַאֲחֵרִים,</span>
+      <span class="line">וְלֹא נִשְׁאַלְנוּ, וְלֹא בִּקְּשׁוּ מֵאִתָּנוּ,</span>
+      <span class="line">וְאֵין לִי אֶלָּא פֶּה וּבְרָכָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ich bin es, der in jedem Gebet für sich selbst bittet,</span>
+      <span class="line">und es gibt einen Tag, der ganz für andere gegeben ist,</span>
+      <span class="line">und wir wurden nicht gefragt, und man hat es nicht von uns verlangt,</span>
+      <span class="line">und ich habe nichts als einen Mund und eine Berachah.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Der Wechsel in die erste Person kehrt das Subjekt um: nicht die Gabe ist
+  groß, sondern der Bittende ist eng. Zeile 3 hält fest, dass die Gabe unaufgefordert erfolgte;
+  R. Jochanans Klage über die Völker, die nicht wissen, was sie verloren haben, gehört zu Karte I-4
+  und wird hier nicht vorweggenommen.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VII · קוֹדָה — Outro</div>
+  <div class="instr-note">[Four words, then silence. <b>This card is allowed to resolve</b> — the
+  Chesed exception: a gift is not an open question. Let the oud come to rest under the last word,
+  warm and without a final gesture. Then silence.]</div>
+  <div class="coda-box">
+    <div class="lyrics-he">
+      <span class="line">וּמָחָר יִהְיוּ שְׁנֵים עָשָׂר.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und morgen werden es zwölf sein.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 29:17. Die Coda übergibt an Karte I-4, die den ganzen Abstieg
+  trägt. <strong>Löst auf</strong>: Chesed ist die begründete Ausnahme der Grundvorlage, und der
+  Kurz-Prompt sagt <em>resolving without drama</em>.</div>
+</div>
+
+<div class="berachah-box">
+  <div class="berachah-tag">נֻסַּח הַמּוּסָף · Musaf-Formel (heute statt der Musaf-Opfer)</div>
+  <div class="berachah-he">וְשָׁם נַעֲשֶׂה לְפָנֶיךָ אֶת קָרְבְּנוֹת חוֹבוֹתֵינוּ, תְּמִידִים כְּסִדְרָם וּמוּסָפִים כְּהִלְכָתָם.</div>
+  <div class="berachah-de">Belegter liturgischer Text der Musaf-Amidah — keine für dieses Korban
+  erfundene Berachah (Prüfpunkt 12 des Fahrplans). Sie nennt Temidim und Musafim in derselben
+  Reihenfolge, in der sie dargebracht wurden, und sie spricht von <em>dort</em>: als Bitte, nicht
+  als Vollzug. Damit steht ihr die Richtung des Korban entgegen, das hinausging.</div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="perf-box">
+  <div class="perf-title">הֶעָרוֹת לַבִּצּוּעַ — Aufführungshinweise</div>
+  <div class="perf-field">
+    <div class="perf-lbl">Tempo &amp; Dynamik</div>
+    <div class="perf-txt">66 BPM, 4/4 frei, fließend mit Rubato. <strong>Die größte Zahl des Jahres
+    bekommt die kleinste Geste</strong>: keine Steigerung, kein Crescendo, keine Fülle-Darstellung.
+    Der Refrain darf atmen — Ajam trägt ohne Spannung —, aber er wächst nicht. Die einzige
+    Auflösung des Stücks steht in der Coda und kommt ohne Schlussgeste.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Maqam</div>
+    <div class="perf-txt">Ajam — warm, offen, dur-artig, großzügig, und <strong>darf
+    auflösen</strong>. Im sephardischen System der einzige Modus, der ohne Spannung tragen kann.
+    <strong>Ajam ist hier bewusst gesetzt und nicht Rast:</strong> Rast bleibt Chochma und Tiferet
+    vorbehalten, und zwei benachbarte Karten dürfen denselben Maqam nicht teilen — die folgende
+    Karte I-4 trägt Rast. Kein Maqam-Wechsel; die Sefirah entscheidet.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Vokalführung</div>
+    <div class="perf-txt">Die offenen Kamatz-Enden tragen die gehaltenen Töne:
+    <em>מְלֵאָה</em> (Petichah), <em>הַתָּמִיד</em> (Strophe I), <em>לָשׁוּב</em> (Refrain),
+    <em>בְּרָכָה</em> (Klimax). Alle Zahlen werden gesprochen, ein Ton je Zahl, ohne Melisma — auch
+    die dreißig der Petichah. In der Brücke ist der Halt bei <em>שְׁלֹשָׁה עָשָׂר</em> hörbar zu
+    machen; er ist der Tikkun selbst und keine Phrasierungsfrage.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Was nicht vorkommt</div>
+    <div class="perf-txt"><strong>Kein Schofar</strong> — das Schofar kommt an Sukkot nicht vor; es
+    gehört zu Rosch Haschana und zur Ne'ilah des Jom Kippur. Keine „siebzig Götter" — zitiert wird
+    ausschließlich die Rede von siebzig <em>Völkern</em>, und auch die erst in Karte I-4. Kein
+    Parim-Abstieg und keine Klage über die Völker (beides Karte I-4). Kein Nisuch HaMayim, kein
+    Lulav, keine Aravah — eigene Karten. Kein Simchat Tora. Keine Perkussion, keine Trommel, kein
+    fester Beat, kein Chor. Und kein Klagen über die Zerstörung.</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ══ [9] ORNAMENT + FOOTER ══ -->
+<div class="ornament">✦ ✡ ✦</div>
+
+<div class="footer">
+  <div class="footer-chag">מוּסַף יוֹם רִאשׁוֹן</div>
+  <div class="footer-chain">חֶסֶד · עַ׳גַ׳ם · 66 BPM · ca. 5:00 · I-3 von 13</div>
+  <div class="footer-de">
+    Sefer HaParashot · Chagei Beit HaMikdash · Sukkot · Sektion I — Tor der täglichen Säulen und der
+    Musafim. Text-Modus B: der Piyut wurde für diese Karte neu geschrieben und ist ab jetzt fix.
+    Leitstelle Bamidbar 29:13 mit Sukkah 55b. Tikkun-Typ: Lesung — Sonderfall D.
+    <strong>Diese Karte löst auf</strong>: die Chesed-Karten sind die begründete Ausnahme der
+    Grundvorlage — die Gabe stellt keine offene Frage. Für diese Karte lag keine eigene
+    Prompt-Vorlage vor; der inhaltliche Bestand stammt unverändert aus dem Fahrplan, die
+    abgeleiteten Metadaten sind in der Quellen-Box einzeln ausgewiesen. Nussach Zadoq ·
+    sephardische Autorität · Maqam-Tradition Aleppo–Jerusalem–Damaskus–Marokko–Jemen · Tetragramm
+    durchgängig als אֲדֹנָי · Maschiach ben David · Stand August 2026.
+  </div>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+<!-- ══ [10] QUELLENVERIFIKATION ══ -->
+<div class="sources-box" id="mekorot">
+  <div class="src-title">אִמּוּת מְקוֹרוֹת — Quellenverifikation dieses Liedes</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Bamidbar 29:12–16</b> —
+  die Aufstellung des ersten Chag-Tages; Verbatim 29:13 im Epigraph, in Strophe I und im Refrain.
+  Summe dreißig geprüft.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Vayikra 23:33–36</b> —
+  die Tora-Stelle zum Chag. Im Bestand der Karte, im Liedtext über die Datumsangabe der Petichah
+  aufgenommen.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Rambam, Hilchot Temidin
+  u'Mussafin 10:3</b> — dieselbe Aufstellung, und der Hinweis, dass der Sa'ir von den Kohanim in der
+  Azarah gegessen wird. Trägt Zeile 3 der Strophe I.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Talmud Sukkah 55b–56a</b>
+  — die Verteilung der Chag-Parim auf die vierundzwanzig Mischmarot. Trägt Strophe II. Die
+  Siebzig-Völker-Deutung derselben Seite ist <em>nicht ausgeführt</em> und gehört zu Karte I-4.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Vayikra 27:10 · Rambam,
+  Hilchot Temurah 1:1</b> — Temurah-Verbot (Prüfpunkt 13). Anders als bei den meisten Karten steht
+  der Punkt hier im Liedtext, weil die Halacha-Spalte ihn bei dieser Menge ausdrücklich
+  hervorhebt.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Talmud Menachot 110a ·
+  Hoschea 14:3</b> — die beiden Säulen des Lesungs-Tikkun (Sonderfall D). Im Karten-Bestand nicht
+  eigens genannt, für die Brücke ergänzt.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht unabhängig verifiziert</span><b>Raschasch,
+  Nahar Schalom — „Drusch HaMussaf"</b>. Der Sidur HaRaschasch ist als Werk gesichert; der eigens
+  betitelte Drusch nicht. Im Bestand der Karte belassen, nicht als Beleg im Liedtext verwendet.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Wortlaut nicht gegengelesen</span><b>Ramak,
+  Pardes Rimonim, Scha'ar Erchei HaKinuyim · Ramchal, Mishkney Elyon · Or HaChaim auf Bamidbar
+  29:13 · Kaf HaChaim, Orach Chaim 664</b>. Alle als Werk und Stelle plausibel; der genaue Wortlaut
+  wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Pardes Rimonim ohne Scha'ar-Nummer,
+  Mishkney Elyon ohne Kapitelzahl, Kaf HaChaim mit Siman ohne Se'if — alles nach Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Abgeleitet</span><b>Metadaten dieser Karte</b>
+  — es lag keine eigene Prompt-Vorlage vor. Sefirah, Maqam, BPM, Sektion, Sektions-Nuance, Ziffer,
+  priority-badge, Tikkun-Typ und die Auflösung sind aus der Referenztabelle, dem Fahrplan und der
+  Grundvorlage abgeleitet; <b>Takt und Dauer</b> waren nirgends festgelegt und sind eine Setzung
+  dieses Liedes (4/4 frei, ca. 5:00).</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verwendet</span><b>Eigene
+  Kohanim-Berachot über einzelne Korbanot</b> (Prüfpunkt 12). Nicht überliefert und deshalb nicht
+  konstruiert; in der Berachah-Box steht die Musaf-Formel, ein belegter Text des sephardischen
+  Siddur.</div>
+</div>
+
+</div>
+
+
+</body></html>

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>נְטִילַת לוּלָב וְאֶתְרוֹג · תִּפְאֶרֶת · מַקָּאם רָאסְט · Sukkot III-1 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#070A07;--deep:#0B0F0B;--layer:#101510;--card:#0D120D;
+  --parchment:#eef2e2;--parch-dim:#bcc8ac;
+  --ivory:#f0f4e6;--ivory-dim:#a4b094;
+  --silver:#c4ccc4;--silver-dim:#78827a;
+  --text:#a2a89e;
+  /* CHAG SUKKOT — Lulav-Gruen */
+  --chag:#5C8A3E;--chag-lt:#8CBE6A;--chag-dim:#3A5A28;
+  --chag-bg:rgba(92,138,62,.08);--chag-bdr:rgba(92,138,62,.30);--chag-glow:rgba(140,190,106,.20);
+  /* SEKTIONS-NUANCE I — Musafim */
+  --sim:#8CA850;--sim-lt:#B8CC7C;--sim-bg:rgba(140,168,80,.08);--sim-bdr:rgba(140,168,80,.28);--sim-glow:rgba(184,204,124,.18);
+  /* MAQAM-AKZENT */
+  --acc:#C8A860;--acc-lt:#e0c890;--acc-bg:rgba(200,168,96,.11);--acc-bdr:rgba(200,168,96,.30);
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(200,168,96,.10) 0%,transparent 48%),radial-gradient(ellipse at 82% 26%,rgba(92,138,62,.09) 0%,transparent 42%),radial-gradient(ellipse at 12% 70%,rgba(140,168,80,.11) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(58,90,40,.10) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(11,15,11,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 11%,rgba(140,190,106,.30) 0%,transparent 100%),radial-gradient(1px 1px at 47% 6%,rgba(92,138,62,.32) 0%,transparent 100%),radial-gradient(1px 1px at 81% 17%,rgba(188,200,172,.24) 0%,transparent 100%),radial-gradient(1px 1px at 26% 43%,rgba(140,190,106,.22) 0%,transparent 100%),radial-gradient(1px 1px at 67% 57%,rgba(92,138,62,.24) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 13% 76%,rgba(140,190,106,.26) 0%,transparent 100%),radial-gradient(1px 1px at 90% 79%,rgba(92,138,62,.22) 0%,transparent 100%),radial-gradient(1px 1px at 36% 89%,rgba(188,200,172,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,10,7,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(92,138,62,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(92,138,62,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(92,138,62,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--sim-lt);}
+.nav-sec a:hover{border-bottom-color:var(--sim);}
+.wrap{max-width:1080px;margin:0 auto;padding:60px 44px 130px;position:relative;z-index:1;}
+.priority-badge{font-family:'Cormorant Garamond',serif;font-size:.70em;padding:4px 12px;border-radius:12px;letter-spacing:.10em;margin-left:10px;}
+.p-mid{background:rgba(200,124,24,.16);color:#e0a860;border:1px solid rgba(200,124,24,.32);}
+.p-high{background:rgba(200,32,32,.15);color:#ff8080;border:1px solid rgba(200,32,32,.30);}
+.chag-tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.24em;text-transform:uppercase;color:var(--chag-lt);border:1px solid var(--chag-bdr);background:var(--chag-bg);border-radius:14px;padding:5px 16px;margin-bottom:20px;}
+.page-header{text-align:center;margin-bottom:44px;padding-bottom:48px;border-bottom:1px solid rgba(92,138,62,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;opacity:.82;}
+.song-crest{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--sim-bdr);background:var(--sim-bg);border-radius:10px;padding:10px 22px;margin-bottom:20px;}
+.crest-num{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--sim-lt);}
+.crest-sep{color:var(--silver-dim);opacity:.5;}
+.crest-sef{font-family:'Frank Ruhl Libre',serif;font-size:1.15em;color:var(--acc-lt);direction:rtl;}
+.crest-av{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;color:var(--parchment);direction:rtl;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.4em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.04em;text-shadow:0 0 70px rgba(92,138,62,.32),0 0 130px rgba(140,190,106,.16);margin-bottom:8px;line-height:1.18;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.06em;color:var(--silver-dim);margin-bottom:22px;}
+.epigraph{max-width:760px;margin:0 auto 26px;padding:18px 24px;border-top:1px solid rgba(92,138,62,.22);border-bottom:1px solid rgba(92,138,62,.22);}
+.epigraph-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--parchment);line-height:1.9;}
+.epigraph-src{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);letter-spacing:.10em;margin-top:8px;}
+.sec-graphic{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0;}
+.sec-chip{font-family:'Cormorant Garamond',serif;font-size:.78em;padding:5px 14px;border-radius:12px;border:1px solid rgba(120,130,122,.28);color:var(--silver-dim);background:rgba(255,255,255,.02);}
+.sec-chip.on{border-color:var(--sim-bdr);color:var(--sim-lt);background:var(--sim-bg);font-weight:600;}
+.sefirot-ladder{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 24px;direction:rtl;}
+.sef-step{font-family:'Frank Ruhl Libre',serif;font-size:.82em;padding:4px 11px;border-radius:10px;border:1px solid rgba(120,130,122,.24);color:var(--silver-dim);}
+.sef-step.on{border-color:var(--acc-bdr);color:var(--acc-lt);background:var(--acc-bg);font-weight:700;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.chag-chain{font-family:'Frank Ruhl Libre',serif;font-size:.92em;direction:rtl;color:var(--parch-dim);margin-top:24px;letter-spacing:.03em;line-height:1.9;}
+.gen-header{background:linear-gradient(135deg,rgba(92,138,62,.10),rgba(7,10,7,.9));border:1px solid var(--chag-bdr);border-radius:10px;padding:24px 28px;margin:34px 0;}
+.gh-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--chag-lt);direction:rtl;margin-bottom:8px;}
+.gh-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;color:var(--silver);line-height:1.7;margin-bottom:12px;}
+.gh-src{font-size:.84em;color:var(--text);line-height:1.75;margin-bottom:14px;}
+.gh-verse{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;direction:rtl;color:var(--parchment);line-height:1.85;padding:12px 16px;background:rgba(0,0,0,.28);border-left:3px solid var(--chag);border-radius:4px;margin-bottom:12px;}
+.gh-pair{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--chag-lt);letter-spacing:.05em;}
+.meta-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:30px 0;}
+.meta-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.bpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;}
+.bpm-cell{text-align:center;padding:14px 8px;border:1px solid var(--acc-bdr);background:var(--acc-bg);border-radius:8px;}
+.bpm-val{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--acc-lt);}
+.bpm-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;color:var(--silver-dim);letter-spacing:.10em;margin-top:4px;}
+.kw-row{font-size:.88em;color:var(--text);line-height:1.8;margin-bottom:6px;}
+.kw-row b{color:var(--ivory-dim);font-weight:600;}
+.suno-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:rgba(196,204,196,.58);margin-top:12px;line-height:1.7;}
+.sec-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 34px;}
+.sec-nav a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;text-decoration:none;color:var(--sim-lt);border:1px solid var(--sim-bdr);background:var(--sim-bg);border-radius:12px;padding:6px 16px;transition:background .2s;}
+.sec-nav a:hover{background:rgba(255,255,255,.05);}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:34px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.clean-note{font-size:.90em;color:var(--text);line-height:1.8;padding:12px 16px;background:rgba(0,0,0,.24);border-radius:6px;margin-bottom:16px;}
+.clean-note strong{color:var(--ivory-dim);}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;}
+.add-cell{font-size:.85em;color:var(--text);padding:10px 14px;background:rgba(0,0,0,.22);border-radius:6px;border:1px solid rgba(255,255,255,.06);line-height:1.65;}
+.add-cell b{color:var(--acc-lt);font-weight:600;}
+.vocal-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:rgba(196,204,196,.60);line-height:1.75;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);}
+.song-section{margin:38px 0;}
+.section-block{margin-bottom:30px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--sim-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:var(--sim-bg);border:1px solid var(--sim-bdr);border-radius:6px 6px 0 0;border-bottom:none;}
+.instr-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:var(--sim-bg);border:1px solid var(--sim-bdr);border-top:none;border-bottom:none;letter-spacing:.03em;line-height:1.6;}
+.strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid var(--sim-bdr);border-top:none;}
+.refrain-box{background:var(--acc-bg);border-color:var(--acc-bdr);}
+.climax-box{background:rgba(0,0,0,.30);}
+.coda-box{background:rgba(0,0,0,.26);}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,130,122,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.coda-whisper .lyrics-he .line{opacity:.86;}
+.piyut-ref{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.78em;color:rgba(196,204,196,.56);padding:9px 18px;background:rgba(0,0,0,.30);border:1px solid var(--sim-bdr);border-top:none;border-radius:0 0 6px 6px;line-height:1.6;}
+.tikkun-box{background:linear-gradient(135deg,var(--acc-bg),rgba(7,10,7,.88));border:2px solid var(--acc-bdr);border-radius:10px;padding:24px 26px;margin:0;border-top:none;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver);margin-bottom:12px;}
+.tikkun-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--acc-lt);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:var(--sim-bg);color:var(--sim-lt);border:1px solid var(--sim-bdr);}
+.berachah-box{padding:16px 20px;background:rgba(0,0,0,.34);border:1px solid var(--chag-bdr);border-left:3px solid var(--chag);border-radius:6px;margin:26px 0;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;color:var(--chag-lt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.04em;color:var(--parchment);direction:rtl;line-height:1.9;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;color:var(--silver-dim);margin-top:8px;line-height:1.65;}
+.perf-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.10);border-radius:10px;padding:22px 26px;margin:34px 0;}
+.perf-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.perf-field{margin-bottom:14px;}
+.perf-field:last-child{margin-bottom:0;}
+.perf-lbl{font-family:'Cormorant Garamond',serif;font-size:.70em;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-lt);opacity:.85;margin-bottom:5px;}
+.perf-txt{font-size:.90em;color:var(--text);line-height:1.78;}
+.perf-txt strong{color:var(--ivory-dim);}
+.ornament{text-align:center;color:var(--chag);font-size:.7em;letter-spacing:.7em;margin:44px 0 0;opacity:.55;}
+.footer{margin-top:34px;padding:38px 0;border-top:1px solid rgba(92,138,62,.16);text-align:center;color:var(--silver-dim);}
+.footer-chag{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--chag-lt);margin-bottom:14px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;color:var(--parch-dim);margin-bottom:18px;letter-spacing:.04em;line-height:1.9;}
+.footer-de{font-size:.88em;line-height:1.85;max-width:860px;margin:0 auto 16px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;color:var(--chag-lt);direction:rtl;margin-top:18px;letter-spacing:.12em;text-shadow:0 0 28px var(--chag-glow);}
+.sources-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:34px 0 0;}
+.src-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.src-item{font-size:.88em;color:var(--text);line-height:1.75;margin-bottom:9px;padding-left:14px;border-left:1px solid rgba(255,255,255,.08);}
+.src-item:last-child{margin-bottom:0;}
+.src-item b{color:var(--ivory-dim);font-weight:600;}
+.src-flag{font-family:'Cormorant Garamond',serif;font-size:.66em;letter-spacing:.13em;text-transform:uppercase;padding:2px 8px;border-radius:8px;margin-right:7px;}
+@media(max-width:720px){
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(92,138,62,.10);}
+  .page-he{font-size:1.7em;}
+  .bpm-grid{grid-template-columns:repeat(2,1fr);}
+  .add-grid{grid-template-columns:1fr;}
+  .strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,130,122,.14);padding-top:14px;margin-top:10px;}
+  .song-crest{flex-direction:column;gap:6px;}
+  .wrap{padding:44px 20px 90px;}
+}</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">נְטִילַת לוּלָב וְאֶתְרוֹג</div>
+    <div class="nav-logo-sub">Sukkot · III-1 · Tiferet · Rast · 70 BPM</div>
+  </div>
+  <div class="nav-sec"><a href="#chag">הֶחָג</a></div>
+  <div class="nav-sec"><a href="#meta">נְתוּנֵי בִּצּוּעַ</a></div>
+  <div class="nav-sec"><a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#shir">הַשִּׁיר</a></div>
+  <div class="nav-sec"><a href="#mekorot">אִמּוּת מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<!-- ══ [3] SPEZIFISCHER HEADER ══ -->
+<div class="page-header">
+  <div class="chag-tag">סֻכּוֹת · Sukkot · Karte III-1 von 13<span class="priority-badge p-high">Mitzvah des Tages</span></div>
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · שַׁעַר הַשִּׂמְחָה וְהַקָּהָל</div>
+  <div class="song-crest">
+    <span class="crest-num">י</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-sef">תִּפְאֶרֶת</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-av">נְטִילַת לוּלָב וְאֶתְרוֹג</span>
+  </div>
+  <div class="page-he">נְטִילַת לוּלָב וְאֶתְרוֹג</div>
+  <div class="page-de">Tiferet — Was gebunden wird, hält zusammen · sephardische Ordnung der Berachah</div>
+
+  <div class="epigraph">
+    <div class="epigraph-he">וּלְקַחְתֶּם לָכֶם בַּיּוֹם הָרִאשׁוֹן פְּרִי עֵץ הָדָר, כַּפֹּת תְּמָרִים וַעֲנַף עֵץ עָבֹת וְעַרְבֵי נָחַל</div>
+    <div class="epigraph-src">וַיִּקְרָא כ״ג:מ׳ · Vayikra 23:40</div>
+  </div>
+
+  <div class="sec-graphic">
+    <span class="sec-chip">I · שַׁעַר הַתְּמִידִים וְהַמּוּסָפִים</span>
+    <span class="sec-chip">II · שַׁעַר הַנְּסָכִים וְהַמַּיִם</span>
+    <span class="sec-chip on">III · שַׁעַר הַשִּׂמְחָה וְהַקָּהָל</span>
+  </div>
+
+  <div class="sefirot-ladder">
+    <span class="sef-step">כֶּתֶר</span><span class="sef-step">חׇכְמָה</span><span class="sef-step">בִּינָה</span>
+    <span class="sef-step">חֶסֶד</span><span class="sef-step">גְּבוּרָה</span><span class="sef-step on">תִּפְאֶרֶת</span>
+    <span class="sef-step">נֵצַח</span><span class="sef-step">הוֹד</span>
+    <span class="sef-step">יְסוֹד</span><span class="sef-step">מַלְכוּת</span>
+  </div>
+
+  <p class="page-desc">
+    <strong>Diese Mitzwah ist die einzige Sukkot-Avodah, die heute vollständig ausgeführt werden
+    kann und keinen Ersatz braucht.</strong> Vier Arten in einer Hand — Etrog, Lulav, drei Hadassim,
+    zwei Arawot —, und sie gleichen einander überhaupt nicht. Tiferet ist die Sefirah der Mitte, die
+    Verschiedenes zusammenhält, ohne es gleichzumachen; die vier Arten sind das älteste Bild dafür.
+    <br><br>
+    <strong>Der Prüfpunkt dieser Karte ist die Reihenfolge.</strong> Weil die Berachah gesprochen
+    wird, bevor die Mitzwah vollzogen ist, greift man sephardisch <em>zuerst nur das Lulav-Bündel in
+    die rechte Hand</em>, dann die Berachah <em>al netilat lulav</em>, am ersten Tag zusätzlich
+    Schehechejanu — und <em>erst danach</em> den Etrog in die linke Hand, mit dem Pitom nach oben.
+    Wer den Etrog vor der Berachah aufnimmt, hat die sephardische Ordnung verfehlt, und das steht
+    hörbar im Lied.
+    <br><br>
+    Für die Achse <em>קׇרְבָּן ↔ בְּרָכָה</em> kehrt sich hier alles um: die übrigen Karten des
+    Zyklus enden auf <em>ich habe nichts als einen Mund und eine Berachah</em>. Diese endet auf
+    <strong><em>ich habe eine Hand und eine Berachah</em></strong> — denn sie wird vollzogen und
+    nicht ersetzt. Der Schluss löst trotzdem nicht auf.
+  </p>
+
+  <div class="chag-chain">
+    יְסוֹד · הוֹד · חֶסֶד · תִּפְאֶרֶת · גְּבוּרָה · בִּינָה · חׇכְמָה · כֶּתֶר · נֵצַח · תִּפְאֶרֶת · חֶסֶד · מַלְכוּת · כֶּתֶר
+  </div>
+</div>
+
+<!-- ══ [4] GENERELLER HEADER — in allen dreizehn Sukkot-Liedern wortgleich ══ -->
+<div class="gen-header" id="chag">
+  <div class="gh-he">סֻכּוֹת — זְמַן שִׂמְחָתֵנוּ · חַג הָאָסִיף</div>
+  <div class="gh-de">Sukkot — Zeman Simchatenu · Avodat Beit HaMikdash · Fokus: Musafim ·
+  Nesachim · Nisuch HaMayim · Aravah · Lulav · Schemini Atzeret · Hakhel</div>
+  <div class="gh-src">Quellen: Vayikra 23:33–43 · Bamidbar 29:12–38 · Devarim 16:13–17, 31:10–13 ·
+  Mischna Sukkah 3–5 · Sotah 7:8 · Talmud Sukkah 43b–56a · Ta'anit 2b–3a · Rambam Temidin
+  uMussafin 10 · Schofar Sukkah weLulav 6–8 · Chagigah 1–3 · Raschasch Nahar Schalom · Ramchal ·
+  Or HaChaim · Ben Isch Chai · Kaf HaChaim</div>
+  <div class="gh-verse">וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה — יְשַׁעְיָהוּ י״ב:ג׳</div>
+  <div class="gh-pair">הַמִּקְדָּשׁ הַשְּׁלִישִׁי / Dritter Tempel</div>
+</div>
+
+<!-- ══ [5] TEMPO & SCHLAGWÖRTER ══ -->
+<div class="meta-box" id="meta">
+  <div class="meta-title">נְתוּנֵי בִּצּוּעַ — Tempo &amp; Schlagwörter</div>
+  <div class="bpm-grid">
+    <div class="bpm-cell"><div class="bpm-val">70</div><div class="bpm-lbl">BPM</div></div>
+    <div class="bpm-cell"><div class="bpm-val">רָאסְט</div><div class="bpm-lbl">Maqam</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4/4</div><div class="bpm-lbl">unmetrisch gehalten</div></div>
+    <div class="bpm-cell"><div class="bpm-val">5:00</div><div class="bpm-lbl">Dauer ca.</div></div>
+  </div>
+  <div class="kw-row"><b>Musik &amp; Klang:</b> Solo-Oud · Rast · <b>vierteilige Phrase, jede
+  Teil-Phrase eine Art, alle vier in derselben Tonart, keine dominiert</b> · stetig, aber ungemessen ·
+  feste Artikulation · gebunden, aufrecht, in der Hand gehalten</div>
+  <div class="kw-row"><b>Inhalt &amp; Thema:</b> Vier Arten, eine Mitzwah · sephardische
+  Bindeordnung · <b>erst das Bündel, dann die Berachah, dann der Etrog</b> · Schehechejanu nur am
+  ersten Tag · nicht an Schabbat</div>
+  <div class="kw-row"><b>עִבְרִית:</b> אַרְבַּעַת הַמִּינִים · לוּלָב · אֶתְרוֹג · תִּפְאֶרֶת · שֶׁהֶחֱיָנוּ</div>
+</div>
+
+<!-- ══ [6] SEKTIONS-NAV ══ -->
+<div class="sec-nav">
+  <a href="#chag">הֶחָג</a>
+  <a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a>
+  <a href="#shir">הַשִּׁיר</a>
+  <a href="#mekorot">אִמּוּת מְקוֹרוֹת</a>
+</div>
+
+<!-- ══ [7] QUELLENPRÜFUNG ══ -->
+<div class="crit-box" id="bdika">
+  <div class="crit-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung dieser Karte</div>
+  <div class="crit-title-de">Nur die Punkte, die Karte III-1 betreffen. Der Prüfpunkt dieser Karte ist die Reihenfolge der Berachah.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert — der Prüfpunkt dieser Karte</span><strong>Punkt 8 · סֵדֶר הַבְּרָכָה.</strong>
+  Die Berachah wird gesprochen, <em>bevor</em> die Mitzwah vollzogen ist. Deshalb der sephardische
+  Griff: <strong>zuerst nur das Lulav-Bündel in die rechte Hand — dann die Berachah
+  <em>al netilat lulav</em>, am ersten Tag zusätzlich Schehechejanu — und erst danach der Etrog in
+  die linke Hand, mit dem Pitom nach oben</strong>; dann zusammenführen und schütteln. Ben Isch Chai
+  (Schanah Rischonah, Ha'azinu) und Kaf HaChaim (Orach Chaim 651) geben diese Reihenfolge. Wer den
+  Etrog vor der Berachah aufnimmt, hat die sephardische Ordnung verfehlt — der Piyut setzt sie in
+  Strophe II Zeile für Zeile um.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Vayikra 23:40 — die vier Arten.</strong>
+  <em>Peri etz hadar, kapot temarim, anaf etz avot, arvei nachal</em> — Etrog, Lulav, drei Hadassim,
+  zwei Arawot. Verbatim im Epigraph und im Refrain. Die Aufzählung steht im Liedtext als
+  <strong>eine Zeile</strong>, weil die Zahl Inhalt ist.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Die sephardische Bindeordnung.</strong>
+  Eine Aravah rechts, eine links, darüber drei Hadassim — einer rechts, einer links, einer auf dem
+  Rückgrat des Lulav, leicht nach rechts geneigt; zusammengehalten mit Ringen aus Lulav-Blättern.
+  Trägt Strophe I vollständig.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Schehechejanu nur am ersten Tag.</strong>
+  Ab dem zweiten Tag ohne. Weil dieses Lied für alle Tage des Chag gilt, <strong>steht die
+  Einschränkung im Liedtext</strong>: <em>וּבַיּוֹם הָרִאשׁוֹן בִּלְבַד מוֹסִיפִים
+  שֶׁהֶחֱיָנוּ</em>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Der Lulav wird an Schabbat nicht genommen.</strong>
+  Mischna Sukkah 4:2 · Rambam, Hilchot Schofar Sukkah weLulav 7:13. Die Einschränkung läuft in der
+  Brücke mit: <em>בְּכָל יוֹם שֶׁאֵינוֹ שַׁבָּת</em>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sieben Tage — die Rechtslage.</strong>
+  Im Mikdasch sieben Tage, außerhalb ein Tag (Mischna Sukkah 3:12 · Rambam ebd. 7:13); heute in Erez
+  Jisrael wie außerhalb sieben Tage nach rabbinischer Anordnung. Der Piyut behauptet keine der
+  Zahlen im Liedtext, sondern spricht von <em>jedem Tag, der nicht Schabbat ist</em> — das ist in
+  beiden Lagen zutreffend.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Die Schüttelrichtungen.</strong>
+  Rambam (Hilchot Schofar Sukkah weLulav 7:9–10) beschreibt das Schütteln in die Richtungen; Ben
+  Isch Chai und Kaf HaChaim geben die sephardische Folge — Süden, Norden, Osten, oben, unten,
+  Westen, je dreimal, mit dem Zurückführen ans Herz. <strong>Der Piyut nennt die Zahl sechs und das
+  Herz</strong>, aber nicht die Folge selbst: sie gehört in die Kawanot, nicht in den Liedtext.
+  Raschasch (Sidur HaRaschasch, Kawanot Netilat Lulav) gibt die Kawanot der Richtungen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Diese Karte ist Vollzug.</strong>
+  Sonderfall C: <strong>kein Konjunktiv</strong>. Diese Mitzwah ist die einzige Sukkot-Avodah, die
+  heute vollständig ausgeführt werden kann und keinen Ersatz braucht. Deshalb weicht die
+  Schlusszeile der Klimax von der Formel des ganzen Zyklus ab: statt <em>ich habe nichts als einen
+  Mund und eine Berachah</em> steht hier <em>ich habe eine Hand und eine Berachah</em>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht unabhängig verifiziert</span><strong>Raschasch — „Sidur HaRaschasch, Kawanot Netilat Lulav".</strong>
+  Der Sidur HaRaschasch ist als Werk gesichert; die konkrete Zuordnung der Schüttel-Kawanot konnte
+  nicht gegen den Primärtext geprüft werden. Sie bleibt im Bestand der Karte und trägt die
+  Praxis-Spalte, wird aber nicht als Beleg im Liedtext verwendet.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Wortlaut nicht gegengelesen</span><strong>Mischna Sukkah 3:1–3:15 · 4:1–4:2 · Talmud Sukkah 29b–37b · Rambam Hilchot Schofar Sukkah weLulav 7:9–13 · Or HaChaim auf Vayikra 23:40 · Ben Isch Chai, Schanah Rischonah, Ha'azinu · Kaf HaChaim, Orach Chaim 651 · Chazon Ovadia, Sukkot.</strong>
+  Alle als Werk und Stelle plausibel und im geprüften Bestand der Karte enthalten; der genaue
+  Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Ben Isch Chai ohne
+  Paragraphenzahl, Kaf HaChaim mit Siman ohne Se'if, Chazon Ovadia ohne Seitenangabe — alles nach
+  Projekt-Regel.</div>
+
+  <div class="add-grid">
+    <div class="add-cell"><b>Ergänzt:</b> Mischna Sukkah 4:2 und Rambam 7:13 zur
+    Schabbat-Einschränkung, im Liedtext mitlaufend.</div>
+    <div class="add-cell"><b>Ergänzt:</b> das Zurückführen ans Herz als Schluss der sechs
+    Richtungen — im Bestand über die Praxis-Spalte angebunden.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> die Sukkah selbst — gehört zu Karte III-2 und
+    wird hier nicht ausgeführt.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> die Hakafot mit dem Lulav — eigene Karte II-4;
+    hier steht nur das Nehmen und Schütteln.</div>
+  </div>
+
+  <div class="vocal-note">
+    <strong>Zur Vokalisierung:</strong> Voller Niqqud in allen Strophen. Kamatz-Katan-Risiko
+    gemieden; die offenen Kamatz-Enden (<em>עֲרָבוֹת · לְמַעְלָה · בִּזְמַנָּהּ ·
+    וּבְרָכָה</em>) tragen die gehaltenen Töne und sind in der Vokalführung genannt. Die
+    Verbatim-Zitate <em>וּלְקַחְתֶּם לָכֶם בַּיּוֹם הָרִאשׁוֹן פְּרִי עֵץ הָדָר</em> (Vayikra
+    23:40) und <em>עַל נְטִילַת לוּלָב</em> stehen zeichengenau — im Epigraph, im Refrain und in
+    Strophe II; das Epigraph führt den Vers vollständig bis <em>וְעַרְבֵי נָחַל</em>.
+    <strong>Die Aufzählung der vier Arten bleibt eine Linie</strong> und darf beim Singen nicht in
+    Glieder zerfallen.
+  </div>
+</div>
+
+<!-- ══ [8] DER LIEDTEXT ══ -->
+<div class="song-section" id="shir">
+
+<div class="section-block">
+  <div class="section-label">I · פְּתִיחָה — Intro</div>
+  <div class="instr-note">[Solo oud, Maqam Rast, steady but unmeasured, firm articulation. Clear and
+  balanced, nothing exaggerated and nothing smoothed over. Whispered. <b>Line one is one unbroken
+  line</b> — the four species are named in a single breath, none of them stressed.]</div>
+  <div class="coda-box coda-whisper">
+    <div class="lyrics-he">
+      <span class="line">אַרְבָּעָה מִינִים בִּשְׁתֵּי יָדַיִם — אֶתְרוֹג, לוּלָב, שְׁלֹשָׁה הֲדַסִּים, שְׁתֵּי עֲרָבוֹת,</span>
+      <span class="line">וְאֵינָם דּוֹמִים זֶה לָזֶה כְּלָל,</span>
+      <span class="line">וְאֵין אֶחָד מֵהֶם מְבַטֵּל אֶת חֲבֵרוֹ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Vier Arten in zwei Händen — Etrog, Lulav, drei Hadassim, zwei Aravot,</span>
+      <span class="line">und sie gleichen einander überhaupt nicht,</span>
+      <span class="line">und keiner von ihnen hebt den anderen auf.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Vayikra 23:40. Die Zahlen sind geprüft: ein Etrog, ein Lulav, drei
+  Hadassim, zwei Arawot. Zeile 3 ist die Sefirah-Aussage — Tiferet hält Verschiedenes zusammen, ohne
+  es gleichzumachen.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">II · בֵּית א — Strophe I</div>
+  <div class="instr-note">[<b>Four-part phrase: each part is one species, all four in the same key,
+  none dominates.</b> Even articulation, no accent on any of the four. Line four is the summary and
+  stays at the same level as the three before it.]</div>
+  <div class="strophe-a">
+    <div class="lyrics-he">
+      <span class="line">עֲרָבָה אַחַת מִיָּמִין, וְאַחַת מִשְּׂמֹאל,</span>
+      <span class="line">וּשְׁלֹשָׁה הֲדַסִּים עֲלֵיהֶן — אֶחָד יָמִין, אֶחָד שְׂמֹאל, וְאֶחָד עַל הַשִּׁדְרָה,</span>
+      <span class="line">וְנוֹטֶה מְעַט לְיָמִין, וְקָשׁוּר בְּטַבָּעוֹת שֶׁל עֲלֵי לוּלָב,</span>
+      <span class="line">וְהַכֹּל אָגוּד — וְלֹא מְעֹרָב.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Eine Aravah rechts, und eine links,</span>
+      <span class="line">und drei Hadassim darüber — einer rechts, einer links, und einer auf dem Rückgrat,</span>
+      <span class="line">und leicht nach rechts geneigt, und gebunden mit Ringen aus Lulav-Blättern,</span>
+      <span class="line">und alles gebunden — und nicht vermischt.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Die sephardische Bindeordnung aus der Praxis-Spalte des Fahrplans. Zeile 4
+  ist die Formulierung des Liedes und kein Zitat: <em>gebunden, nicht vermischt</em> — das ist
+  Tiferet.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">III · בֵּית ב — Strophe II</div>
+  <div class="instr-note">[<b>The order is the point of this card and must be audible.</b> Four
+  steps, each one clearly separated by a breath: bundle — blessing — Schehechejanu (first day only) —
+  etrog. Do not run them together; a listener should be able to follow the sequence.]</div>
+  <div class="strophe-b">
+    <div class="lyrics-he">
+      <span class="line">תְּחִלָּה הָאֲגֻדָּה לְבַדָּהּ בַּיָּמִין, וַעֲדַיִן אֵין אֶתְרוֹג,</span>
+      <span class="line">וְאָז הַבְּרָכָה: עַל נְטִילַת לוּלָב,</span>
+      <span class="line">וּבַיּוֹם הָרִאשׁוֹן בִּלְבַד מוֹסִיפִים שֶׁהֶחֱיָנוּ,</span>
+      <span class="line">וְאַחַר כָּךְ הָאֶתְרוֹג בַּשְּׂמֹאל, וְהַפִּטָּם לְמַעְלָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Zuerst das Bündel allein in der Rechten, und noch kein Etrog,</span>
+      <span class="line">und dann die Berachah: al netilat lulav,</span>
+      <span class="line">und nur am ersten Tag fügt man Schehechejanu hinzu,</span>
+      <span class="line">und danach der Etrog in der Linken, und der Pitom nach oben.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Prüfpunkt 8 vollständig: erst nur das Bündel rechts, <em>al netilat
+  lulav</em>, am ersten Tag Schehechejanu, <em>danach</em> der Etrog links mit dem Pitom nach oben.
+  Ben Isch Chai (Schanah Rischonah, Ha'azinu) · Kaf HaChaim (Orach Chaim 651) · Rambam, Hilchot
+  Schofar Sukkah weLulav Kap. 7. Der Grund steht in der Halacha: die Berachah wird gesprochen, bevor
+  die Mitzwah vollzogen ist.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">IV · פִּזְמוֹן — Refrain ×3</div>
+  <div class="instr-note">[Three times, identical, four-part in the first line. The oud stays in the
+  same key throughout. Do not resolve — the phrase closes the grip, not the piece.]</div>
+  <div class="refrain-box">
+    <div class="lyrics-he">
+      <span class="line">וּלְקַחְתֶּם לָכֶם בַּיּוֹם הָרִאשׁוֹן פְּרִי עֵץ הָדָר —</span>
+      <span class="line">מִצְוָה שֶׁנַּעֲשֵׂית בַּיָּד, וּבְרָכָה שֶׁנֶּאֱמֶרֶת בִּזְמַנָּהּ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und ihr sollt euch am ersten Tag nehmen: eine Frucht des Prachtbaums —</span>
+      <span class="line">eine Mitzwah, die mit der Hand getan wird, und eine Berachah, die zu ihrer Zeit gesagt wird.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Vayikra 23:40, zeichengenau. Die zweite Zeile ist die Achse dieser Karte —
+  und sie steht bewusst gegen das <em>Jehi Ratzon</em> der Ersatz-Karten: dort heißt es
+  <em>כְּאִלּוּ הִקְרַבְנוּ אֶת הַקָּרְבָּן בִּזְמַנּוֹ</em>, hier geschieht es wirklich
+  <em>בִּזְמַנָּהּ</em>.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן</div>
+  <div class="instr-note">[Oud silent for the question, returning from line two. <b>This card is
+  performed, not replaced</b> — line two says so, and it must not sound conditional. Line four is a
+  physical instruction and is sung as one.]</div>
+  <div class="tikkun-box">
+    <div class="tikkun-title-he">מָה נַעֲשֶׂה עַכְשָׁו — לִטֹּל בְּעַצְמֵנוּ, וְלָסֹב בְּכָל רוּחַ</div>
+    <div class="tikkun-title-de">Die eine ausführbare Handlung: an jedem Tag des Chag (außer Schabbat) die vier Arten <em>selbst</em> nehmen — nicht von einem anderen halten lassen — und beim Schütteln bei jeder Richtung tatsächlich den Körper mitdrehen</div>
+    <div class="tikkun-body">
+      Der Tikkun-Typ dieser Karte ist <strong>Vollzug</strong> — Sonderfall C. Hier steht
+      <strong>kein Konjunktiv</strong>: <em>diese Mitzwah ist die einzige Sukkot-Avodah, die heute
+      vollständig ausgeführt werden kann und keinen Ersatz braucht.</em>
+      <br><br>
+      <strong>Selbst nehmen.</strong> Nicht von einem anderen halten lassen, nicht kurz anfassen.
+      Die Mitzwah heißt <em>netilat lulav</em> — Nehmen —, und sie wird nicht durch Zusehen getan.
+      <br><br>
+      <strong>Und beim Schütteln den Körper mitdrehen.</strong> Rambam (Hilchot Schofar Sukkah
+      weLulav 7:9–10) beschreibt das Schütteln in die Richtungen; die sephardische Folge ist Süden,
+      Norden, Osten, oben, unten, Westen, je dreimal, mit dem Zurückführen ans Herz. Raschasch
+      (Sidur HaRaschasch, Kawanot Netilat Lulav) gibt die Kawanot dazu — aber die Handlung selbst
+      verlangt zuerst nur, dass die Drehung wirklich stattfindet.
+      <br><br>
+      <strong>Die Einschränkungen:</strong> nicht an Schabbat (Mischna Sukkah 4:2 · Rambam ebd.
+      7:13). Und die Reihenfolge der Berachah bleibt auch hier: erst das Bündel rechts, dann der
+      Segen, dann der Etrog.
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">אַרְבַּעַת הַמִּינִים</span>
+        <span class="mitzva-tag">לוּלָב</span>
+        <span class="mitzva-tag">אֶתְרוֹג</span>
+        <span class="mitzva-tag">תִּפְאֶרֶת</span>
+        <span class="mitzva-tag">שֶׁהֶחֱיָנוּ</span>
+      </div>
+    </div>
+  </div>
+  <div class="bridge-box">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְאֵין מִקְדָּשׁ וְאֵין מִזְבֵּחַ?</span>
+      <span class="line">זוֹ הַמִּצְוָה שֶׁנִּשְׁאֲרָה שְׁלֵמָה בַּיָּדַיִם,</span>
+      <span class="line">נִטֹּל אוֹתָהּ בְּעַצְמֵנוּ בְּכָל יוֹם שֶׁאֵינוֹ שַׁבָּת,</span>
+      <span class="line">וּבְכָל רוּחַ נָסֹב אֶת הַגּוּף מַמָּשׁ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, wo kein Mikdasch ist und kein Altar?</span>
+      <span class="line">Das ist die Mitzwah, die vollständig in den Händen geblieben ist,</span>
+      <span class="line">wir nehmen sie selbst an jedem Tag, der nicht Schabbat ist,</span>
+      <span class="line">und bei jeder Richtung drehen wir den Körper wirklich mit.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Sonderfall C: Vollzug, kein Ersatz. Mischna Sukkah 4:2 · Rambam, Hilchot
+  Schofar Sukkah weLulav 7:9–13. Die Sukkah selbst gehört zu Karte III-2 und wird hier nicht
+  ausgeführt.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VI · שִׂיא — Klimax</div>
+  <div class="instr-note">[First person, once. <b>The closing line breaks the formula of the whole
+  cycle</b> — every other card ends on <em>nothing but a mouth and a blessing</em>; this one ends on
+  <em>a hand and a blessing</em>. Do not underline it; the change carries itself.]</div>
+  <div class="climax-box">
+    <div class="lyrics-he">
+      <span class="line">אֲנִי הַמַּנִּיחַ לַאֲחֵרִים לְהַחְזִיק בִּשְׁבִילִי,</span>
+      <span class="line">וְהַמִּצְוָה הַזֹּאת אֵינָהּ נַעֲשֵׂית בִּרְאִיָּה,</span>
+      <span class="line">עַל כֵּן אֶטֹּל בְּיָדִי, וְאָסֹב בְּכָל רוּחַ,</span>
+      <span class="line">וְיֵשׁ לִי יָד וּבְרָכָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ich bin es, der andere für sich halten lässt,</span>
+      <span class="line">und diese Mitzwah wird nicht durch Zusehen getan,</span>
+      <span class="line">darum nehme ich mit meiner Hand, und drehe mich in jede Richtung,</span>
+      <span class="line">und ich habe eine Hand und eine Berachah.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Der Wechsel in die erste Person kehrt das Subjekt um. <strong>Die
+  Schlusszeile weicht bewusst von der Formel des Zyklus ab</strong>: die Ersatz-Karten enden auf
+  <em>וְאֵין לִי אֶלָּא פֶּה וּבְרָכָה</em> — hier steht <em>וְיֵשׁ לִי יָד וּבְרָכָה</em>, weil
+  diese Mitzwah vollzogen wird und nicht ersetzt.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VII · קוֹדָה — Outro</div>
+  <div class="instr-note">[Five words, then silence. <b>Do not resolve</b> — Tiferet is the middle
+  line: it holds and does not close. The last tone stays where it is; the four voices simply stop
+  sounding together.]</div>
+  <div class="coda-box">
+    <div class="lyrics-he">
+      <span class="line">וְשֵׁשׁ הָרוּחוֹת נִגְמָרוֹת בַּלֵּב.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und die sechs Richtungen enden am Herzen.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Rambam, Hilchot Schofar Sukkah weLulav 7:9–10 · Ben Isch Chai · Kaf
+  HaChaim, Orach Chaim 651: das Zurückführen ans Herz beschließt die Richtungen. Die Coda übergibt
+  an Karte III-2, in der nicht die Hand, sondern der ganze Körper in der Mitzwah steht.
+  <strong>Löst nicht auf.</strong></div>
+</div>
+
+<div class="berachah-box">
+  <div class="berachah-tag">בִּרְכַּת הַלּוּלָב · vollzogen, nicht ersetzt</div>
+  <div class="berachah-he">בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֺתָיו וְצִוָּנוּ עַל נְטִילַת לוּלָב. וּבַיּוֹם הָרִאשׁוֹן: בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, שֶׁהֶחֱיָנוּ וְקִיְּמָנוּ וְהִגִּיעָנוּ לַזְּמַן הַזֶּה.</div>
+  <div class="berachah-de"><strong>Die einzige Berachah-Box des Zyklus, die nicht an die Stelle einer
+  Avodah tritt, sondern zu ihr gehört</strong> — die Beschriftung sagt es: vollzogen, nicht ersetzt.
+  Sie wird gesprochen, während das Bündel schon in der rechten Hand liegt und der Etrog noch nicht
+  aufgenommen ist. Schehechejanu nur am ersten Tag.</div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="perf-box">
+  <div class="perf-title">הֶעָרוֹת לַבִּצּוּעַ — Aufführungshinweise</div>
+  <div class="perf-field">
+    <div class="perf-lbl">Tempo &amp; Dynamik</div>
+    <div class="perf-txt">70 BPM, 4/4 unmetrisch gehalten — stetig, aber ungemessen, mit fester
+    Artikulation und ohne Schlagwerk. Gebunden, aufrecht, in der Hand gehalten. Keine Steigerung;
+    der Refrain dreimal identisch. Die einzige Stelle mit hörbarer Gliederung ist Strophe II, und
+    dort ist sie inhaltlich: <strong>die vier Schritte der Berachah-Ordnung müssen als vier Schritte
+    hörbar sein</strong>.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Maqam</div>
+    <div class="perf-txt">Rast — klar, ausgewogen, die Mitte. Vier verschiedene Arten in einer Hand
+    brauchen einen Modus, der nichts übertreibt und nichts glättet. <strong>Vierteilige Phrase, jede
+    Teil-Phrase eine Art, alle vier in derselben Tonart, keine dominiert</strong> — das ist die
+    kompositorische Vorgabe des Fahrplans und trägt die Sefirah. Rast erscheint hier zum dritten Mal
+    (nach den Musafim Tag 2–7 und den Nesachim), jeweils durch andere Maqamim getrennt.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Vokalführung</div>
+    <div class="perf-txt">Die offenen Kamatz-Enden tragen die gehaltenen Töne:
+    <em>עֲרָבוֹת</em> (Petichah), <em>לְמַעְלָה</em> (Strophe II), <em>בִּזְמַנָּהּ</em> (Refrain),
+    <em>וּבְרָכָה</em> (Klimax). <strong>Die Aufzählung der vier Arten in der Petichah bleibt eine
+    Linie</strong> — kein Halt zwischen ihnen, keine der vier betont. In Strophe II dagegen wird
+    zwischen den Schritten geatmet: die Reihenfolge ist der Inhalt.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Was nicht vorkommt</div>
+    <div class="perf-txt"><strong>Kein Schofar</strong> — es kommt an Sukkot nicht vor. <strong>Kein
+    Konjunktiv</strong> — diese Karte wird vollzogen, und die Klimax sagt <em>ich habe</em> statt
+    <em>ich habe nichts als</em>. <strong>Die Sukkah selbst</strong> gehört zu Karte III-2 und wird
+    hier nicht ausgeführt. Die Hakafot mit dem Lulav gehören zu Karte II-4 — hier steht nur das
+    Nehmen und Schütteln. Die Folge der sechs Richtungen wird nicht ausgesungen; sie gehört in die
+    Kawanot. Keine Perkussion, keine Trommel, kein fester Beat, kein Chor. Kein Simchat Tora. Und
+    kein Klagen über die Zerstörung — diese Mitzwah ist vollständig geblieben.</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ══ [9] ORNAMENT + FOOTER ══ -->
+<div class="ornament">✦ ✡ ✦</div>
+
+<div class="footer">
+  <div class="footer-chag">נְטִילַת לוּלָב וְאֶתְרוֹג</div>
+  <div class="footer-chain">תִּפְאֶרֶת · רָאסְט · 70 BPM · ca. 5:00 · III-1 von 13</div>
+  <div class="footer-de">
+    Sefer HaParashot · Chagei Beit HaMikdash · Sukkot · Sektion III — Tor der Freude und der
+    Versammlung. Text-Modus B: der Piyut wurde für diese Karte neu geschrieben und ist ab jetzt fix.
+    Leitstelle Vayikra 23:40 — vier Arten, eine Mitzwah. Tikkun-Typ: <strong>Vollzug</strong> —
+    Sonderfall C; diese Mitzwah ist die einzige Sukkot-Avodah, die heute vollständig ausgeführt
+    werden kann und keinen Ersatz braucht, und deshalb endet ihre Klimax auf <em>ich habe eine Hand
+    und eine Berachah</em> statt auf die Formel des übrigen Zyklus. Prüfpunkt 8 im Liedtext
+    umgesetzt: erst das Bündel rechts, dann die Berachah, am ersten Tag Schehechejanu, danach der
+    Etrog links mit dem Pitom nach oben. Nicht an Schabbat. Löst nicht auf. Nussach Zadoq ·
+    sephardische Autorität · Maqam-Tradition Aleppo–Jerusalem–Damaskus–Marokko–Jemen · Tetragramm
+    durchgängig als אֲדֹנָי · Maschiach ben David · Stand August 2026.
+  </div>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+<!-- ══ [10] QUELLENVERIFIKATION ══ -->
+<div class="sources-box" id="mekorot">
+  <div class="src-title">אִמּוּת מְקוֹרוֹת — Quellenverifikation dieses Liedes</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Vayikra 23:40</b> —
+  <em>peri etz hadar, kapot temarim, anaf etz avot, arvei nachal</em>. Verbatim im Epigraph und im
+  Refrain. Trägt Petichah und Refrain.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Der Prüfpunkt dieser Karte</span><b>Punkt 8 ·
+  die Reihenfolge der Berachah</b> — erst nur das Bündel in die rechte Hand, dann
+  <em>al netilat lulav</em>, am ersten Tag zusätzlich Schehechejanu, <b>danach</b> der Etrog in die
+  linke Hand mit dem Pitom nach oben. Ben Isch Chai (Schanah Rischonah, Ha'azinu) · Kaf HaChaim
+  (Orach Chaim 651). Vollständig in Strophe II umgesetzt.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Rambam, Hilchot Schofar
+  Sukkah weLulav 7:9–13</b> — das Schütteln in die Richtungen; die Geltung im Mikdasch sieben Tage,
+  außerhalb ein Tag; und dass der Lulav an Schabbat nicht genommen wird.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Mischna Sukkah 3:12 ·
+  4:2</b> — die Tagesgeltung und die Schabbat-Einschränkung. Der Piyut behauptet keine Tageszahl,
+  sondern spricht von <em>jedem Tag, der nicht Schabbat ist</em>.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt</span><b>Die sephardische
+  Bindeordnung</b> — eine Aravah rechts, eine links, drei Hadassim darüber (rechts, links, auf dem
+  Rückgrat, leicht nach rechts geneigt), gebunden mit Ringen aus Lulav-Blättern. Trägt Strophe
+  I.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Das Zurückführen ans Herz</b>
+  als Schluss der sechs Richtungen (Ben Isch Chai · Kaf HaChaim, Orach Chaim 651). Trägt die Coda.
+  Die Folge der Richtungen selbst wird nicht ausgesungen — sie gehört in die Kawanot.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht unabhängig verifiziert</span><b>Raschasch,
+  Sidur HaRaschasch — Kawanot Netilat Lulav</b>. Der Sidur ist als Werk gesichert; die konkrete
+  Zuordnung der Schüttel-Kawanot konnte nicht gegen den Primärtext geprüft werden. Im Bestand der
+  Karte belassen, nicht als Beleg im Liedtext verwendet.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Wortlaut nicht gegengelesen</span><b>Mischna
+  Sukkah 3:1–3:15 · 4:1–4:2 · Talmud Sukkah 29b–37b · Or HaChaim auf Vayikra 23:40 · Ben Isch Chai,
+  Schanah Rischonah, Ha'azinu · Kaf HaChaim, Orach Chaim 651 · Chazon Ovadia, Sukkot</b>. Alle als
+  Werk und Stelle plausibel; der genaue Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext
+  gelesen. Ben Isch Chai ohne Paragraphenzahl, Kaf HaChaim mit Siman ohne Se'if, Chazon Ovadia ohne
+  Seitenangabe — alles nach Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt</span><b>Diese Karte ist Vollzug</b> —
+  Sonderfall C. Die Berachah-Box trägt deshalb als einzige des Zyklus die Beschriftung
+  <em>vollzogen, nicht ersetzt</em>, und die Klimax bricht die Schlussformel des Zyklus: statt
+  <em>nichts als ein Mund und eine Berachah</em> steht dort <em>eine Hand und eine Berachah</em>.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verwendet</span><b>Die Sukkah selbst</b>
+  — gehört zu Karte III-2 und wird hier nicht ausgeführt.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verwendet</span><b>Die Hakafot mit dem
+  Lulav</b> — eigene Karte II-4. Hier steht nur das Nehmen und das Schütteln.</div>
+</div>
+
+</div>
+
+
+</body></html>

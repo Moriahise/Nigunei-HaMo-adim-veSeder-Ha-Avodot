@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הַתְחָלַת בְּרֵאשִׁית · חׇכְמָה · מַקָּאם רַאסְט · Simchat Tora III-3 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#08080A;--deep:#0E0E11;--layer:#131316;--card:#101013;
+  --parchment:#f2e8d0;--parch-dim:#c8b898;
+  --ivory:#f4f0e4;--ivory-dim:#a8a498;
+  --silver:#c8c8c4;--silver-dim:#82827c;
+  --text:#a4a49c;
+  /* CHAG SCHEMINI ATZERET / SIMCHAT TORA — Argaman (Purpur des Paroches und des Tora-Mantels) */
+  --chag:#8A6BA8;--chag-lt:#AA8BC8;--chag-dim:#4A3560;
+  --chag-bg:rgba(138,107,168,.08);--chag-bdr:rgba(138,107,168,.36);--chag-glow:rgba(170,139,200,.22);
+  /* SEKTIONS-NUANCE III — Simchat Tora, Pergament-Gold (.tor) — NACH-TEMPEL */
+  --tor:#B0894A;--tor-lt:#D0A96A;--tor-bg:rgba(176,137,74,.08);--tor-bdr:rgba(176,137,74,.36);--tor-glow:rgba(208,169,106,.22);
+  /* MAQAM-AKZENT */
+  --acc:#B0A47A;--acc-lt:#d0c8a4;--acc-bg:rgba(176,164,122,.10);--acc-bdr:rgba(176,164,122,.30);
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(180,175,185,.10) 0%,transparent 48%),radial-gradient(ellipse at 82% 26%,rgba(138,107,168,.09) 0%,transparent 42%),radial-gradient(ellipse at 12% 70%,rgba(170,139,200,.10) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(74,53,96,.10) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(14,14,17,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 11%,rgba(170,139,200,.30) 0%,transparent 100%),radial-gradient(1px 1px at 47% 6%,rgba(138,107,168,.32) 0%,transparent 100%),radial-gradient(1px 1px at 81% 17%,rgba(200,184,152,.24) 0%,transparent 100%),radial-gradient(1px 1px at 26% 43%,rgba(170,139,200,.22) 0%,transparent 100%),radial-gradient(1px 1px at 67% 57%,rgba(138,107,168,.24) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 13% 76%,rgba(170,139,200,.26) 0%,transparent 100%),radial-gradient(1px 1px at 90% 79%,rgba(138,107,168,.22) 0%,transparent 100%),radial-gradient(1px 1px at 36% 89%,rgba(200,184,152,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(8,8,10,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(138,107,168,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(138,107,168,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(138,107,168,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--tor-lt);}
+.nav-sec a:hover{border-bottom-color:var(--tor);}
+.wrap{max-width:1080px;margin:0 auto;padding:60px 44px 130px;position:relative;z-index:1;}
+.chag-tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.24em;text-transform:uppercase;color:var(--chag-lt);border:1px solid var(--chag-bdr);background:var(--chag-bg);border-radius:14px;padding:5px 16px;margin-bottom:20px;}
+.page-header{text-align:center;margin-bottom:44px;padding-bottom:48px;border-bottom:1px solid rgba(138,107,168,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;opacity:.82;}
+.song-crest{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--tor-bdr);background:var(--tor-bg);border-radius:10px;padding:10px 22px;margin-bottom:20px;}
+.crest-num{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--tor-lt);}
+.crest-sep{color:var(--silver-dim);opacity:.5;}
+.crest-sef{font-family:'Frank Ruhl Libre',serif;font-size:1.15em;color:var(--acc-lt);direction:rtl;}
+.crest-av{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;color:var(--parchment);direction:rtl;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.4em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.04em;text-shadow:0 0 70px rgba(138,107,168,.32),0 0 130px rgba(170,139,200,.16);margin-bottom:8px;line-height:1.18;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.06em;color:var(--silver-dim);margin-bottom:22px;}
+.epigraph{max-width:760px;margin:0 auto 26px;padding:18px 24px;border-top:1px solid rgba(138,107,168,.22);border-bottom:1px solid rgba(138,107,168,.22);}
+.epigraph-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--parchment);line-height:1.9;}
+.epigraph-src{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);letter-spacing:.10em;margin-top:8px;}
+.sec-graphic{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0;}
+.sec-chip{font-family:'Cormorant Garamond',serif;font-size:.78em;padding:5px 14px;border-radius:12px;border:1px solid rgba(130,130,124,.28);color:var(--silver-dim);background:rgba(255,255,255,.02);}
+.sec-chip.on{border-color:var(--tor-bdr);color:var(--tor-lt);background:var(--tor-bg);font-weight:600;}
+.sefirot-ladder{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 24px;direction:rtl;}
+.sef-step{font-family:'Frank Ruhl Libre',serif;font-size:.82em;padding:4px 11px;border-radius:10px;border:1px solid rgba(130,130,124,.24);color:var(--silver-dim);}
+.sef-step.on{border-color:var(--acc-bdr);color:var(--acc-lt);background:var(--acc-bg);font-weight:700;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.chag-chain{font-family:'Frank Ruhl Libre',serif;font-size:.92em;direction:rtl;color:var(--parch-dim);margin-top:24px;letter-spacing:.03em;line-height:1.9;}
+.gen-header{background:linear-gradient(135deg,rgba(138,107,168,.10),rgba(8,8,10,.9));border:1px solid var(--chag-bdr);border-radius:10px;padding:24px 28px;margin:34px 0;}
+.gh-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--chag-lt);direction:rtl;margin-bottom:8px;}
+.gh-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;color:var(--silver);line-height:1.7;margin-bottom:12px;}
+.gh-src{font-size:.84em;color:var(--text);line-height:1.75;margin-bottom:14px;}
+.gh-verse{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;direction:rtl;color:var(--parchment);line-height:1.85;padding:12px 16px;background:rgba(0,0,0,.28);border-left:3px solid var(--chag);border-radius:4px;margin-bottom:12px;}
+.gh-pair{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--chag-lt);letter-spacing:.05em;}
+.meta-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:30px 0;}
+.meta-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.bpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;}
+.bpm-cell{text-align:center;padding:14px 8px;border:1px solid var(--acc-bdr);background:var(--acc-bg);border-radius:8px;}
+.bpm-val{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--acc-lt);}
+.bpm-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;color:var(--silver-dim);letter-spacing:.10em;margin-top:4px;}
+.kw-row{font-size:.88em;color:var(--text);line-height:1.8;margin-bottom:6px;}
+.kw-row b{color:var(--ivory-dim);font-weight:600;}
+.suno-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:rgba(200,200,196,.58);margin-top:12px;line-height:1.7;}
+.sec-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 34px;}
+.sec-nav a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;text-decoration:none;color:var(--tor-lt);border:1px solid var(--tor-bdr);background:var(--tor-bg);border-radius:12px;padding:6px 16px;transition:background .2s;}
+.sec-nav a:hover{background:rgba(255,255,255,.05);}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:34px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.clean-note{font-size:.90em;color:var(--text);line-height:1.8;padding:12px 16px;background:rgba(0,0,0,.24);border-radius:6px;margin-bottom:16px;}
+.clean-note strong{color:var(--ivory-dim);}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;}
+.add-cell{font-size:.85em;color:var(--text);padding:10px 14px;background:rgba(0,0,0,.22);border-radius:6px;border:1px solid rgba(255,255,255,.06);line-height:1.65;}
+.add-cell b{color:var(--acc-lt);font-weight:600;}
+.vocal-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:rgba(200,200,196,.60);line-height:1.75;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);}
+.song-section{margin:38px 0;}
+.section-block{margin-bottom:30px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--tor-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:var(--tor-bg);border:1px solid var(--tor-bdr);border-radius:6px 6px 0 0;border-bottom:none;}
+.instr-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:var(--tor-bg);border:1px solid var(--tor-bdr);border-top:none;border-bottom:none;letter-spacing:.03em;line-height:1.6;}
+.strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid var(--tor-bdr);border-top:none;}
+.refrain-box{background:var(--acc-bg);border-color:var(--acc-bdr);}
+.climax-box{background:rgba(0,0,0,.30);}
+.coda-box{background:rgba(0,0,0,.26);}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(130,130,124,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.coda-whisper .lyrics-he .line{opacity:.86;}
+.piyut-ref{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.78em;color:rgba(200,200,196,.56);padding:9px 18px;background:rgba(0,0,0,.30);border:1px solid var(--tor-bdr);border-top:none;border-radius:0 0 6px 6px;line-height:1.6;}
+.tikkun-box{background:linear-gradient(135deg,var(--acc-bg),rgba(8,8,10,.88));border:2px solid var(--acc-bdr);border-radius:10px;padding:24px 26px;margin:0;border-top:none;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver);margin-bottom:12px;}
+.tikkun-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--acc-lt);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:var(--tor-bg);color:var(--tor-lt);border:1px solid var(--tor-bdr);}
+.berachah-box{padding:16px 20px;background:rgba(0,0,0,.34);border:1px solid var(--chag-bdr);border-left:3px solid var(--chag);border-radius:6px;margin:26px 0;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;color:var(--chag-lt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.04em;color:var(--parchment);direction:rtl;line-height:1.9;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;color:var(--silver-dim);margin-top:8px;line-height:1.65;}
+.perf-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.10);border-radius:10px;padding:22px 26px;margin:34px 0;}
+.perf-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.perf-field{margin-bottom:14px;}
+.perf-field:last-child{margin-bottom:0;}
+.perf-lbl{font-family:'Cormorant Garamond',serif;font-size:.70em;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-lt);opacity:.85;margin-bottom:5px;}
+.perf-txt{font-size:.90em;color:var(--text);line-height:1.78;}
+.perf-txt strong{color:var(--ivory-dim);}
+.ornament{text-align:center;color:var(--chag);font-size:.7em;letter-spacing:.7em;margin:44px 0 0;opacity:.55;}
+.footer{margin-top:34px;padding:38px 0;border-top:1px solid rgba(138,107,168,.16);text-align:center;color:var(--silver-dim);}
+.footer-chag{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--chag-lt);margin-bottom:14px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;color:var(--parch-dim);margin-bottom:18px;letter-spacing:.04em;line-height:1.9;}
+.footer-de{font-size:.88em;line-height:1.85;max-width:860px;margin:0 auto 16px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;color:var(--chag-lt);direction:rtl;margin-top:18px;letter-spacing:.12em;text-shadow:0 0 28px var(--chag-glow);}
+.sources-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:34px 0 0;}
+.src-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.src-item{font-size:.88em;color:var(--text);line-height:1.75;margin-bottom:9px;padding-left:14px;border-left:1px solid rgba(255,255,255,.08);}
+.src-item:last-child{margin-bottom:0;}
+.src-item b{color:var(--ivory-dim);font-weight:600;}
+.src-flag{font-family:'Cormorant Garamond',serif;font-size:.66em;letter-spacing:.13em;text-transform:uppercase;padding:2px 8px;border-radius:8px;margin-right:7px;}
+@media(max-width:720px){
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(138,107,168,.10);}
+  .page-he{font-size:1.7em;}
+  .bpm-grid{grid-template-columns:repeat(2,1fr);}
+  .add-grid{grid-template-columns:1fr;}
+  .strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(130,130,124,.14);padding-top:14px;margin-top:10px;}
+  .song-crest{flex-direction:column;gap:6px;}
+  .wrap{padding:44px 20px 90px;}
+}
+
+/* NACH-TEMPEL-KENNZEICHNUNG — priority-badge p-ref, nie p-high */
+.nachtempel{display:inline-block;margin:0 0 18px;padding:6px 18px;
+  border:1px solid rgba(64,96,160,.55);border-radius:2px;background:rgba(64,96,160,.10);
+  color:#7a9ad8;font-family:'EB Garamond',Georgia,serif;font-size:.72rem;
+  letter-spacing:.20em;text-transform:uppercase}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">הַתְחָלַת בְּרֵאשִׁית</div>
+    <div class="nav-logo-sub">Simchat Tora · III-3 · Chochma · Rast · 64 BPM · Sijum</div>
+  </div>
+  <div class="nav-sec"><a href="#chag">הֶחָג</a></div>
+  <div class="nav-sec"><a href="#meta">נְתוּנֵי בִּצּוּעַ</a></div>
+  <div class="nav-sec"><a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#shir">הַשִּׁיר</a></div>
+  <div class="nav-sec"><a href="#mekorot">אִמּוּת מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<!-- ══ [3] SPEZIFISCHER HEADER ══ -->
+<div class="page-header">
+  <div class="chag-tag">שִׂמְחַת תּוֹרָה · Simchat Tora · Karte III-3 von 10 · SIJUM DES FAHRPLANS</div>
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · שַׁעַר שִׂמְחַת תּוֹרָה</div>
+  <div class="song-crest">
+    <span class="crest-num">י</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-sef">חׇכְמָה</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-av">הַתְחָלַת בְּרֵאשִׁית</span>
+  </div>
+  <div class="page-he">הַתְחָלַת בְּרֵאשִׁית — חֲתַן בְּרֵאשִׁית</div>
+  <div class="page-de">Chochma — Der erste Punkt · der Zyklus schließt nicht, er beginnt</div>
+
+  <div class="epigraph">
+    <div class="epigraph-he">בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ</div>
+    <div class="epigraph-src">בְּרֵאשִׁית א׳:א׳ · Bereschit 1:1</div>
+  </div>
+
+  <div class="sec-graphic">
+    <span class="sec-chip">I · שַׁעַר הָעֲצֶרֶת</span>
+    <span class="sec-chip">II · שַׁעַר הַגֶּשֶׁם וְהַפְּרֵדָה</span>
+    <span class="sec-chip on">III · שַׁעַר שִׂמְחַת תּוֹרָה (נָאךְ־תֶּמְפֶּל)</span>
+  </div>
+
+  <div class="nachtempel">Nach-Tempel-Karte · priority p-ref · Sijum des Tischrei-Bogens</div>
+
+  <div class="sefirot-ladder">
+    <span class="sef-step">כֶּתֶר</span>
+    <span class="sef-step on">חׇכְמָה</span>
+    <span class="sef-step">בִּינָה</span>
+    <span class="sef-step">חֶסֶד</span>
+    <span class="sef-step">גְּבוּרָה</span>
+    <span class="sef-step">תִּפְאֶרֶת</span>
+    <span class="sef-step">נֵצַח</span>
+    <span class="sef-step">הוֹד</span>
+    <span class="sef-step">יְסוֹד</span>
+    <span class="sef-step">מַלְכוּת</span>
+  </div>
+
+  <p class="page-desc">
+    <strong>Nach-Tempel-Karte.</strong> Unmittelbar nach dem Abschluss von Wesot HaBerachah wird aus
+    einer zweiten Rolle Bereschit gelesen; das Ehrenamt heißt Chatan Bereschit und ist wie sein
+    Gegenstück mittelalterlicher Brauch. Der Grund für die unmittelbare Fortsetzung ist einfach und
+    alt: <strong>damit zwischen Ende und Anfang kein Tag liegt</strong>, an dem der Zyklus
+    unterbrochen wäre. Der Jahres-Zyklus beginnt förmlich erst am ersten Schabbat nach dem Chag mit
+    Parascha Bereschit; die Lesung an diesem Tag ist die Eröffnung, nicht die Parascha selbst. Der
+    Musaf des Tages ist derselbe wie an Schemini Atzeret (Bamidbar 29:35–38) — in der Diaspora wird
+    an beiden Tagen derselbe Abschnitt gelesen.<br><br>
+    <strong>Diese Karte schließt den ganzen Tischrei-Bogen.</strong> Rosch Haschana, Jom Kippur,
+    Sukkot, Schemini Atzeret und Simchat Tora — neunundvierzig Avodot über vier Fahrpläne — enden
+    hier. Und der Bogen endet in <strong>Chochma</strong>, dem ersten Punkt, nicht in Malchut und
+    nicht in Keter. Das ist Absicht: der Zyklus schließt nicht mit einer Kadenz, sondern mit einem
+    ersten Punkt.
+    <br><br>
+    <strong>Die kürzeste Karte des Fahrplans.</strong> Musikalisch: eine einzige aufsteigende
+    Phrase, die abbricht, bevor sie ihren Zielton erreicht. Chochma gehört nicht zu den auflösenden
+    Sefirot, und hier fällt das mit dem Inhalt zusammen — der ganze Bogen endet auf einem Ton, der
+    noch nicht angekommen ist.
+  </p>
+
+  <div class="chag-chain">
+    יְסוֹד · מַלְכוּת · גְּבוּרָה · בִּינָה · נֵצַח · חֶסֶד · הוֹד · תִּפְאֶרֶת · כֶּתֶר · חׇכְמָה
+  </div>
+</div>
+
+<!-- ══ [4] GENERELLER HEADER — in allen zehn Simchat-Tora-Liedern wortgleich ══ -->
+<div class="gen-header" id="chag">
+  <div class="gh-he">שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה — הַיּוֹם הַשְּׁמִינִי וְהַיּוֹם שֶׁלֹּא הָיָה בַּמִּקְדָּשׁ</div>
+  <div class="gh-de">Schemini Atzeret &amp; Simchat Tora — Der Abschluss des Tischrei-Bogens · Zehn Avodot ·
+  Fokus: Tamid · Musaf mit dem einen Par · Sa'ir Chatat · Minchah und Nesachim · Tefillat Geschem ·
+  Der achte Tag Schlomos · Pridah min haMizbeach · Hakafot · Sijum · Hatchalah</div>
+  <div class="gh-src">Quellen: Vayikra 23:36 · Bamidbar 28:1–8, 29:35–38 · Melachim I 8:65–66 ·
+  Divrei HaJamim II 7:8–10 · Sacharja 14:16–17 · Tehillim 118:25 · Mischna Sukkah 4:1, 4:5, 4:8 ·
+  Ta'anit 1:1–3 · Megillah 3:5 · Talmud Sukkah 47a–48a, 55b · Ta'anit 2b–6a · Megillah 29b–31b ·
+  Rambam Temidin uMussafin 10 · Schofar Sukkah weLulav 6 · Tefillah 2, 13 · Rashash Nahar Shalom ·
+  Ramchal Mishkney Elyon · Derech Hashem 4 · Or HaChaim · Ben Ish Chai · Kaf HaChaim Orach Chaim 668</div>
+  <div class="gh-verse">בַּיּוֹם הַשְּׁמִינִי עֲצֶרֶת תִּהְיֶה לָכֶם — בַּמִּדְבָּר כ״ט:ל״ה</div>
+  <div class="gh-pair">הַמִּקְדָּשׁ הַשְּׁלִישִׁי / Dritter Tempel</div>
+  <div class="gh-de" style="margin-top:14px;margin-bottom:0"><strong>Zweiteilung des Fahrplans:</strong>
+  Sektionen I und II tragen Beit-HaMikdash-Avodah nach Bamidbar 29:35–38, Mischna Sukkah 4:5 und
+  Melachim I 8:65–66. Sektion III trägt sie nicht — Simchat Tora ist weder in der Tora noch im
+  Talmud erwähnt und erst ab geonischer Zeit fassbar. Diese Karte gehört zu Sektion III und ist
+  <strong>NACH-TEMPEL</strong> — sie trägt keine Beit-HaMikdash-Avodah. Sie steht in diesem
+  Fahrplan, weil der Bogen bis Simchat Tora reichen soll, nicht weil es dafür eine
+  Mikdasch-Quelle gäbe. Priority-Badge: <strong>p-ref</strong>, nie p-high.</div>
+</div>
+
+<!-- ══ [5] TEMPO &amp; SCHLAGWÖRTER ══ -->
+<div class="meta-box" id="meta">
+  <div class="meta-title">נְתוּנֵי בִּצּוּעַ — Tempo &amp; Schlagwörter</div>
+  <div class="bpm-grid">
+    <div class="bpm-cell"><div class="bpm-val">64</div><div class="bpm-lbl">BPM</div></div>
+    <div class="bpm-cell"><div class="bpm-val">רַאסְט</div><div class="bpm-lbl">Maqam · primär</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4/4</div><div class="bpm-lbl">fließend, ohne Zielton</div></div>
+    <div class="bpm-cell"><div class="bpm-val">3:10</div><div class="bpm-lbl">Dauer ca. · kürzeste Karte</div></div>
+  </div>
+  <div class="kw-row"><b>Musik &amp; Klang:</b> Solo-Oud · Rast — klar, offen, ohne Gewicht ·
+  fließend, rubato · <strong>eine einzige aufsteigende Phrase, die abbricht, bevor sie ihren
+  Zielton erreicht</strong> · gewichtslos, erst, absichtlich unfertig</div>
+  <div class="kw-row"><b>Inhalt &amp; Thema:</b> der erste Punkt · zwei Rollen ohne Unterbrechung
+  dazwischen · zwischen Ende und Anfang liegt kein Tag · derselbe Musaf wie an Schemini Atzeret ·
+  heute Abend anfangen, nicht morgen früh</div>
+  <div class="kw-row"><b>עִבְרִית:</b> בְּרֵאשִׁית · חֲתַן בְּרֵאשִׁית · חׇכְמָה · נְקֻדָּה רִאשׁוֹנָה · בְּלִי הֶפְסֵק</div>
+</div>
+
+<!-- ══ [6] SEKTIONS-NAV ══ -->
+<div class="sec-nav">
+  <a href="#chag">הֶחָג</a>
+  <a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a>
+  <a href="#shir">הַשִּׁיר</a>
+  <a href="#mekorot">אִמּוּת מְקוֹרוֹת</a>
+</div>
+
+<!-- ══ [7] QUELLENPRÜFUNG ══ -->
+<div class="crit-box" id="bdika">
+  <div class="crit-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung dieser Karte</div>
+  <div class="crit-title-de">Nur die Punkte, die Karte III-3 betreffen. Jede Stelle einzeln geprüft; was nicht verifizierbar war, ist als solches ausgewiesen. Diese Karte ist NACH-TEMPEL und schließt den Tischrei-Bogen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Korrigiert</span><strong>Punkt 1 · שִׂמְחַת תּוֹרָה אֵינָהּ עֲבוֹדַת בֵּית הַמִּקְדָּשׁ.</strong>
+  Simchat Tora ist weder in der Tora noch im Talmud erwähnt; es entstand aus dem babylonischen
+  Jahres-Zyklus (Talmud Megillah 29b) und ist erst ab geonischer Zeit fassbar. Sektion III trägt
+  <strong>keine Tempel-Avodah</strong>, Priority-Badge <strong>p-ref</strong>, nie p-high. Das
+  Ehrenamt Chatan Bereschit ist wie sein Gegenstück mittelalterlicher Brauch und in keiner
+  talmudischen Quelle genannt (Punkt 7).</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sonderfall 3 · Zwischen Ende und Anfang liegt kein Tag.</strong>
+  Der Grund für die unmittelbare Fortsetzung ist alt und einfach: damit kein Tag dazwischenliegt, an
+  dem der Zyklus unterbrochen wäre. Talmud Megillah 31a–b behandelt die Lesungen der Festtage;
+  Mischna Megillah 3:5 und Rambam, Hilchot Tefillah Kap. 13 halten die Ordnung fest. Der Piyut sagt
+  es in der Middah — <em>וּבֵין הַסּוֹף לַהַתְחָלָה לֹא עָבַר יוֹם אֶחָד</em> — und es ist zugleich
+  der Kern der Tikkun-Handlung.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Die Lesung an diesem Tag ist die Eröffnung, nicht die Parascha.</strong>
+  Der Jahres-Zyklus beginnt förmlich am ersten Schabbat nach dem Chag mit Parascha Bereschit.
+  Gelesen wird an diesem Tag Bereschit 1:1–2:3. Der Piyut sagt deshalb ausdrücklich, wo die Lesung
+  aufhört (<em>עַד וַיְכֻלּוּ</em>), und behauptet nicht, die Parascha sei gelesen worden. Das ist
+  die naheliegendste Ungenauigkeit an dieser Karte und hier vermieden.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sonderfall 5 · Der Musaf ist derselbe wie an Schemini Atzeret.</strong>
+  Bamidbar 29:35–38. In der Diaspora wird an beiden Tagen derselbe Abschnitt gelesen.
+  <strong>Das Lied erfindet keinen eigenen Musaf</strong> und behandelt ihn überhaupt nicht: die
+  Korbanot dieses Abschnitts sind in den Karten I-1 bis I-4 ausgeführt, und hier wird nichts davon
+  wiederholt. Der Verweis steht im Apparat, damit die Zuordnung nachvollziehbar bleibt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sonderfall 2 · Der Fahrplan endet in Chochma, nicht in Malchut oder Keter.</strong>
+  Rosch Haschana, Jom Kippur, Sukkot, Schemini Atzeret und Simchat Tora — neunundvierzig Avodot über
+  vier Fahrpläne — enden mit dieser Karte. Der Bogen schließt am <em>ersten Punkt</em>: der Zyklus
+  hat keine Kadenz, sondern einen Anfang. Ramchal (Derech Hashem Teil 4) beschreibt die Mo'adim als
+  Kreis und nicht als Linie — was am Ende steht, steht am Anfang. Wer ein Lied zu dieser Karte
+  baut, muss das wissen, und dieses Lied ist danach gebaut: die Chatimah ist die kürzeste der
+  ganzen Reihe und die einzige, die mitten in der Bewegung abbricht.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Abgegrenzt</span><strong>Vollzug, aber Nach-Tempel.</strong>
+  Die Lesung und der Lernbeginn sind heute vollständig ausführbar; es gibt nichts zu ersetzen und
+  keinen Konjunktiv. Zugleich war der Tag nie Avodah im Mikdasch. Beides steht im Lied: der Chesron
+  sagt <em>וְלַיּוֹם הַזֶּה לֹא הָיְתָה עֲבוֹדָה מֵעוֹלָם</em>, der Tikkun sagt
+  <em>וְאֵין זֶה כְּאִלּוּ</em>. <strong>Menachot 110a und Hoschea 14:3 werden hier nicht
+  verwendet</strong> — sie tragen den Ersatz-Tikkun und wären auf dieser Karte falsch.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Bereschit 1:1 wird nicht ausgelegt.</strong>
+  Der Vers steht im Epigraph und in der Petichah, zeichengenau und unkommentiert. <strong>Keine
+  Deutung von בְּרֵאשִׁית</strong> — nicht auf die Tora, nicht auf Jisrael, nicht auf die
+  Chochma. Das ist die Sefirah der Karte: Chochma ist der Punkt vor der Ausbreitung, da, wo noch
+  nichts erklärt ist. Der Piyut sagt es selbst — <em>וְעוֹד אֵין בָּהּ מַה לְּפָרֵשׁ</em>. Ramak
+  (Pardes Rimonim, Scha'ar Erchei HaKinuyim) beschreibt Chochma als den Blitz ohne Gewicht; die
+  Deutung steht im Apparat und nicht im gesungenen Text.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>Punkt 9 · בְּרָכוֹת שֶׁל הַכֹּהֲנִים עַל כָּל קָרְבָּן.</strong>
+  Wie in allen Karten dieser Reihe. Für diese Karte stellt sich die Frage nicht: sie hat kein
+  Korban, und die Berachah, die sie trägt, ist die Chatimah der Birkat HaTorah — ein belegter Text.
+  Es wird nichts konstruiert.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Die Berachah ist bewusst nur die Chatimah.</strong>
+  Die Vorlage setzt für diese Karte nicht die volle Birkat HaTorah, sondern allein ihren Schluss —
+  <em>בָּרוּךְ אַתָּה אֲדֹנָי, נוֹתֵן הַתּוֹרָה</em>, im Partizip Präsens: <em>der die Tora
+  gibt</em>, nicht gab. Die volle Berachah steht in Karte III-2. Das ist keine Kürzung, sondern die
+  Fortsetzung derselben Berachah über zwei Karten hinweg, und es entspricht genau dem, was an
+  diesem Tag zwischen den beiden Rollen geschieht.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Wortlaut nicht gegengelesen</span><strong>Ramak, Pardes Rimonim, Scha'ar Erchei HaKinuyim · Ramchal, Derech Hashem Teil 4 · Ben Isch Chai, Schanah Rischonah, Wesot HaBerachah · Kaf HaChaim, Orach Chaim 669 · Rambam, Hilchot Tefillah Kap. 13.</strong>
+  Alle als Werk und Stelle plausibel und im geprüften Bestand der Karte enthalten; der genaue
+  Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Scha'ar Erchei HaKinuyim ohne
+  Kapitelzahl, Ben Isch Chai ohne Paragraphenzahl, Kaf HaChaim mit Siman ohne Se'if, Rambam mit
+  Kapitel ohne Halachah-Zahl — nach Projekt-Regel: lieber ohne Angabe als falsch.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Bewusst nicht datiert</span><strong>Der Ursprung des Brauchs.</strong>
+  Wann und wo Chatan Bereschit aufkam, ist in diesem Lied <strong>nicht</strong> datiert.
+  „Mittelalterlich" ist die Angabe des Fahrplans und wird übernommen; eine genauere Zuschreibung an
+  eine Gemeinde, ein Jahrhundert oder eine Autorität wäre erfunden — dieselbe Zurückhaltung wie in
+  Karte III-1.</div>
+
+  <div class="add-grid">
+    <div class="add-cell"><b>Ergänzt:</b> die Angabe, wo die Lesung endet (Bereschit 2:3,
+    <em>וַיְכֻלּוּ</em> bis zur Heiligung des siebten Tages) — im Fahrplan-Bestand über
+    „Bereschit 1:1–2:3" angebunden, hier im gesungenen Text ausdrücklich gemacht.</div>
+    <div class="add-cell"><b>Ergänzt:</b> Ramchals Bild vom Kreis statt der Linie für die
+    Sefirah-Begründung; im Apparat geführt, nicht im Liedtext zitiert.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> Menachot 110a · Hoschea 14:3 — Grundlage des
+    Ersatz-Tikkun; diese Karte ist Vollzug.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> der Musaf-Inhalt (I-1 bis I-4), die Hakafot
+    (III-1), der Sijum und der Tod MoschES (III-2), Kol HaNe'arim (aschkenasisch).</div>
+  </div>
+
+  <div class="vocal-note">
+    <strong>Zur Vokalisierung:</strong> Voller Niqqud in allen sieben Abschnitten. Kein Kamatz
+    Katan (U+05C7) und kein Cholam Chaser (U+05BA) im gesungenen Text. Das betrifft diese Karte
+    besonders: der Name ihrer Sefirah wird im Apparat und in der Sefirot-Leiter als
+    <em>חׇכְמָה</em> mit U+05C7 geschrieben, im <strong>gesungenen</strong> Pizmon dagegen als
+    <em>חָכְמָה</em> mit gewöhnlichem Kamatz. Ebenso <em>קָרְבָּן</em>. Die gehaltenen Töne liegen
+    auf den offenen Enden <em>הָרִאשׁוֹנָה · פְּתוּחָה · נְשִׁימָה · מַחֲתָה · הַבְטָחָה</em>. Der
+    Epigraph-Vers Bereschit 1:1 steht zeichengenau und ohne Zusatz. Die Schlusszeile endet auf
+    <em>מַגִּיעַ</em> mit Patach furtivum — kurz, offen, <strong>nicht</strong> ausgesungen.
+  </div>
+</div>
+
+<!-- ══ [8] DER LIEDTEXT ══ -->
+<div class="song-section" id="shir">
+
+<div class="section-block">
+  <div class="section-label">I · פְּתִיחָה — Intro · Anruf des Tages</div>
+  <div class="instr-note">[Solo oud, Maqam Rast, moderate flowing pace, rubato. If this follows III-2
+  in performance, it begins straight out of that unresolved tone, with no pause at all — that is the
+  content of the card. Clear, weightless, middle register.]</div>
+  <div class="coda-box coda-whisper">
+    <div class="lyrics-he">
+      <span class="line">עוֹד לֹא נִגְמְרָה גְּלִילַת הַסֵּפֶר הָרִאשׁוֹן,</span>
+      <span class="line">וּכְבָר עוֹמֶדֶת הַסֵּפֶר הַשֵּׁנִי פָּתוּחַ,</span>
+      <span class="line">וְקוֹרְאִים: בְּרֵאשִׁית בָּרָא אֱלֹהִים.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Noch ist das Zusammenrollen der ersten nicht beendet,</span>
+      <span class="line">und schon steht die zweite offen da,</span>
+      <span class="line">und man liest: Im Anfang schuf Gott.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bereschit 1:1, zeichengenau. Die Petichah ruft den Tag auf, nicht die
+  Person, und der Tag besteht genau aus dieser Überlappung: die eine Rolle ist noch nicht weggelegt,
+  die andere ist schon offen. Kein Datum — in Erez Jisrael fällt dieser Tag auf Schemini Atzeret, in
+  der Diaspora auf den Tag danach.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht</div>
+  <div class="instr-note">[The rising figure establishes itself here. Plain plucking, no ornament.
+  Three lines; do not place a caesura anywhere — the whole strophe is one breath, because the point
+  is that nothing interrupts.]</div>
+  <div class="strophe-a">
+    <div class="lyrics-he">
+      <span class="line">מוֹצִיאִים סֵפֶר שֵׁנִי, וְאֵין הֶפְסֵק בֵּינֵיהֶם,</span>
+      <span class="line">וְקוֹרְאִים אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ וְאֶת הָאוֹר,</span>
+      <span class="line">עַד וַיְכֻלּוּ, וְעַד שֶׁקִּדֵּשׁ אֶת הַשְּׁבִיעִי.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Man holt eine zweite Rolle heraus, und zwischen ihnen ist keine Unterbrechung,</span>
+      <span class="line">und man liest den Himmel und die Erde und das Licht,</span>
+      <span class="line">bis zu „und sie waren vollendet", und bis er den siebten heiligte.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bereschit 1:1–2:3 — die Lesung dieses Tages endet mit der Heiligung des
+  siebten Tages. Der Piyut sagt ausdrücklich, wo sie aufhört, damit sie nicht mit der Parascha
+  Bereschit verwechselt wird, die förmlich erst am ersten Schabbat nach dem Chag gelesen wird
+  (siehe Quellenprüfung). Talmud Megillah 31a–b · Mischna Megillah 3:5 · Rambam, Hilchot Tefillah
+  Kap. 13.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">III · מִדָּה — Strophe II · Das Maß</div>
+  <div class="instr-note">[The figure continues, unchanged and unhurried. The numbers are spoken, one
+  tone each. The last line is the measurement that this whole card is about, and it measures an
+  absence: zero.]</div>
+  <div class="strophe-b">
+    <div class="lyrics-he">
+      <span class="line">מִלָּה אַחַת בַּתְּחִלָּה, וְאַחֲרֶיהָ הַכֹּל,</span>
+      <span class="line">שִׁבְעָה יָמִים עַד וַיְכֻלּוּ,</span>
+      <span class="line">וּבֵין הַסּוֹף לַהַתְחָלָה לֹא עָבַר יוֹם אֶחָד.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ein einziges Wort am Anfang, und danach alles,</span>
+      <span class="line">sieben Tage bis „und sie waren vollendet",</span>
+      <span class="line">und zwischen dem Ende und dem Anfang verging nicht ein Tag.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bereschit 1:1–2:3. Die dritte Zeile ist Sonderfall 3 der Karte: der Grund
+  für die unmittelbare Fortsetzung ist alt und einfach — damit kein Tag dazwischenliegt, an dem der
+  Zyklus unterbrochen wäre. Sie ist zugleich der Kern der Tikkun-Handlung.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht</div>
+  <div class="instr-note">[Sung three times, identical each time — no rise, no added ornament, same
+  register. The oud drops to a single held tone under the words. This is the axis of the song:
+  korban and berachah — and the second line describes the one moment this whole plan has been
+  moving toward.]</div>
+  <div class="refrain-box">
+    <div class="lyrics-he">
+      <span class="line">קָרְבָּן הָיָה נִגְמָר, וְנִשְׁאַר הָאֵפֶר,</span>
+      <span class="line">וּבְרָכָה נִגְמֶרֶת וּמַתְחִילָה בְּאוֹתָהּ נְשִׁימָה,</span>
+      <span class="line">כִּי הַחָכְמָה הִיא נְקֻדָּה, וְעוֹד אֵין בָּהּ מַה לְּפָרֵשׁ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ein Korban war zu Ende, und zurück blieb die Asche,</span>
+      <span class="line">und eine Berachah endet und beginnt in derselben Atmung,</span>
+      <span class="line">denn Chochma ist ein Punkt, und es gibt daran noch nichts zu erklären.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Die Achse dieses Liedes, wie in der Anweisung vorgegeben:
+  <em>קָרְבָּן ↔ בְּרָכָה</em>. Die zweite Zeile beschreibt buchstäblich, was an diesem Tag
+  geschieht: die Berachah nach Wesot HaBerachah und die Berachah vor Bereschit stoßen aneinander,
+  ohne dass ein Tag dazwischenliegt. Die dritte gibt die Sefirah-Begründung nach Ramak (Pardes
+  Rimonim) — Chochma ist der Punkt vor der Ausbreitung, da, wo noch nichts erklärt ist — und ist
+  zugleich die Begründung dafür, dass dieses Lied Bereschit 1:1 <strong>nicht auslegt</strong>.
+  Alle drei Zeilen sind neu formuliert und kein Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">V · חֶסְרוֹן — Brücke · Was heute fehlt</div>
+  <div class="instr-note">[The oud stops. The bridge is spoken over silence; a single tone returns
+  only for the last line. The second line is the hardest sentence of the section and must be said
+  completely flatly. The third line lists — and what it lists is very little, and that is right.]</div>
+  <div class="bridge-box">
+    <div class="lyrics-he">
+      <span class="line">אֵין מִזְבֵּחַ, וְאֵין אֵפֶר, וְאֵין מַחְתָּה,</span>
+      <span class="line">וְלַמַּעֲבָר הַזֶּה לֹא הָיְתָה עֲבוֹדַת מִזְבֵּחַ מֵעוֹלָם,</span>
+      <span class="line">וְנִשְׁאֲרוּ: שְׁתֵּי יְרִיעוֹת, וְרֶגַע אֶחָד בֵּינֵיהֶן.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Kein Altar, keine Asche, keine Feuerpfanne,</span>
+      <span class="line">und dieser Tag hatte niemals eine Avodah,</span>
+      <span class="line">und geblieben sind: zwei Pergamente, und ein Augenblick zwischen ihnen.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Zusatzregel dieser Karte: der Chesron trägt hier eine besondere Last — was
+  fehlt, ist nicht ein Tier und nicht ein Gerät, sondern die Avodah selbst. Diese Karte hatte nie
+  eine (Punkt 1). Das wird benannt und nicht beklagt; die dritte Zeile folgt der Stilregel und zählt
+  auf, was geblieben ist. Es ist die kürzeste Restliste des ganzen Fahrplans, und der
+  <em>Augenblick</em> darin ist der Gegenstand der Karte.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VI · תִּקּוּן — Gescher · Was an seine Stelle tritt</div>
+  <div class="instr-note">[First person enters here for the only time. Do not raise the volume —
+  raise the clarity. The oud plays single notes between the lines, never under them. Tikkun-Typ:
+  VOLLZUG.]</div>
+  <div class="tikkun-box">
+    <div class="tikkun-title-he">מַעֲשֵׂה הַתִּקּוּן — לִקְבֹּעַ סֵדֶר לִמּוּד לַשָּׁנָה וּלְהַתְחִיל בּוֹ בְּאוֹתוֹ עֶרֶב</div>
+    <div class="tikkun-title-de">Die eine ausführbare Handlung: am Abend nach Simchat Tora einen konkreten Lernplan für das kommende Jahr festlegen — ein Buch, ein Traktat, eine Seitenzahl pro Tag — und mit der ersten Einheit noch am selben Abend beginnen. Nicht am nächsten Morgen</div>
+    <div class="tikkun-body">
+      Der Tikkun-Typ dieser Karte ist <strong>Vollzug</strong>. Es gibt nichts zu ersetzen und
+      keinen Konjunktiv. Menachot 110a und Hoschea 14:3 tragen den Ersatz-Tikkun der Karten I-1 bis
+      I-4 und II-3 und werden hier nicht angerufen.
+      <br><br>
+      <strong>Die Handlung ist der Zeitpunkt, nicht der Plan.</strong> Einen Lernplan zu fassen ist
+      leicht und geschieht jedes Jahr; ihn <em>noch am selben Abend</em> zu beginnen, ist die ganze
+      Anweisung. Der Punkt dieses Tages ist, dass zwischen Ende und Anfang nichts liegt — und wer
+      den Plan auf den nächsten Morgen verschiebt, hat genau den Tag eingefügt, den der Brauch
+      vermeidet. Konkret heißt das: ein Buch, ein Traktat, eine Seitenzahl pro Tag. Keine Absicht,
+      keine Vornahme, keine Größenordnung, sondern eine erste Einheit.
+      <br><br>
+      Ramchal (Derech Hashem, Teil 4) beschreibt die Mo'adim als Kreis und nicht als Linie: was am
+      Ende steht, steht am Anfang. Ramak (Pardes Rimonim, Scha'ar Erchei HaKinuyim) beschreibt
+      Chochma als den Blitz ohne Gewicht, aus dem alles Weitere hervorgeht — ein Punkt, an dem noch
+      nichts ausgebreitet ist. Beides gehört in den Apparat und nicht in den Abend: <strong>wer am
+      Anfang deutet, statt anzufangen, hat noch nicht angefangen.</strong>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">בְּרֵאשִׁית</span>
+        <span class="mitzva-tag">חֲתַן בְּרֵאשִׁית</span>
+        <span class="mitzva-tag">חׇכְמָה</span>
+        <span class="mitzva-tag">נְקֻדָּה רִאשׁוֹנָה</span>
+        <span class="mitzva-tag">בְּלִי הֶפְסֵק</span>
+      </div>
+    </div>
+  </div>
+  <div class="climax-box">
+    <div class="lyrics-he">
+      <span class="line">עַל כֵּן אֶקְבַּע הָעֶרֶב מַה אֶלְמַד בַּשָּׁנָה,</span>
+      <span class="line">סֵפֶר אֶחָד, מַסֶּכֶת אַחַת, דַּף לְיוֹם,</span>
+      <span class="line">וְאַתְחִיל אֶת הָרִאשׁוֹן הַלַּיְלָה, וְלֹא מָחָר,</span>
+      <span class="line">וְאֵין זֶה כְּאִלּוּ — זוֹ הַתְחָלָה, וְלֹא הַבְטָחָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Darum lege ich heute Abend fest, was ich in diesem Jahr lernen werde,</span>
+      <span class="line">ein Buch, ein Traktat, eine Seite am Tag,</span>
+      <span class="line">und beginne die erste Einheit heute Nacht, und nicht morgen,</span>
+      <span class="line">und es ist kein „als ob" — es ist ein Anfang, und kein Versprechen.</span>
+    </div>
+  </div>
+  <div class="piyut-ref"><em>וְאֵין זֶה כְּאִלּוּ</em> markiert den Tikkun-Typ Vollzug — dieselbe
+  Wendung wie in II-1, II-2, III-1 und III-2, und hier zum letzten Mal. Die Schlusszeile setzt
+  <em>Anfang</em> gegen <em>Versprechen</em>: das ist der Unterschied, um den es an diesem Abend
+  geht, und zugleich die letzte Aussage des ganzen Fahrplans in der ersten Person.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VII · חֲתִימָה — Coda · Offener Schluss · Sijum des Tischrei-Bogens</div>
+  <div class="instr-note">[Two short lines — the shortest coda of the whole plan. The rising phrase
+  starts and BREAKS OFF before reaching its target note. No cadence, no final tone, no ritardando,
+  no fading. Do not let the oud answer and do not let it return to the tonic of Rast. The last sound
+  of forty-nine avodot is a tone that has not arrived. Silence after.]</div>
+  <div class="coda-box">
+    <div class="lyrics-he">
+      <span class="line">וְהַקּוֹל עוֹלֶה עַל בְּרֵאשִׁית,</span>
+      <span class="line">וְאֵינוֹ מַגִּיעַ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und die Stimme steigt auf über „Im Anfang",</span>
+      <span class="line">und kommt nicht an.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Die Coda löst nicht auf: Chochma gehört nicht zu den auflösenden Sefirot
+  (Chesed · Hod · Malchut), und hier fällt die Regel mit dem Inhalt zusammen. Der ganze
+  Tischrei-Bogen — Rosch Haschana, Jom Kippur, Sukkot, Schemini Atzeret und Simchat Tora, vier
+  Fahrpläne und neunundvierzig Avodot — endet auf einem Ton, der noch nicht angekommen ist. Der
+  Zyklus schließt nicht; er beginnt.</div>
+</div>
+
+<div class="berachah-box">
+  <div class="berachah-tag">חֲתִימַת בִּרְכַּת הַתּוֹרָה</div>
+  <div class="berachah-he">בָּרוּךְ אַתָּה אֲדֹנָי, נוֹתֵן הַתּוֹרָה.</div>
+  <div class="berachah-de">Belegter liturgischer Text — die Chatimah der Birkat HaTorah, keine für
+  diesen Tag konstruierte Formel (siehe Quellenprüfung, Punkt 9). Sie steht hier bewusst
+  <strong>allein</strong>: die volle Berachah trägt Karte III-2, und ihr Schluss trägt diese. Das
+  ist keine Kürzung, sondern dieselbe Berachah über zwei Karten hinweg — genau das, was an diesem
+  Tag zwischen den beiden Rollen geschieht. Der Wortlaut folgt Teil C der Vorlage und ist nicht
+  erweitert; <em>נוֹתֵן</em> steht im Partizip Präsens: der die Tora gibt, nicht gab.</div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="perf-box">
+  <div class="perf-title">הֶעָרוֹת לַבִּצּוּעַ — Aufführungshinweise</div>
+  <div class="perf-field">
+    <div class="perf-lbl">Tempo &amp; Dynamik</div>
+    <div class="perf-txt">64 BPM, fließend und rubato, gewichtslos. <strong>Die kürzeste Karte des
+    Fahrplans</strong> — ca. 3:10, und das ist Absicht: was hier gesungen wird, ist ein Punkt und
+    keine Ausbreitung. Keine Steigerung an irgendeiner Stelle und vor allem kein Aufbau zum Schluss
+    hin; das Stück wird nicht größer, weil es das letzte ist. Wenn es in der Aufführung auf III-2
+    folgt, beginnt es <strong>ohne Pause</strong> aus dessen offenem Ton heraus — das ist der Inhalt
+    der Karte.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Maqam</div>
+    <div class="perf-txt">Rast, <strong>primärer</strong> Maqam der Sefirah Chochma — klar, offen,
+    ohne Gewicht. Rast erscheint hier zum dritten und letzten Mal in diesem Fahrplan, getrennt durch
+    Saba: I-2 (Malchut, sekundär), III-1 (Tiferet, primär) und III-3. Die tragende Regel:
+    <strong>eine einzige aufsteigende Phrase, die abbricht, bevor sie ihren Zielton
+    erreicht</strong>. Kein Maqam-Wechsel. Keine Kadenz — und hier ist das keine Einschränkung,
+    sondern die Aussage.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Vokalführung</div>
+    <div class="perf-txt">Die gehaltenen Töne liegen auf den offenen Enden: <em>הָרִאשׁוֹנָה</em>
+    und <em>פְּתוּחָה</em> (Petichah), <em>נְשִׁימָה</em> (Pizmon), <em>מַחְתָּה</em> (Chesron),
+    <em>הַבְטָחָה</em> (Tikkun). Bereschit 1:1 wird ohne jeden Ausdruck genommen — es ist der
+    bekannteste Vers der Tora, und jede Betonung wäre eine Auslegung. Die Schlusszeile endet auf
+    <em>מַגִּיעַ</em> mit Patach furtivum: <strong>kurz, offen, nicht ausgesungen</strong> — sonst
+    entsteht der Zielton, den das ganze Stück vermeidet.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Was nicht vorkommt</div>
+    <div class="perf-txt"><strong>Keine Auslegung von בְּרֵאשִׁית</strong> — nicht auf die Tora,
+    nicht auf Jisrael, nicht auf die Chochma selbst; der Piyut sagt ausdrücklich, dass daran noch
+    nichts zu erklären ist. <strong>Kein Schluss-Gestus</strong>: keine Kadenz, kein Zielton, kein
+    Ritardando, kein Ausklingen, kein feierliches Innehalten davor — der Bogen endet unangekommen.
+    Kein eigener Musaf: er ist derselbe wie an Schemini Atzeret und wird hier nicht erfunden und
+    nicht behandelt. Kein Kol HaNe'arim (aschkenasisch). Keine Hakafot-Energie (III-1) und kein Tod
+    MoschES (III-2). Kein Schofar, kein Lulav. Keine Perkussion, keine Trommel, kein fester Beat,
+    kein Chor. Und <strong>keine Feierlichkeit darüber, dass etwas zu Ende ist</strong> — es ist
+    nichts zu Ende.</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ══ [9] ORNAMENT + FOOTER ══ -->
+<div class="ornament">✦ ✡ ✦</div>
+
+<div class="footer">
+  <div class="footer-chag">הַתְחָלַת בְּרֵאשִׁית — חֲתַן בְּרֵאשִׁית</div>
+  <div class="footer-chain">חׇכְמָה · רַאסְט · 64 BPM · ca. 3:10 · III-3 von 10 · סִיּוּם</div>
+  <div class="footer-de">
+    Sefer HaParashot · Chagei Beit HaMikdash · Schemini Atzeret / Simchat Tora · Sefer-Buchstabe ד ·
+    Sektion III — שַׁעַר שִׂמְחַת תּוֹרָה, Tor der Tora-Freude. Status:
+    <strong>NACH-TEMPEL</strong> — keine Beit-HaMikdash-Avodah; Chatan Bereschit ist
+    mittelalterlicher Brauch. Priorität: <strong>p-ref</strong> — „Nach-Tempel", nie p-high.
+    Text-Modus B: der Piyut wurde für diese Karte neu geschrieben und ist ab jetzt fix. Achse
+    <em>קָרְבָּן ↔ בְּרָכָה</em>. Leitstelle <em>בְּרֵאשִׁית בָּרָא אֱלֹהִים</em> (Bereschit 1:1),
+    unausgelegt. Der Musaf ist derselbe wie an Schemini Atzeret (Bamidbar 29:35–38) und wird nicht
+    eigens erfunden. Tikkun-Typ: <strong>Vollzug</strong> — ausführbar, aber nie Avodah. Kadenz:
+    nicht erlaubt — Chochma löst nicht auf.
+    <br><br>
+    <strong>Diese Karte schließt den Tischrei-Bogen:</strong> Rosch Haschana · Jom Kippur · Sukkot ·
+    Schemini Atzeret und Simchat Tora — neunundvierzig Avodot über vier Fahrpläne. Der Bogen endet
+    in <strong>Chochma</strong>, dem ersten Punkt, und nicht in Malchut oder Keter. Der Zyklus
+    schließt nicht mit einer Kadenz, sondern mit einem Anfang. Nussach Zadoq · sephardische
+    Autorität · Maqam-Tradition Aleppo–Jerusalem–Damaskus–Marokko–Jemen · Tetragramm durchgängig als
+    אֲדֹנָי · Maschiach ben David · Stand August 2026.
+  </div>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+<!-- ══ [10] QUELLENVERIFIKATION ══ -->
+<div class="sources-box" id="mekorot">
+  <div class="src-title">אִמּוּת מְקוֹרוֹת — Quellenverifikation dieses Liedes</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Kernbefund</span><b>Simchat Tora hat keine
+  Mikdasch-Quelle</b>, und das Ehrenamt Chatan Bereschit ist mittelalterlicher Brauch, in keiner
+  talmudischen Quelle genannt. Das ist kein Mangel des Apparats, sondern der Status der Karte, und
+  es steht sichtbar oben auf der Seite, im Fließtext, im Liedtext und im Footer.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Bereschit 1:1–2:3</b> —
+  der Umfang der Lesung dieses Tages, von <em>בְּרֵאשִׁית בָּרָא</em> bis zur Heiligung des siebten
+  Tages. Verbatim 1:1 im Epigraph und in der Petichah; das Ende der Lesung im Ma'aseh ausdrücklich
+  benannt.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Talmud Megillah 31a–b ·
+  Mischna Megillah 3:5 · Rambam, Hilchot Tefillah Kap. 13</b> — die Lesungen der Festtage und ihre
+  Ordnung. Trägt Ma'aseh und Middah. Rambam mit Kapitel ohne Halachah-Zahl, nach
+  Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt, nicht ausgeführt</span><b>Bamidbar
+  29:35–38</b> — der Musaf des Tages ist derselbe wie an Schemini Atzeret; in der Diaspora wird an
+  beiden Tagen derselbe Abschnitt gelesen. <strong>Das Lied erfindet keinen eigenen Musaf</strong>
+  und behandelt ihn nicht: die Korbanot dieses Abschnitts tragen die Karten I-1 bis I-4.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Präzisiert</span><b>Die Lesung ist die
+  Eröffnung, nicht die Parascha</b> — der Jahres-Zyklus beginnt förmlich am ersten Schabbat nach dem
+  Chag mit Parascha Bereschit. Der Piyut sagt deshalb, wo die Lesung aufhört, und behauptet nicht,
+  die Parascha sei gelesen worden.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt</span><b>Chatimat Birkat HaTorah</b> —
+  belegter Text des sephardischen Siddur, hier bewusst allein, weil die volle Berachah Karte III-2
+  trägt. Nicht konstruiert, nicht erweitert.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Abgrenzung dokumentiert</span><b>Menachot 110a ·
+  Hoschea 14:3</b> — die beiden Säulen des Ersatz-Tikkun. In dieser Karte <strong>nicht
+  verwendet</strong>: ihr Tikkun-Typ ist Vollzug.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Wortlaut nicht gegengelesen</span><b>Ramak,
+  Pardes Rimonim, Scha'ar Erchei HaKinuyim · Ramchal, Derech Hashem Teil 4 · Ben Isch Chai, Schanah
+  Rischonah, Wesot HaBerachah · Kaf HaChaim, Orach Chaim 669</b>. Alle als Werk und Stelle
+  plausibel; der genaue Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen.
+  Scha'ar Erchei HaKinuyim ohne Kapitelzahl, Ben Isch Chai ohne Paragraphenzahl, Kaf HaChaim mit
+  Siman ohne Se'if — nach Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Benannt, nicht übernommen</span><b>Kol
+  HaNe'arim</b> — aschkenasische Praxis. Nach der Projektnorm benannt und nicht als sephardisch
+  ausgegeben; im Liedtext kommt sie nicht vor.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Bewusst nicht ausgelegt</span><b>Bereschit
+  1:1</b> — der Vers steht unkommentiert. Keine Deutung von <em>בְּרֵאשִׁית</em>, in keine Richtung.
+  Das ist die Sefirah der Karte und keine Lücke im Apparat.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Bewusst nicht datiert</span><b>Der Ursprung des
+  Brauchs</b> — „mittelalterlich" ist die Angabe des Fahrplans und wird übernommen. Eine genauere
+  Zuschreibung wäre erfunden; dieselbe Zurückhaltung wie in Karte III-1.</div>
+</div>
+
+</div>
+
+
+</body></html>

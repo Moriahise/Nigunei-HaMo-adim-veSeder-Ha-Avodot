@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>בִּרְכַּת זִכְרוֹנוֹת · חׇכְמָה · מַקָּאם רַאסְט · Rosch Haschana III-3 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#08070A;--deep:#0E0C10;--layer:#141016;--card:#100C14;
+  --parchment:#f2e8d0;--parch-dim:#c8b898;
+  --ivory:#f0e8d8;--ivory-dim:#a89878;
+  --silver:#c8d4e0;--silver-dim:#7a8290;
+  --text:#a8a098;
+  /* CHAG ROSCH HASCHANA — Honig-Gold */
+  --chag:#D4A017;--chag-lt:#F4C047;--chag-dim:#806008;
+  --chag-bg:rgba(212,160,23,.08);--chag-bdr:rgba(212,160,23,.36);--chag-glow:rgba(244,192,71,.22);
+  /* SEKTIONS-NUANCE III — Schofar */
+  --sho:#B8862C;--sho-lt:#D8A654;--sho-bg:rgba(184,134,44,.08);--sho-bdr:rgba(184,134,44,.36);--sho-glow:rgba(216,166,84,.22);
+  --tem:#C09020;--mus:#D4A017;
+  /* MAQAM-FARBEN */
+  --maqam-saba:#B0904A;--maqam-hijaz:#C85050;--maqam-bayat:#A07850;
+  --maqam-rast:#C8A860;--maqam-ajam:#7A9050;--maqam-nahawand:#6080A0;
+  --rast-lt:#E0C88A;
+  /* PRIORITÄT */
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(212,160,23,.14) 0%,transparent 48%),radial-gradient(ellipse at 82% 28%,rgba(200,168,96,.11) 0%,transparent 42%),radial-gradient(ellipse at 12% 68%,rgba(184,134,44,.10) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(192,144,32,.09) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(14,12,16,.84) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 8% 10%,rgba(244,192,71,.38) 0%,transparent 100%),radial-gradient(1px 1px at 48% 5%,rgba(212,160,23,.42) 0%,transparent 100%),radial-gradient(1px 1px at 82% 16%,rgba(224,200,138,.34) 0%,transparent 100%),radial-gradient(1px 1px at 25% 42%,rgba(216,166,84,.32) 0%,transparent 100%),radial-gradient(1px 1px at 68% 58%,rgba(244,192,71,.30) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 12% 75%,rgba(200,168,96,.36) 0%,transparent 100%),radial-gradient(1px 1px at 90% 78%,rgba(212,160,23,.32) 0%,transparent 100%),radial-gradient(1px 1px at 35% 88%,rgba(224,176,64,.28) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(8,7,10,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,160,23,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(212,160,23,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(212,160,23,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--sho-lt);}
+.nav-sec a:hover{border-bottom-color:var(--sho);}
+.wrap{max-width:1080px;margin:0 auto;padding:68px 44px 140px;position:relative;z-index:1;}
+.page-header{text-align:center;margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(212,160,23,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.28em;text-transform:uppercase;margin-bottom:22px;opacity:.85;}
+.sefer-letter{font-family:'Frank Ruhl Libre',serif;font-size:1.35em;color:var(--chag);font-weight:900;display:inline-block;margin-bottom:8px;text-shadow:0 0 30px var(--chag-glow);letter-spacing:.04em;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.5em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.05em;text-shadow:0 0 80px rgba(212,160,23,.36),0 0 140px rgba(216,166,84,.18);margin-bottom:8px;line-height:1.15;}
+.page-sub-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;color:var(--chag-lt);direction:rtl;letter-spacing:.08em;margin-bottom:10px;opacity:.84;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1em;color:var(--silver-dim);margin-bottom:24px;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.meta-box{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:30px 0 0;}
+.meta-item{font-family:'Cormorant Garamond',serif;font-size:.80em;padding:6px 14px;border-radius:12px;background:rgba(212,160,23,.09);color:var(--chag-lt);border:1px solid rgba(212,160,23,.24);letter-spacing:.05em;}
+.meta-item.good{background:rgba(200,168,96,.14);color:var(--rast-lt);border-color:rgba(200,168,96,.34);}
+.song-card{background:var(--layer);border-radius:10px;margin-bottom:40px;overflow:hidden;border:1px solid var(--sho-bdr);transition:border-color .3s,box-shadow .3s;}
+.song-card:hover{border-color:var(--sho);box-shadow:0 8px 32px rgba(0,0,0,.3),0 0 48px var(--sho-glow);}
+.card-top{display:flex;align-items:center;gap:20px;padding:18px 26px;background:rgba(0,0,0,.22);border-bottom:1px solid rgba(255,255,255,.06);}
+.card-num{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;font-weight:700;direction:rtl;display:flex;align-items:center;gap:10px;color:var(--parchment);}
+.card-sefira{font-size:2em;opacity:.32;font-weight:900;}
+.card-titles{flex:1;display:flex;flex-direction:column;gap:4px;}
+.card-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;font-weight:700;direction:rtl;letter-spacing:.04em;color:var(--sho-lt);}
+.card-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);}
+.card-priority{flex-shrink:0;}
+.priority-badge{font-size:.70em;padding:5px 12px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-weight:600;}
+.priority-badge.p-high{background:rgba(200,32,32,.15);color:#ff8080;border:1px solid rgba(200,32,32,.3);}
+.card-body{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid rgba(255,255,255,.05);}
+.col{padding:24px 22px;border-right:1px solid rgba(255,255,255,.05);}
+.col:last-child{border-right:none;}
+.col-head{font-family:'Frank Ruhl Libre',serif;font-size:.82em;font-weight:700;color:var(--parch-dim);letter-spacing:.06em;margin-bottom:12px;text-transform:uppercase;}
+.col-text{font-size:.93em;line-height:1.75;color:var(--text);}
+.col-text strong{color:var(--ivory-dim);font-weight:600;}
+.col-text em{color:var(--silver);font-style:italic;}
+.berachah-box{margin-top:14px;padding:14px 16px;background:rgba(0,0,0,.32);border-left:3px solid var(--chag);border-radius:4px;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.66em;color:var(--chag-lt);letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;color:var(--parchment);direction:rtl;line-height:1.85;letter-spacing:.02em;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);margin-top:8px;line-height:1.6;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:rgba(184,134,44,.12);color:var(--sho-lt);border:1px solid rgba(184,134,44,.24);}
+.maqam-tag{font-family:'Cormorant Garamond',serif;font-size:.84em;padding:6px 14px;border-radius:12px;background:rgba(200,168,96,.14);color:var(--rast-lt);border:1px solid rgba(200,168,96,.30);display:inline-block;margin-top:10px;}
+.source-row{display:flex;gap:14px;padding:16px 26px;background:rgba(0,0,0,.18);align-items:flex-start;}
+.source-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:2px;color:var(--sho);}
+.source-row > div{flex:1;display:flex;flex-direction:column;gap:6px;}
+.source-he{font-family:'Frank Ruhl Libre',serif;font-size:.88em;direction:rtl;color:var(--parchment);line-height:1.6;}
+.source-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:var(--silver-dim);line-height:1.55;}
+.piyut-box{padding:16px 26px;display:flex;gap:14px;align-items:flex-start;background:rgba(184,134,44,.05);border-top:1px solid rgba(184,134,44,.10);}
+.piyut-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:4px;color:var(--sho);}
+.piyut-he{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;line-height:1.7;flex:1;color:var(--sho-lt);}
+.sec-div{display:flex;align-items:center;gap:26px;margin:76px 0 44px;padding:22px 30px;border-radius:8px;position:relative;overflow:hidden;color:var(--sho-lt);background:var(--sho-bg);border:1px solid var(--sho-bdr);}
+.sec-div::before{content:'';position:absolute;inset:0;opacity:.10;z-index:0;background:radial-gradient(ellipse at 20% 50%,currentColor 0%,transparent 60%);}
+.sec-num{font-family:'Frank Ruhl Libre',serif;font-size:3.2em;font-weight:900;opacity:.18;flex-shrink:0;z-index:1;}
+.sec-info{flex:1;display:flex;flex-direction:column;gap:6px;z-index:1;}
+.sec-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.55em;font-weight:700;direction:rtl;letter-spacing:.06em;}
+.sec-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;opacity:.70;line-height:1.5;}
+.info-box{background:rgba(200,168,96,.06);border:1px solid rgba(200,168,96,.24);border-left:4px solid var(--maqam-rast);border-radius:8px;padding:22px 26px;margin:32px 0;}
+.info-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--rast-lt);direction:rtl;margin-bottom:6px;}
+.info-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-bottom:12px;}
+.info-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.info-body strong{color:var(--ivory-dim);}
+.info-body em{color:var(--rast-lt);font-style:italic;}
+.section-block{margin-bottom:34px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--sho-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:rgba(184,134,44,.10);border:1px solid rgba(184,134,44,.22);border-radius:6px 6px 0 0;border-bottom:none;}
+.section-label-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:rgba(184,134,44,.10);border:1px solid rgba(184,134,44,.22);border-top:none;border-bottom:none;letter-spacing:.04em;}
+.perf-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.83em;color:rgba(200,212,224,.56);line-height:1.7;padding:12px 18px;background:rgba(0,0,0,.26);border-left:1px solid rgba(184,134,44,.22);border-right:1px solid rgba(184,134,44,.22);}
+.lyrics-block{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid rgba(184,134,44,.22);border-top:none;border-radius:0 0 6px 6px;}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(122,130,144,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.chazarah-box{background:rgba(200,168,96,.09);border:1px solid rgba(200,168,96,.30);border-radius:8px;padding:18px 22px;margin:30px 0;}
+.chazarah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.20em;text-transform:uppercase;color:var(--rast-lt);margin-bottom:10px;opacity:.9;}
+.chazarah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;direction:rtl;color:var(--ivory);line-height:1.95;text-shadow:0 0 34px rgba(200,168,96,.28);}
+.chazarah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-top:8px;}
+.tikkun-box{background:linear-gradient(135deg,rgba(200,168,96,.11),rgba(8,7,10,.86));border:2px solid rgba(200,168,96,.34);border-radius:10px;padding:26px 28px;margin:38px 0;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;font-weight:700;color:var(--rast-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver);margin-bottom:10px;}
+.tikkun-src{font-family:'Frank Ruhl Libre',serif;font-size:.80em;direction:rtl;color:var(--parch-dim);margin-bottom:16px;line-height:1.7;}
+.tikkun-body{font-size:.95em;color:var(--text);line-height:1.88;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--rast-lt);font-style:italic;}
+.crit-box{background:rgba(200,32,32,.055);border:1px solid rgba(200,32,32,.28);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:38px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.suno-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:24px 28px;margin:38px 0;}
+.suno-title{font-family:'Cormorant Garamond',serif;font-size:.74em;letter-spacing:.20em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:14px;}
+.suno-field{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;color:var(--rast-lt);margin:18px 0 8px;opacity:.85;}
+.suno-body{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:rgba(200,212,224,.62);line-height:1.75;}
+.suno-lyr{font-family:'Cormorant Garamond',serif;font-size:.84em;color:rgba(200,212,224,.55);line-height:1.85;white-space:pre-wrap;}
+.closing-box{background:linear-gradient(135deg,rgba(200,168,96,.14),rgba(212,160,23,.10),rgba(8,7,10,.92));border:3px solid rgba(200,168,96,.38);padding:40px;margin-top:70px;margin-bottom:40px;text-align:center;border-radius:14px;}
+.closing-he{font-family:'Frank Ruhl Libre',serif;font-size:1.6em;font-weight:900;color:#ecd8a8;direction:rtl;margin-bottom:18px;text-shadow:0 0 40px rgba(200,168,96,.30);line-height:1.6;}
+.closing-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02em;color:var(--silver);margin-bottom:22px;line-height:1.85;}
+.closing-stats{font-family:'Frank Ruhl Libre',serif;font-size:.92em;color:var(--text);direction:rtl;line-height:2.2;text-align:right;max-width:820px;margin:0 auto;}
+.closing-stats strong{color:#ecd8a8;}
+.footer{margin-top:80px;padding:44px 0;border-top:1px solid rgba(212,160,23,.16);text-align:center;color:var(--silver-dim);}
+.footer-he{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;direction:rtl;color:var(--chag-lt);margin-bottom:20px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--parch-dim);margin-bottom:24px;letter-spacing:.04em;line-height:1.9;}
+.footer p{font-size:.90em;line-height:1.9;max-width:920px;margin:0 auto 18px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.25em;color:var(--chag-lt);direction:rtl;margin-top:24px;letter-spacing:.14em;text-shadow:0 0 30px var(--chag-glow);}
+@media(max-width:720px){
+  .card-body{grid-template-columns:1fr;}
+  .col{border-right:none;border-bottom:1px solid rgba(255,255,255,.05);}
+  .col:last-child{border-bottom:none;}
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(212,160,23,.10);}
+  .page-he{font-size:1.8em;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(122,130,144,.14);padding-top:14px;margin-top:10px;}
+  .closing-he{font-size:1.3em;}
+  .wrap{padding:48px 22px 100px;}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">רֹאשׁ הַשָּׁנָה · א׳</div>
+    <div class="nav-logo-sub">Sefer HaParashot · Chagei Beit HaMikdash · Karte III-3</div>
+  </div>
+  <div class="nav-sec"><a href="#karte">כַּרְטִיס III-3</a></div>
+  <div class="nav-sec"><a href="#piyut">הַפִּיּוּט</a></div>
+  <div class="nav-sec"><a href="#tikkun">מַעֲשֵׂה הַתִּקּוּן</a></div>
+  <div class="nav-sec"><a href="#bikoret">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<div class="page-header">
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · רֹאשׁ הַשָּׁנָה · שַׁעַר הַשּׁוֹפָר · כַּרְטִיס III-3</div>
+  <div class="sefer-letter">א</div>
+  <div class="page-he">בִּרְכַּת זִכְרוֹנוֹת</div>
+  <div class="page-sub-he">חׇכְמָה · מַקָּאם רַאסְט · קׇרְבָּן וּבְרָכָה · עֲשָׂרָה פְּסוּקִים שֶׁל זִכָּרוֹן</div>
+  <div class="page-de">Chochma — Die weise, klare Quelle, aus der das Gedenken Adonais hervorgeht</div>
+  <p class="page-desc">
+    <strong>וְזָכַרְתִּי אֶת בְּרִיתִי — Und ich werde meines Bundes gedenken.</strong>
+    Die zweite der drei Musaf-Berachot. Zehn Verse proklamieren nicht, dass der Mensch sich
+    erinnert, sondern dass <em>Adonai</em> gedenkt: Noach in der Tebah, die Awot, die Akedah, der
+    Brit. Das ist keine Rührung, sondern eine Aussage über die Zeit — was Er „erinnert", war nie
+    weg. Darum trägt die Karte <em>Chochma</em>: die blitzhafte Erkenntnis, in der der ganze Plan
+    auf einmal gegenwärtig ist.
+    <br><br>
+    Der Tikkun-Status dieser Karte ist <strong>VOLLZUG</strong>, nicht Ersatz — und daraus ergibt
+    sich die Achse des Liedes. Bei den Karten I-1 bis II-4 fehlte beides, Korban und Handlung. Hier
+    fehlt <em>nur der Korban</em>: die Berachah selbst wird bis heute vollständig gesprochen, Wort
+    für Wort, mit ihren zehn Pesukim und ihrer Chatimah. Das Lied sagt darum nicht „an seine Stelle
+    tritt etwas", sondern: <em>הַקׇּרְבָּן חָסֵר וְהַבְּרָכָה שְׁלֵמָה</em>.<br></p>
+  <div class="meta-box">
+    <span class="meta-item">סְפִירָה · חׇכְמָה</span>
+    <span class="meta-item">מַקָּאם רַאסְט</span>
+    <span class="meta-item">~62 BPM</span>
+    <span class="meta-item good">Tikkun: VOLLZUG</span>
+    <span class="meta-item">Kadenz: nicht erlaubt — offener Schluss</span>
+    <span class="meta-item">Zehn Pesukim · 3 + 3 + 3 + 1</span>
+  </div>
+</div>
+
+<!-- ══ KARTE III-3 — DER GEPRÜFTE BESTAND AUS DEM FAHRPLAN ══ -->
+<div class="sec-div" id="karte">
+  <span class="sec-num">ב</span>
+  <div class="sec-info">
+    <span class="sec-title-he">שַׁעַר הַשּׁוֹפָר וּבְרָכוֹתָיו — Tor des Schofar und seiner drei Berachot</span>
+    <span class="sec-sub">Sektion III · der akustische und liturgische Höhepunkt · Keter → Malchut → Chochma → Jesod · Saba · Hijaz · Rast · Saba</span>
+  </div>
+</div>
+
+<div class="song-card">
+  <div class="card-top">
+    <div class="card-num"><span class="card-sefira">י</span>חׇכְמָה</div>
+    <div class="card-titles">
+      <span class="card-title-he">בִּרְכַּת זִכְרוֹנוֹת — Die Berachah der Erinnerungen · zehn Pesukim</span>
+      <span class="card-title-de">Chochma — Die weise, klare Quelle, aus der das Gedenken Adonais hervorgeht</span>
+    </div>
+    <div class="card-priority"><span class="priority-badge p-high">Erinnerung</span></div>
+  </div>
+  <div class="card-body">
+    <div class="col">
+      <div class="col-head">Die Halacha</div>
+      <p class="col-text">Mischna Rosch HaSchanah 4:5–6: nach Malchuyot folgt Zichronot — zehn
+      Pesukim, die das Gedenken Adonais an Seine Schöpfung, Seinen Brit mit den Awot und an Israel
+      proklamieren. Die Mischna gibt zwei Regeln: <em>אֵין פּוֹחֲתִין מֵעֲשָׂרָה</em> — nicht weniger
+      als zehn; und <em>אֵין מַזְכִּירִין זִכָּרוֹן שֶׁל פֻּרְעָנוּת</em> — kein Vers des Unheils.
+      Talmud Rosch HaSchanah 32a–b nennt typische Pesukim: Bereschit 8:1 (<em>vayizkor Elohim et
+      Noach</em>), Schemot 2:24, Bamidbar 10:9 (<em>venizkartem lifnei Adonai</em>), Tehillim
+      111:4–5, Tehillim 106:45, Yirmeyahu 2:2, Yechezkel 16:60, und Vayikra 26:42 als zentraler
+      Tora-Pasuk. Die Aufteilung <strong>drei Tora · drei Tehillim · drei Nevi'im · einer
+      abschließend aus der Tora</strong> steht ausdrücklich bei <strong>Rambam, Hilchot Schofar
+      3:8</strong> — dort auch der Zusatz „und wenn er mit einem Navi abgeschlossen hat, ist es
+      gültig". <strong>Shadal</strong> betont in seinem Pirusch zu Bamidbar 10:9 die Bedeutung des
+      <em>zikaron</em> nicht als Adonais Vergessen-und-Erinnern (das wäre anthropomorph), sondern
+      als Manifestation Seiner Haschgachah in der konkreten Zeit — das Gedenken bringt das Ewige
+      ins Hier-und-Jetzt.
+      <br><br><strong>Ergänzung für dieses Lied (Achse Korban ↔ Berachah):</strong> Anders als bei
+      den Karten I-1 bis II-4 steht in der Box dieser Karte eine <em>echte, überlieferte
+      Berachah</em> — die Chatimah <em>zocher haBrit</em>. Nichts daran ist erfunden und nichts
+      rekonstruiert: sie wird heute gesprochen wie damals. Was fehlt, ist ausschließlich das
+      Musaf-Korban, zu dem sie gehörte.</p>
+      <div class="berachah-box">
+        <div class="berachah-tag">חֲתִימַת זִכְרוֹנוֹת · Chatima der Zichronot-Berachah</div>
+        <div class="berachah-he">בָּרוּךְ אַתָּה אֲדֹנָי, זוֹכֵר הַבְּרִית.</div>
+        <div class="berachah-de">Überlieferte Chatimah der zweiten Musaf-Berachah — keine
+        Rekonstruktion und keine Neubildung. Sie steht so im Sidur und wird bis heute gesprochen;
+        darum trägt diese Karte den Status <em>Vollzug</em>.</div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">Sephardische Praxis</div>
+      <p class="col-text"><strong>חׇכְמָה שֶׁל הַזִּכָּרוֹן — Weisheit des Gedenkens</strong><br>
+      Rashash (Sidur HaRashash, Kawanot Zichronot) lehrt: die Zichronot-Berachah trägt die
+      <em>Chochma</em>-Sefirah — die Sefirah der ur-weisen, blitzartigen Erkenntnis, in der der
+      gesamte Schöpfungs- und Heilsplan in einem Akt gegenwärtig ist. Die Zichronot sind nicht
+      „Erinnerungen" im menschlichen Sinn, sondern die aktuelle Gegenwart des göttlichen Plans.
+      Ramchal (Derech Haschem, Teil 2 — Haschgachah) verbindet: Adonais Haschgachah ist nicht
+      zeitgebunden — was Er „erinnert", ist immer schon da, immer schon wirksam. Or HaChaim auf
+      Bereschit 8:1 (<em>vayizkor Elohim et Noach</em>) betont: das göttliche Gedenken ist schon
+      vollzogene Errettung — Sein Erinnern und Sein Handeln sind eins. Ramak (Pardes Rimonim,
+      Scha'ar Erchei HaKinuyim) führt <em>zikaron</em> unter den Begriffen, die auf die oberen
+      Sefirot gedeutet werden. Ben Ish Chai (Schanah Rischonah, <em>Nitzavim</em> — Hilchot Rosch
+      HaSchanah) gibt die sephardische Praxis: bei den Zichronot-Pesukim besonders an die Akedat
+      Yitzchak denken, mit Vayikra 26:42 als zentralem Pasuk.
+      <br><br><strong>Tikkun-Handlung:</strong> Sephardischer Yerushalmi-Aleppo-Marokko-Brauch
+      (Kaf HaChaim Orach Chaim 591) — bei den zehn Zichronot-Pesukim die Augen schließen und an
+      die eigene Generationenkette, an die Brit-Geschichte Israels und an die Vorfahren denken:
+      alle stehen im großen <em>Sefer HaZichronot</em>. Vor der Chatimah, bei
+      Tekiah-Schevarim-Teruah-Tekiah, die Kawanah: möge Adonai der Akedah Awrahams und Yitzchaks
+      gedenken. Sephardischer Brauch aus Aleppo und den Eidot HaMizrach: der Akedah-Pijut
+      <em>Et Scha'arei Ratzon</em> (R. Yehudah ben Schmuel ibn Abbas) wird an Rosch Haschana vor
+      den Tekiot gesungen. Zwischen Rosch HaSchanah und Jom Kippur täglich das Kriat Schema
+      al haMittah mit dem Akedah-Kapitel (Bereschit 22) verbinden. Mesillat Jescharim Perek 18
+      (Chassidut) als Selbst-Auditing lesen.</p>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">זִכְרוֹנוֹת</span><span class="mitzva-tag">חׇכְמָה</span>
+        <span class="mitzva-tag">בְּרִית</span><span class="mitzva-tag">עֲקֵדָה</span>
+        <span class="mitzva-tag">סֵפֶר הַזִּכְרוֹנוֹת</span>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">מַקָּאם — Maqam</div>
+      <p class="col-text"><strong>Maqam Rast</strong> — Chochma als klar, mittelgebahnt, weise
+      ausgewogen. Rast ist der Maqam der königlichen Klarheit, der wohl-strukturierten Erkenntnis,
+      der durchdachten Tora-Lese-Pijutim — passend für die Zichronot, die in zehn klar gegliederten
+      Pesukim das göttliche Gedenken proklamieren. Sephardisch ist Rast der Maqam vieler
+      Akedah-Pijutim, der Brit-Milah-Lieder und der klar strukturierten Haggadah-Stücke.
+      Aleppo-Tradition stimmt die Zichronot-Pesukim oft im Maqam Rast an, mit Übergang zu Sigah für
+      den Akedah-Pijut.
+      <br><br><strong>Stellung im Fahrplan:</strong> Rast erscheint zum zweiten Mal — nach II-1
+      (Musaf Olah, Tiferet). Zwischen beiden liegen Ajam, Bayat, Hijaz und Saba; die Adjazenz-Regel
+      ist gewahrt, denn die Nachbarn dieser Karte sind III-2 (Hijaz) und III-4 (Saba). Derselbe
+      Maqam trägt hier eine andere Sefirah: Tiferet war die königliche Mitte, Chochma ist der
+      Blitz ohne Gewicht. Die Färbung geschieht über Register und Artikulation, nicht über den
+      Modus.</p>
+      <span class="maqam-tag">Rast · ~62 BPM · Weises Gedenken im Brit</span>
+    </div>
+  </div>
+  <div class="source-row">
+    <span class="source-tag">מָקוֹר</span>
+    <div>
+      <span class="source-he">מִשְׁנָה רֹאשׁ הַשָּׁנָה ד׳:ה׳–ו׳, ד׳:ט׳ · רֹאשׁ הַשָּׁנָה ל״ב ע״א–ע״ב · רמב״ם הִלְכוֹת שׁוֹפָר ג׳:ח׳–ט׳ · בְּרֵאשִׁית ח׳:א׳ · בְּרֵאשִׁית כ״ב · שְׁמוֹת ב׳:כ״ד · וַיִּקְרָא כ״ו:מ״ב · בַּמִּדְבָּר י׳:ט׳ · רַשַׁ״שׁ סִידוּר הָרַשַׁ״שׁ כַּוָּנוֹת זִכְרוֹנוֹת · רַמְחַ״ל דֶּרֶךְ הַשֵּׁם חֵלֶק ב׳ · אוֹר הַחַיִּים עַל בְּרֵאשִׁית ח׳:א׳ · אוֹר הַחַיִּים עַל בְּרֵאשִׁית כ״ב · רמ״ק פַּרְדֵּס רִמּוֹנִים שַׁעַר עֶרְכֵי הַכִּנּוּיִים · רַמְחַ״ל מְסִלַּת יְשָׁרִים פֶּרֶק י״ח · בֶּן אִישׁ חַי שָׁנָה רִאשׁוֹנָה נִצָּבִים · כַּף הַחַיִּים אוֹרַח חַיִּים תקצ״א · עֵת שַׁעֲרֵי רָצוֹן — ר׳ יְהוּדָה בֶּן שְׁמוּאֵל אִבְּן עַבַּאס · שד״ל בְּפֵרוּשׁ עַל בַּמִּדְבָּר י׳:ט׳</span>
+      <span class="source-de">Mischna Rosch HaSchanah 4:5–6, 4:9 · Talmud Rosch HaSchanah 32a–b ·
+      Rambam Hilchot Schofar 3:8–9 · Bereschit 8:1 · Bereschit 22 · Schemot 2:24 · Vayikra 26:42 ·
+      Bamidbar 10:9 · Rashash Sidur HaRashash – Kawanot Zichronot · Ramchal Derech Hashem Teil 2 ·
+      Or HaChaim auf Bereschit 8:1 · Or HaChaim auf Bereschit 22 · Ramak Pardes Rimonim, Scha'ar
+      Erchei HaKinuyim · Ramchal Mesillat Jescharim 18 · Ben Ish Chai Schanah Rischonah Nitzavim ·
+      Kaf HaChaim Orach Chaim 591 · Et Scha'arei Ratzon (R. Yehudah ben Schmuel ibn Abbas) ·
+      Shadal Pirusch zu Bamidbar 10:9</span>
+    </div>
+  </div>
+  <div class="piyut-box">
+    <span class="piyut-tag">פָּסוּק</span>
+    <span class="piyut-he">וַיִּקְרָא כ״ו:מ״ב — „וְזָכַרְתִּי אֶת בְּרִיתִי יַעֲקוֹב, וְאַף אֶת בְּרִיתִי יִצְחָק וְאַף אֶת בְּרִיתִי אַבְרָהָם אֶזְכֹּר, וְהָאָרֶץ אֶזְכֹּר"</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">יַעֲקֹב · יִצְחָק · אַבְרָהָם — הַסֵּדֶר הָפוּךְ, וְזוֹ הַכַּוָּנָה</div>
+  <div class="info-title-de">Die Reihenfolge in Vayikra 26:42 läuft rückwärts — und wer sie umdreht, löscht die Pointe</div>
+  <div class="info-body">
+    Der zentrale Pasuk dieser Karte nennt die Awot vom Jüngsten zum Ältesten: <em>Jaakov ·
+    Jitzchak · Awraham</em>. Das ist keine Nachlässigkeit des Verses. Das Gedenken beginnt nicht
+    in der Urzeit und arbeitet sich nach vorn, sondern es beginnt <strong>hier</strong> — bei dem
+    Geschlecht, das gerade steht — und steigt von dort zurück, bis es beim Brit ankommt, der allem
+    vorausging. Deshalb steht in diesem Lied die Reihenfolge nicht chronologisch, und deshalb ist
+    die vierte Strophe von innen nach außen gebaut: <em>Noach in der Tebah, die Awot, die Akedah,
+    der Brit.</em>
+    <br><br>
+    Daraus folgt zugleich die Grenze der Karte. Die <strong>Akedah gehört hierher und nicht zu den
+    Schofrot</strong>: sie ist ein <em>Zikaron</em>, keine Ankündigung. Der Widder und sein Horn
+    verführen dazu, sie zur Karte III-4 zu ziehen — dort geht es aber um das <em>künftige</em>
+    Schofar, nicht um den vergangenen Widder. Der Piyut nennt die Akedah darum ausschließlich in
+    dieser Karte, und er nennt sie im Zusammenhang des Brit, nicht des Klangs.
+  </div>
+</div>
+
+<!-- ══ DER PIYUT — SIEBEN ABSCHNITTE ══ -->
+<div class="sec-div" id="piyut">
+  <span class="sec-num">ג</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הַפִּיּוּט — קׇרְבָּן וּבְרָכָה</span>
+    <span class="sec-sub">Sieben Abschnitte nach Teil D · Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah · Maqam Rast · ~62 BPM · ohne Kadenz</span>
+  </div>
+</div>
+
+<div class="chazarah-box">
+  <div class="chazarah-tag">חֲזָרָה · Die wiederkehrende Zeile — nach Abschnitt II, IV und VI</div>
+  <div class="chazarah-he">הַקׇּרְבָּן חָסֵר וְהַבְּרָכָה שְׁלֵמָה — כִּי לֹא אֲנַחְנוּ זוֹכְרִים, אֶלָּא הוּא.</div>
+  <div class="chazarah-de">Der Korban fehlt und die Berachah ist vollständig — denn nicht wir erinnern uns, sondern Er.</div>
+  <div class="berachah-de" style="margin-top:12px;">Diese Zeile ist kein achter Abschnitt. Sie ist
+  die dritte Zeile der Petichah und wird als <em>Chazarah</em> dreimal wiederaufgenommen — nach
+  <em>Ma'aseh</em>, nach <em>Penim</em>, nach <em>Tikkun</em>. Sie trägt beides zugleich: den
+  Tikkun-Status <em>Vollzug</em> (die Berachah ist nicht beschädigt) und die Fehlstelle (das Korban
+  ist es). Alle drei Durchgänge gleich laut, <em>mf</em> — dieses Lied steigert nicht, weil Chochma
+  nicht anschwillt, sondern aufblitzt. Auf <em>הוּא</em> jedes Mal ein kurzer, offener Ton, kein
+  gehaltener: das letzte Wort gehört nicht uns.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">א · פְּתִיחָה — Petichah · Anruf des Tages</div>
+  <div class="section-label-de">[OPENING — Maqam Rast, solo acoustic guitar fingerpicking, mf, clear and evenly measured — the day of remembrance, the books are open, and after the Malchuyot the second berachah begins]</div>
+  <div class="perf-note">Gitarre: klarer Rast-Grundton, mf, gleichmäßig — nach dem Hijaz von III-2
+  muss der Modenwechsel sofort hörbar sein, aber ohne Geste: Rast kündigt nichts an, es steht
+  einfach da. Zeile 1 ohne Feierlichkeit; der geöffnete Sefer ist eine Tatsache, keine Drohung —
+  an Rosch Haschana wird deshalb auch kein Hallel gesungen. Die dritte Zeile ist die Chazarah,
+  hier zum ersten Mal exponiert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">יוֹם הַזִּכָּרוֹן, וְהַסְּפָרִים פְּתוּחִים,</span>
+      <span class="line">וְאַחַר הַמַּלְכֻיּוֹת בָּאָה בְּרָכָה שְׁנִיָּה.</span>
+      <span class="line">הַקׇּרְבָּן חָסֵר וְהַבְּרָכָה שְׁלֵמָה — כִּי לֹא אֲנַחְנוּ זוֹכְרִים, אֶלָּא הוּא.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Tag des Gedenkens, und die Bücher sind geöffnet,</span>
+      <span class="line">und nach den Malchuyot kommt eine zweite Berachah.</span>
+      <span class="line">Der Korban fehlt und die Berachah ist vollständig — denn nicht wir erinnern uns, sondern Er.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht</div>
+  <div class="section-label-de">[VERSE I — Mischna Rosch HaSchanah 4:5–6 · Rambam Hilchot Schofar 3:8–9 — after Malchuyot he blows, then stands and says the verses aloud, not from the heart but from what is written, and no verse of punishment is brought in, mf]</div>
+  <div class="perf-note">Gitarre: durchgehendes Rast-Arpeggio, mf, gegliedert — hier wird eine
+  Ordnung ausgeführt, und sie muss hörbar geordnet sein: gleiche Länge für jede Zeile, keine
+  Rubato-Freiheiten. Zeile 2 ist die Pointe der Karte und wird trotzdem sachlich gesungen —
+  <em>לֹא מִלִּבּוֹ אֶלָּא מִן הַכָּתוּב</em> ist eine halachische Feststellung, kein Vorwurf.
+  Zeile 4 nennt die Verbotsregel der Mischna und wird eine Spur leiser genommen. Danach die
+  Chazarah, mf.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">תָּקַע אַחַר הַמַּלְכֻיּוֹת, וְעָמַד וְאָמַר,</span>
+      <span class="line">לֹא מִלִּבּוֹ אֶלָּא מִן הַכָּתוּב,</span>
+      <span class="line">פָּסוּק אַחַר פָּסוּק, בְּקוֹל, לִפְנֵי הַקָּהָל,</span>
+      <span class="line">וְאֵין מַזְכִּירִין זִכָּרוֹן שֶׁל פֻּרְעָנוּת.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Er blies nach den Malchuyot, und er stand und sprach,</span>
+      <span class="line">nicht aus seinem Herzen, sondern aus dem, was geschrieben steht,</span>
+      <span class="line">Vers um Vers, mit Stimme, vor der Gemeinde,</span>
+      <span class="line">und man erwähnt kein Gedenken des Unheils.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten</div>
+  <div class="section-label-de">[VERSE II — Mischna Rosch HaSchanah 4:6 · Rambam Hilchot Schofar 3:8 — ten verses, no fewer: three from the Torah, three from Tehillim, three from the Nevi'im, and one closing verse; the closing Torah verse is the accepted custom, mf, evenly counted]</div>
+  <div class="perf-note">Gitarre: streng im Takt, mf — hier wird gezählt. Jede Zahl bekommt einen
+  Ton, keine Verzierung. Zeile 4 ist die ehrlichste des Liedes: dass der Schlussvers aus der Tora
+  genommen wird, ist <em>Minhag</em> nach R. Jose und Rambam, nicht die erste Lesart der Mischna —
+  das Wort <em>כְּמִנְהָגֵנוּ</em> steht deshalb dort und darf beim Singen nicht verschluckt
+  werden. Kein Ritardando am Strophenende.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">עֲשָׂרָה פְּסוּקִים, אֵין פּוֹחֲתִין מֵהֶם:</span>
+      <span class="line">שְׁלֹשָׁה מִן הַתּוֹרָה, וּשְׁלֹשָׁה מִתְּהִלִּים,</span>
+      <span class="line">וּשְׁלֹשָׁה מִן הַנְּבִיאִים — וְאֶחָד מַשְׁלִים,</span>
+      <span class="line">וּמִן הַתּוֹרָה הוּא, כְּמִנְהָגֵנוּ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Zehn Verse, man nimmt nicht weniger:</span>
+      <span class="line">drei aus der Tora und drei aus den Tehillim,</span>
+      <span class="line">und drei aus den Nevi'im — und einer schließt ab,</span>
+      <span class="line">und er ist aus der Tora, nach unserem Brauch.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ד · פְּנִים — Penim · was innen geschieht und niemand sieht</div>
+  <div class="section-label-de">[VERSE III — Bereschit 8:1 · Bereschit 22 · Vayikra 26:42 — no one can see what is being remembered in that hour: Noach in the ark, the Awot, the Akedah, the brit that was never forgotten, p]</div>
+  <div class="perf-note">Gitarre: p, das Arpeggio nur noch angedeutet — hier verlässt der Text die
+  hörbare Handlung. Die Namen in Zeile 2 ohne Betonung aneinanderreihen, als läse man eine Liste,
+  die man auswendig kann. Zeile 4 ist die theologische Achse der Karte und wird deshalb <em>nicht</em>
+  hervorgehoben: <em>אֵין לְפָנָיו שִׁכְחָה</em> steht so in der Berachah selbst. Auf
+  <em>זְמַן</em> ein offener, kurzer Ton. Danach die Chazarah, mf.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וּמִי יוֹדֵעַ מָה נִזְכָּר בְּאוֹתָהּ שָׁעָה:</span>
+      <span class="line">נֹחַ בַּתֵּבָה, וְהָאָבוֹת, וְהָעֲקֵדָה,</span>
+      <span class="line">וּבְרִית שֶׁלֹּא נִשְׁכְּחָה מֵעוֹלָם —</span>
+      <span class="line">כִּי אֵין לְפָנָיו שִׁכְחָה, וְאֵין לְפָנָיו זְמַן.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und wer weiß, woran in jener Stunde gedacht wird:</span>
+      <span class="line">Noach in der Tebah, und die Väter, und die Akedah,</span>
+      <span class="line">und ein Bund, der nie vergessen wurde —</span>
+      <span class="line">denn vor Ihm gibt es kein Vergessen, und vor Ihm gibt es keine Zeit.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ה · חֶסְרוֹן — Chesron · was heute fehlt</div>
+  <div class="section-label-de">[VERSE IV — no Musaf, no bull, no goat, no altar on which a remembrance could rise; what remains are ten verses in the mouth — and they are not deficient, pp then steady]</div>
+  <div class="perf-note">Gitarre: pp, ein einzelner Rast-Ton pro Zeile — aber sie bricht nicht ab.
+  Das ist der Unterschied zu den Karten I-1 bis II-4: dort fehlte die Handlung, hier fehlt nur der
+  Korban. Zeile 4 ist deshalb keine Klage, sondern eine Feststellung und wird wieder auf mf
+  genommen: <em>וְהֵם אֵינָם חֲסֵרִים</em> — die Berachah ist unbeschädigt. Kein Schwellton, kein
+  Nachdruck auf <em>אֵין</em> in den Zeilen 1–2.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">אֵין מוּסָף וְאֵין פַּר וְאֵין שָׂעִיר,</span>
+      <span class="line">וְאֵין מִזְבֵּחַ שֶׁיַּעֲלֶה עָלָיו זִכָּרוֹן.</span>
+      <span class="line">נִשְׁאֲרוּ לָנוּ עֲשָׂרָה פְּסוּקִים בַּפֶּה,</span>
+      <span class="line">וְהֵם נֶאֱמָרִים — וְהֵם אֵינָם חֲסֵרִים.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Kein Musaf und kein Stier und kein Ziegenbock,</span>
+      <span class="line">und kein Altar, auf dem ein Gedenken aufsteigen könnte.</span>
+      <span class="line">Uns blieben zehn Verse im Mund,</span>
+      <span class="line">und sie werden gesprochen — und ihnen fehlt nichts.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ו · תִּקּוּן — Tikkun · was an seine Stelle tritt</div>
+  <div class="section-label-de">[VERSE V — Kaf HaChaim Orach Chaim 591 · Ben Ish Chai Schanah Rischonah Nitzavim — close the eyes during the ten verses, remember fathers and generations and names, and before the chatima: tekiah-schevarim-teruah-tekiah with the kavanah of the Akedah, mf]</div>
+  <div class="perf-note">Gitarre: volle Rast-Bewegung, mf — der Tikkun dieser Karte ist
+  <strong>Vollzug</strong> und nicht Ersatz: es wird nichts nachgebildet, es wird ausgeführt, was
+  ohnehin gesprochen wird, nur mit Kawanah. Zeile 3 nennt die Tekiot beim Namen; sie werden
+  <em>gesagt</em>, nicht imitiert — die Gitarre ahmt keinen Schofar nach, an keiner Stelle dieses
+  Liedes. Zeile 4 ohne Pathos: eine Bitte, kein Ausruf. Danach die Chazarah zum dritten und letzten
+  Mal, mf — nicht lauter als beim zweiten Mal.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">עַל כֵּן נַעֲצֹם עֵינַיִם בַּעֲשָׂרָה הַפְּסוּקִים,</span>
+      <span class="line">וְנִזְכֹּר אָבוֹת וְדוֹרוֹת וְשֵׁמוֹת,</span>
+      <span class="line">וְלִפְנֵי הַחֲתִימָה — תְּקִיעָה שְׁבָרִים תְּרוּעָה תְּקִיעָה,</span>
+      <span class="line">וְהַכַּוָּנָה: יִזְכֹּר אֲדֹנָי אֶת הָעֲקֵדָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Darum schließen wir bei den zehn Versen die Augen,</span>
+      <span class="line">und gedenken der Väter und der Geschlechter und der Namen,</span>
+      <span class="line">und vor der Chatimah — Tekiah, Schevarim, Teruah, Tekiah,</span>
+      <span class="line">und die Kawanah: möge Adonai der Akedah gedenken.</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ז · חֲתִימָה — Chatimah · offener Schluss, ohne Kadenz</div>
+  <div class="section-label-de">[CLOSING — no cadence: Chochma is not one of the three sefirot permitted to resolve; the berachah is spoken in full and the korban has not yet returned, mf, last note left open]</div>
+  <div class="perf-note">Gitarre: <strong>hier wird nicht aufgelöst.</strong> Chochma gehört nicht
+  zu den drei kadenzierenden Sefirot (Chesed · Hod · Malchut); anders als in Karte II-2 bleibt der
+  Schluss offen. Zeile 1 ist die überlieferte Chatimah und wird schlicht gesungen, ohne
+  Schluss-Geste. Der letzte Ton auf <em>שָׁב</em> wird kurz gehalten und dann losgelassen — kein
+  Ritardando, keine Finalis, kein Ausblenden. Das Lied hört auf, es endet nicht. Danach eine
+  deutliche Stille, bevor III-4 beginnt.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">בָּרוּךְ אַתָּה אֲדֹנָי, זוֹכֵר הַבְּרִית —</span>
+      <span class="line">וַאֲנַחְנוּ עוֹמְדִים בְּתוֹךְ הַזִּכָּרוֹן וְלֹא מִחוּצָה לוֹ.</span>
+      <span class="line">הַבְּרָכָה נֶאֶמְרָה בִּשְׁלֵמוּתָהּ,</span>
+      <span class="line">וְהַקׇּרְבָּן עֲדַיִן לֹא שָׁב.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Gesegnet seist Du, Adonai, der des Bundes gedenkt —</span>
+      <span class="line">und wir stehen innerhalb des Gedenkens und nicht außerhalb davon.</span>
+      <span class="line">Die Berachah wurde in ihrer Vollständigkeit gesprochen,</span>
+      <span class="line">und der Korban ist noch nicht zurückgekehrt.</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══ TIKKUN ══ -->
+<div class="sec-div" id="tikkun">
+  <span class="sec-num">ד</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מַעֲשֵׂה הַתִּקּוּן — Tikkun-Status: VOLLZUG</span>
+    <span class="sec-sub">Die Berachah wird bis heute gesprochen · was hinzukommt, ist Kawanah — ausführbar, mit Verb und Objekt</span>
+  </div>
+</div>
+
+<div class="tikkun-box">
+  <div class="tikkun-title-he">מַעֲשֵׂה הַתִּקּוּן י — עֲצִימַת עֵינַיִם בַּעֲשָׂרָה הַפְּסוּקִים, כַּוָּנַת הָעֲקֵדָה לִפְנֵי הַחֲתִימָה, וְקִשּׁוּר הַדּוֹרוֹת</div>
+  <div class="tikkun-title-de">Tikkun X — Bei den zehn Zichronot-Pesukim die Augen schließen; vor der Chatimah die Kawanah der Akedah fassen; die eigene Generationenkette benennen</div>
+  <div class="tikkun-src">מִשְׁנָה רֹאשׁ הַשָּׁנָה ד׳:ה׳–ו׳ · רֹאשׁ הַשָּׁנָה ל״ב · רמב״ם הִלְכוֹת שׁוֹפָר ג׳:ח׳–ט׳ · וַיִּקְרָא כ״ו:מ״ב · בְּרֵאשִׁית כ״ב · כַּף הַחַיִּים אוֹרַח חַיִּים תקצ״א · בֶּן אִישׁ חַי שָׁנָה רִאשׁוֹנָה נִצָּבִים · רַמְחַ״ל מְסִלַּת יְשָׁרִים פֶּרֶק י״ח</div>
+  <div class="tikkun-body">
+    <strong>Warum Vollzug und nicht Ersatz:</strong> Die Zichronot-Berachah ist keine Rekonstruktion.
+    Sie wird an Rosch Haschana im Musaf gesprochen, mit ihren zehn Pesukim und ihrer Chatimah, genau
+    so, wie die Mischna sie beschreibt. Was fehlt, ist das Musaf-<em>Korban</em>, zu dem sie gehörte —
+    nicht die Berachah. Das unterscheidet diese Karte von I-1 bis II-4 und bestimmt den ganzen Ton
+    des Liedes: es wird nichts nachgebildet und nichts beschworen.
+    <br><br>
+    <strong>Die Handlung, in drei Schritten:</strong>
+    <br>
+    <strong>1 · Die Augen schließen.</strong> Bei den zehn Zichronot-Pesukim die Augen schließen und
+    die eigene Generationenkette durchgehen — Eltern, Großeltern, so weit die Namen reichen —,
+    dazu die Brit-Geschichte Israels. Sephardischer Yerushalmi-Aleppo-Marokko-Brauch nach Kaf
+    HaChaim Orach Chaim 591. Der Gedanke dahinter ist nicht Sentiment, sondern die Aussage der
+    Karte: alle stehen im <em>Sefer HaZichronot</em>, und das Buch wird nicht von uns geführt.
+    <br>
+    <strong>2 · Die Kawanah vor der Chatimah.</strong> Bei
+    Tekiah-Schevarim-Teruah-Tekiah, unmittelbar vor der Chatimah, kurz innehalten: möge Adonai der
+    Akedah Awrahams und Yitzchaks gedenken (Bereschit 22 · Vayikra 26:42). Ben Ish Chai (Schanah
+    Rischonah, Nitzavim — Hilchot Rosch HaSchanah) gibt dazu die sephardische Praxis. In den Eidot
+    HaMizrach wird der Akedah-Pijut <em>Et Scha'arei Ratzon</em> an Rosch Haschana vor den Tekiot
+    gesungen; wo der Brauch besteht, gehört er an diese Stelle.
+    <br>
+    <strong>3 · In den Tagen danach.</strong> Zwischen Rosch HaSchanah und Jom Kippur täglich beim
+    Kriat Schema al haMittah das Akedah-Kapitel (Bereschit 22) mitlesen. Am Schabbat davor Mesillat
+    Jescharim Perek 18 (Chassidut) lesen — als Selbst-Auditing dessen, was über das reine Gebot
+    hinausgeht.
+    <br><br>
+    <strong>Was der Tikkun nicht ist:</strong> keine zusätzliche Berachah, kein neuer Text, keine
+    Nachbildung des Korban. Es sind drei nüchterne Handlungen innerhalb einer Tefillah, die ohnehin
+    gesprochen wird: die Augen schließen, an einer Stelle innehalten, danach ein Kapitel lesen.
+  </div>
+</div>
+
+<!-- ══ QUELLENPRÜFUNG ══ -->
+<div class="sec-div" id="bikoret">
+  <span class="sec-num">ה</span>
+  <div class="sec-info">
+    <span class="sec-title-he">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung</span>
+    <span class="sec-sub">Ergänzung gegenüber der Referenzdatei · der Rosch-Haschana-Fahrplan trägt keine crit-box — das ist kein Nachholen eines Fehlers, sondern eine Erweiterung</span>
+  </div>
+</div>
+
+<div class="crit-box">
+  <div class="crit-title">כׇּל מָקוֹר נִבְדַּק לְחוּד</div>
+  <div class="crit-title-de">Jede genannte Stelle einzeln geprüft. Was nicht verifizierbar war, ist als solches ausgewiesen — nicht weggelassen und nicht stillschweigend übernommen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">korrigiert</span><strong>„Mischna Rosch HaSchanah 4:6: drei aus der Tora, drei aus den Ketuvim, drei aus den Nevi'im, einer abschließend wieder aus der Tora."</strong>
+  Die Mischna sagt das nicht. Sie sagt zweierlei: <em>אֵין פּוֹחֲתִין מֵעֲשָׂרָה</em> — nicht weniger
+  als zehn — und <em>מַתְחִיל בַּתּוֹרָה וּמַשְׁלִים בְּנָבִיא</em>: man beginnt mit der Tora und
+  schließt mit einem Navi; erst <em>R. Jose</em> fügt hinzu, dass auch gültig ist, wer mit der Tora
+  abgeschlossen hat. Die 3-3-3-Aufteilung stammt aus der Gemara Rosch HaSchanah 32a (R. Jochanan
+  ben Nuri, als Mindestmaß). Die Gliederung, die die Vorlage meint, steht wörtlich bei
+  <strong>Rambam, Hilchot Schofar 3:8</strong>: drei aus der Tora, <em>drei aus dem Buch
+  Tehillim</em> — nicht „Ketuvim" allgemein —, drei aus den Nevi'im, und einer aus der Tora, mit
+  dem er abschließt. Beleg ersetzt; die Präzisierung <em>Tehillim</em> ist in Karte, Piyut und
+  Suno-Text übernommen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">präzisiert</span><strong>Der Schlussvers aus der Tora ist Minhag, nicht der Wortlaut der Mischna.</strong>
+  Rambam an derselben Stelle: <em>וְאִם הִשְׁלִים בְּנָבִיא, יָצָא</em>. Der Piyut sagt das im
+  Abschnitt <em>מִדָּה</em> selbst — die Zeile endet auf <em>כְּמִנְהָגֵנוּ</em> und behauptet
+  nicht, die Tora-Chatimah sei die einzige Möglichkeit. Damit wird eine im Projekt wiederholt
+  aufgetretene Ungenauigkeit nicht weitergetragen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft und in den Piyut aufgenommen</span><strong>אֵין מַזְכִּירִין … שֶׁל פֻּרְעָנוּת.</strong>
+  Mischna Rosch HaSchanah 4:6 und Rambam Hilchot Schofar 3:9: kein Zikaron, kein Malchut und kein
+  Schofar des Unheils. Diese Regel stand nicht im Kartenbestand und ist eine echte Grenze für einen
+  neu geschriebenen Piyut — sie ist deshalb als vierte Zeile des Abschnitts <em>מַעֲשֶׂה</em>
+  ausdrücklich in den Text aufgenommen. Der ganze Piyut enthält folgerichtig keinen Unheilsvers und
+  keine Drohfigur.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft</span><strong>Vayikra 26:42 — die umgekehrte Reihenfolge.</strong>
+  Jaakov · Jitzchak · Awraham, vom Jüngsten zum Ältesten, und danach <em>וְהָאָרֶץ אֶזְכֹּר</em>.
+  Der Vers trägt die Pointe der Karte; sie ist in der info-box entfaltet und im Abschnitt
+  <em>פְּנִים</em> als Bewegung von innen nach außen nachgebaut, ohne die Namen umzustellen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft</span><strong>Ben Ish Chai, Schanah Rischonah, Nitzavim.</strong>
+  Nitzavim der ersten Jahresreihe trägt tatsächlich die <em>Hilchot Rosch HaSchanah</em> — die
+  Zuordnung der Vorlage stimmt. Die Unterparagraphen-Angabe „§3" wurde nicht gegengeprüft und ist
+  deshalb entfernt; Werk und Parascha bleiben genannt. (Zur Erinnerung an frühere Karten: dort war
+  <em>Va'etchanan</em> statt Vayakhel und <em>Mikketz</em> statt Ki Tissa zu korrigieren — hier ist
+  nichts zu korrigieren.)</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">entfernt</span><strong>Ramchal, Da'at Tevunot §40.</strong>
+  Dieselbe Lage wie in den Karten I-2 und I-3: die Paragraphenzählung existiert, der zugeschriebene
+  Inhalt ist nicht überprüfbar, und Da'at Tevunot arbeitet fast durchgehend ohne
+  Sefirot-Terminologie. Die Stelle ist aus Quellenzeile und Praxis-Spalte entfernt. Die Aussage über
+  die Zeitlosigkeit der Haschgachah bleibt stehen und stützt sich stattdessen auf
+  <strong>Derech Haschem, Teil 2</strong> (Haschgachah), das im Kartenbestand ohnehin genannt war
+  und thematisch einschlägig ist.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">plausibel, Wortlaut nicht am Primärtext gegengelesen</span><strong>Or HaChaim auf Bereschit 8:1 und Bereschit 22.</strong>
+  Anders als bei Karte I-2 (Bamidbar 28:8) und I-3 (Schemot 30:34), wo sich kein Kommentar zur
+  genannten Stelle auffinden ließ, existiert zu Bereschit 8:1 ein Kommentar in der charakteristischen
+  Diktion des Or HaChaim (<em>עוֹד יִרְצֶה עַל זֶה הַדֶּרֶךְ</em>), der genau die Aussage trägt: das
+  Gedenken gilt Noach selbst. Der Wortlaut wurde in dieser Sitzung nicht gegen eine gedruckte
+  Ausgabe gelesen; die Stelle bleibt darum als geprüft-plausibel und nicht als gesichert geführt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Werk gesichert, Eintrag nicht verifiziert</span><strong>Ramak, Pardes Rimonim — Scha'ar Erchei HaKinuyim.</strong>
+  Dieser Scha'ar existiert; er ist das alphabetische Begriffs-Lexikon innerhalb der
+  zweiunddreißig Scha'arim des Pardes. Ob der Eintrag <em>zikaron</em> dort die Deutung trägt, die
+  die Vorlage ihm zuschreibt („Chochma ist die Sefirah, in der das Buch des Gedenkens aufgeschlagen
+  wird"), wurde nicht verifiziert. Die Zuordnung bleibt im Kartenbestand, wird aber im Piyut nicht
+  als Beleg verwendet — die vierte Strophe stützt sich auf die Berachah selbst
+  (<em>אֵין שִׁכְחָה לִפְנֵי כִסֵּא כְבוֹדֶךָ</em>) und auf Vayikra 26:42.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft und ergänzt</span><strong>Et Scha'arei Ratzon.</strong>
+  Der Akedah-Pijut von <em>R. Yehudah ben Schmuel ibn Abbas</em> wird in sephardischen Gemeinden und
+  den Eidot HaMizrach an Rosch Haschana vor den Tekiot gesungen (teils beim Öffnen des Heichal, in
+  Teilen Nordafrikas auch vor der Minchah des Jom Kippur). Verfasser und Brauch waren im
+  Kartenbestand nicht genannt und sind hier ergänzt. Die Zuordnung <em>Maqam Sigah</em> für diesen
+  Pijut ist eine Traditionsangabe der Vorlage und wird als solche geführt, nicht als Beleg — sie
+  hat auf dieses Lied ohnehin keine Auswirkung, das durchgehend in Rast steht.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">aus dem Fahrplan übernommen, nicht unabhängig verifiziert</span><strong>Rashash — „Nahar Shalom, Drush HaMussaf".</strong>
+  Dieselbe Lage wie „Drush HaTamid" (I-1/I-2), „Drush HaKetoret" (I-3) und „Drush HaMenachot" (II-2):
+  ein eigens so betitelter Drush konnte nicht bestätigt werden. Der Sidur HaRashash mit Kawanot zu
+  den Musaf-Berachot bleibt unstrittig und wird als solcher zitiert; der Drush-Titel ist aus der
+  Quellenzeile entfernt. <em>Warnung für spätere Nachprüfungen:</em> die Randglosse „רש״ש" auf
+  Talmudseiten stammt von R. Schmuel Straschun aus Wilna und nicht vom Rashash des Sidur — die
+  beiden dürfen bei der Quellenkontrolle nicht verwechselt werden.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">aus dem Fahrplan übernommen, Wortlaut nicht gegengelesen</span><strong>Kaf HaChaim Orach Chaim 591 · Shadal zu Bamidbar 10:9 · Ramchal Mesillat Jescharim Perek 18.</strong>
+  Siman 591 ist der einschlägige Siman für den Musaf des Rosch HaSchanah; eine Unterabteilung wird
+  nicht behauptet. Mesillat Jescharim Perek 18 ist gesichert <em>Chassidut</em> (zur Abgrenzung:
+  Perek 19 ist Chelkei HaChassidut, Perek 22 Anavah, Perek 26 Kedushah). Shadals Tora-Pirusch
+  existiert; die Stelle zu Bamidbar 10:9 wurde nicht einzeln gelesen.</div></div>
+
+<div class="closing-box">
+  <div class="closing-he">הַקׇּרְבָּן חָסֵר וְהַבְּרָכָה שְׁלֵמָה — כִּי לֹא אֲנַחְנוּ זוֹכְרִים, אֶלָּא הוּא</div>
+  <div class="closing-de">Karte III-3 von elf · die zweite der drei Musaf-Berachot und die zweite
+  Karte im Status Vollzug. Zehn Verse, drei aus der Tora, drei aus den Tehillim, drei aus den
+  Nevi'im und einer, der abschließt — und keiner davon ein Vers des Unheils.</div>
+  <div class="closing-stats">
+    <strong>חׇכְמָה</strong> · מַקָּאם <strong>רַאסְט</strong> · ‎~62 BPM · תִּקּוּן: <strong>קִיּוּם</strong> · קָדֶנְצָה: <strong>אֲסוּרָה</strong><br>
+    שִׁבְעָה חֲלָקִים · חֲזָרָה שָׁלֹשׁ פְּעָמִים · בְּלִי הַגְבָּרָה וּבְלִי קָדֶנְצָה<br>
+    עֲשָׂרָה פְּסוּקִים · ג׳ מִן הַתּוֹרָה · ג׳ מִתְּהִלִּים · ג׳ מִן הַנְּבִיאִים · אֶחָד מַשְׁלִים<br>
+    גִּיטָרָה אַקוּסְטִית בִּלְבַד · בְּלִי תֻּפִּים · בְּלִי מַקְהֵלָה · בְּלִי חִקּוּי שׁוֹפָר
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-he">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · רֹאשׁ הַשָּׁנָה · כַּרְטִיס ג׳–ג׳</div>
+  <div class="footer-chain">יְסוֹד · הוֹד · בִּינָה · תִּפְאֶרֶת · חֶסֶד · נֵצַח · גְּבוּרָה · כֶּתֶר · מַלְכוּת · <strong>חׇכְמָה</strong> · יְסוֹד</div>
+  <p>
+    Quellen: Mischna Rosch HaSchanah 4:5–6, 4:9 · Talmud Rosch HaSchanah 32a–b ·
+    Rambam, Mishneh Torah (Hilchot Schofar 3:8–9) · Bereschit 8:1 · Bereschit 22 · Schemot 2:24 ·
+    Vayikra 26:42 · Bamidbar 10:9 · Rashash (Sidur HaRashash — Kawanot Zichronot) ·
+    Ramchal (Derech Haschem Teil 2 · Mesillat Jescharim Perek 18) · Or HaChaim auf Bereschit 8:1
+    und Bereschit 22 · Ramak (Pardes Rimonim, Scha'ar Erchei HaKinuyim) ·
+    Ben Ish Chai (Schanah Rischonah — Nitzavim) · Kaf HaChaim Orach Chaim 591 ·
+    Et Scha'arei Ratzon (R. Yehudah ben Schmuel ibn Abbas) · Shadal, Pirusch zu Bamidbar 10:9.
+  </p>
+  <p>
+    Nussach Zadoq · sephardische Autorität · Maqam-Tradition Aleppo–Yerushalayim ·
+    Tetragramm durchgängig als אֲדֹנָי · Maschiach ben David ·
+    Text-Modus B: Piyut für diese Karte neu geschrieben, ab jetzt fix nach Modus A ·
+    Keine Kadenz, weil Chochma nicht zu den drei auflösenden Sefirot gehört ·
+    Berachah-Box trägt die überlieferte Chatimah, keine Neubildung ·
+    Tikkun-Status Vollzug: die Berachah wird bis heute vollständig gesprochen ·
+    Quellenprüfung als Erweiterung gegenüber der Referenzdatei · Stand August 2026.
+  </p>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+</div>
+
+
+</body></html>

@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>סִיּוּם הַתּוֹרָה · כֶּתֶר · מַקָּאם סַבָּא · Simchat Tora III-2 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#08080A;--deep:#0E0E11;--layer:#131316;--card:#101013;
+  --parchment:#f2e8d0;--parch-dim:#c8b898;
+  --ivory:#f4f0e4;--ivory-dim:#a8a498;
+  --silver:#c8c8c4;--silver-dim:#82827c;
+  --text:#a4a49c;
+  /* CHAG SCHEMINI ATZERET / SIMCHAT TORA — Argaman (Purpur des Paroches und des Tora-Mantels) */
+  --chag:#8A6BA8;--chag-lt:#AA8BC8;--chag-dim:#4A3560;
+  --chag-bg:rgba(138,107,168,.08);--chag-bdr:rgba(138,107,168,.36);--chag-glow:rgba(170,139,200,.22);
+  /* SEKTIONS-NUANCE III — Simchat Tora, Pergament-Gold (.tor) — NACH-TEMPEL */
+  --tor:#B0894A;--tor-lt:#D0A96A;--tor-bg:rgba(176,137,74,.08);--tor-bdr:rgba(176,137,74,.36);--tor-glow:rgba(208,169,106,.22);
+  /* MAQAM-AKZENT */
+  --acc:#B0A47A;--acc-lt:#d0c8a4;--acc-bg:rgba(176,164,122,.10);--acc-bdr:rgba(176,164,122,.30);
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(180,175,185,.10) 0%,transparent 48%),radial-gradient(ellipse at 82% 26%,rgba(138,107,168,.09) 0%,transparent 42%),radial-gradient(ellipse at 12% 70%,rgba(170,139,200,.10) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(74,53,96,.10) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(14,14,17,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 11%,rgba(170,139,200,.30) 0%,transparent 100%),radial-gradient(1px 1px at 47% 6%,rgba(138,107,168,.32) 0%,transparent 100%),radial-gradient(1px 1px at 81% 17%,rgba(200,184,152,.24) 0%,transparent 100%),radial-gradient(1px 1px at 26% 43%,rgba(170,139,200,.22) 0%,transparent 100%),radial-gradient(1px 1px at 67% 57%,rgba(138,107,168,.24) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 13% 76%,rgba(170,139,200,.26) 0%,transparent 100%),radial-gradient(1px 1px at 90% 79%,rgba(138,107,168,.22) 0%,transparent 100%),radial-gradient(1px 1px at 36% 89%,rgba(200,184,152,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(8,8,10,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(138,107,168,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(138,107,168,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(138,107,168,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--tor-lt);}
+.nav-sec a:hover{border-bottom-color:var(--tor);}
+.wrap{max-width:1080px;margin:0 auto;padding:60px 44px 130px;position:relative;z-index:1;}
+.chag-tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.24em;text-transform:uppercase;color:var(--chag-lt);border:1px solid var(--chag-bdr);background:var(--chag-bg);border-radius:14px;padding:5px 16px;margin-bottom:20px;}
+.page-header{text-align:center;margin-bottom:44px;padding-bottom:48px;border-bottom:1px solid rgba(138,107,168,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;opacity:.82;}
+.song-crest{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--tor-bdr);background:var(--tor-bg);border-radius:10px;padding:10px 22px;margin-bottom:20px;}
+.crest-num{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--tor-lt);}
+.crest-sep{color:var(--silver-dim);opacity:.5;}
+.crest-sef{font-family:'Frank Ruhl Libre',serif;font-size:1.15em;color:var(--acc-lt);direction:rtl;}
+.crest-av{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;color:var(--parchment);direction:rtl;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.4em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.04em;text-shadow:0 0 70px rgba(138,107,168,.32),0 0 130px rgba(170,139,200,.16);margin-bottom:8px;line-height:1.18;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.06em;color:var(--silver-dim);margin-bottom:22px;}
+.epigraph{max-width:760px;margin:0 auto 26px;padding:18px 24px;border-top:1px solid rgba(138,107,168,.22);border-bottom:1px solid rgba(138,107,168,.22);}
+.epigraph-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--parchment);line-height:1.9;}
+.epigraph-src{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);letter-spacing:.10em;margin-top:8px;}
+.sec-graphic{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0;}
+.sec-chip{font-family:'Cormorant Garamond',serif;font-size:.78em;padding:5px 14px;border-radius:12px;border:1px solid rgba(130,130,124,.28);color:var(--silver-dim);background:rgba(255,255,255,.02);}
+.sec-chip.on{border-color:var(--tor-bdr);color:var(--tor-lt);background:var(--tor-bg);font-weight:600;}
+.sefirot-ladder{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 24px;direction:rtl;}
+.sef-step{font-family:'Frank Ruhl Libre',serif;font-size:.82em;padding:4px 11px;border-radius:10px;border:1px solid rgba(130,130,124,.24);color:var(--silver-dim);}
+.sef-step.on{border-color:var(--acc-bdr);color:var(--acc-lt);background:var(--acc-bg);font-weight:700;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.chag-chain{font-family:'Frank Ruhl Libre',serif;font-size:.92em;direction:rtl;color:var(--parch-dim);margin-top:24px;letter-spacing:.03em;line-height:1.9;}
+.gen-header{background:linear-gradient(135deg,rgba(138,107,168,.10),rgba(8,8,10,.9));border:1px solid var(--chag-bdr);border-radius:10px;padding:24px 28px;margin:34px 0;}
+.gh-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--chag-lt);direction:rtl;margin-bottom:8px;}
+.gh-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;color:var(--silver);line-height:1.7;margin-bottom:12px;}
+.gh-src{font-size:.84em;color:var(--text);line-height:1.75;margin-bottom:14px;}
+.gh-verse{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;direction:rtl;color:var(--parchment);line-height:1.85;padding:12px 16px;background:rgba(0,0,0,.28);border-left:3px solid var(--chag);border-radius:4px;margin-bottom:12px;}
+.gh-pair{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--chag-lt);letter-spacing:.05em;}
+.meta-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:30px 0;}
+.meta-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.bpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;}
+.bpm-cell{text-align:center;padding:14px 8px;border:1px solid var(--acc-bdr);background:var(--acc-bg);border-radius:8px;}
+.bpm-val{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--acc-lt);}
+.bpm-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;color:var(--silver-dim);letter-spacing:.10em;margin-top:4px;}
+.kw-row{font-size:.88em;color:var(--text);line-height:1.8;margin-bottom:6px;}
+.kw-row b{color:var(--ivory-dim);font-weight:600;}
+.suno-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:rgba(200,200,196,.58);margin-top:12px;line-height:1.7;}
+.sec-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 34px;}
+.sec-nav a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;text-decoration:none;color:var(--tor-lt);border:1px solid var(--tor-bdr);background:var(--tor-bg);border-radius:12px;padding:6px 16px;transition:background .2s;}
+.sec-nav a:hover{background:rgba(255,255,255,.05);}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:34px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.clean-note{font-size:.90em;color:var(--text);line-height:1.8;padding:12px 16px;background:rgba(0,0,0,.24);border-radius:6px;margin-bottom:16px;}
+.clean-note strong{color:var(--ivory-dim);}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;}
+.add-cell{font-size:.85em;color:var(--text);padding:10px 14px;background:rgba(0,0,0,.22);border-radius:6px;border:1px solid rgba(255,255,255,.06);line-height:1.65;}
+.add-cell b{color:var(--acc-lt);font-weight:600;}
+.vocal-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:rgba(200,200,196,.60);line-height:1.75;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);}
+.song-section{margin:38px 0;}
+.section-block{margin-bottom:30px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--tor-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:var(--tor-bg);border:1px solid var(--tor-bdr);border-radius:6px 6px 0 0;border-bottom:none;}
+.instr-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:var(--tor-bg);border:1px solid var(--tor-bdr);border-top:none;border-bottom:none;letter-spacing:.03em;line-height:1.6;}
+.strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid var(--tor-bdr);border-top:none;}
+.refrain-box{background:var(--acc-bg);border-color:var(--acc-bdr);}
+.climax-box{background:rgba(0,0,0,.30);}
+.coda-box{background:rgba(0,0,0,.26);}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(130,130,124,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.coda-whisper .lyrics-he .line{opacity:.86;}
+.piyut-ref{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.78em;color:rgba(200,200,196,.56);padding:9px 18px;background:rgba(0,0,0,.30);border:1px solid var(--tor-bdr);border-top:none;border-radius:0 0 6px 6px;line-height:1.6;}
+.tikkun-box{background:linear-gradient(135deg,var(--acc-bg),rgba(8,8,10,.88));border:2px solid var(--acc-bdr);border-radius:10px;padding:24px 26px;margin:0;border-top:none;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver);margin-bottom:12px;}
+.tikkun-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--acc-lt);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:var(--tor-bg);color:var(--tor-lt);border:1px solid var(--tor-bdr);}
+.berachah-box{padding:16px 20px;background:rgba(0,0,0,.34);border:1px solid var(--chag-bdr);border-left:3px solid var(--chag);border-radius:6px;margin:26px 0;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;color:var(--chag-lt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.04em;color:var(--parchment);direction:rtl;line-height:1.9;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;color:var(--silver-dim);margin-top:8px;line-height:1.65;}
+.perf-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.10);border-radius:10px;padding:22px 26px;margin:34px 0;}
+.perf-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.perf-field{margin-bottom:14px;}
+.perf-field:last-child{margin-bottom:0;}
+.perf-lbl{font-family:'Cormorant Garamond',serif;font-size:.70em;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-lt);opacity:.85;margin-bottom:5px;}
+.perf-txt{font-size:.90em;color:var(--text);line-height:1.78;}
+.perf-txt strong{color:var(--ivory-dim);}
+.ornament{text-align:center;color:var(--chag);font-size:.7em;letter-spacing:.7em;margin:44px 0 0;opacity:.55;}
+.footer{margin-top:34px;padding:38px 0;border-top:1px solid rgba(138,107,168,.16);text-align:center;color:var(--silver-dim);}
+.footer-chag{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--chag-lt);margin-bottom:14px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;color:var(--parch-dim);margin-bottom:18px;letter-spacing:.04em;line-height:1.9;}
+.footer-de{font-size:.88em;line-height:1.85;max-width:860px;margin:0 auto 16px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;color:var(--chag-lt);direction:rtl;margin-top:18px;letter-spacing:.12em;text-shadow:0 0 28px var(--chag-glow);}
+.sources-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:34px 0 0;}
+.src-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.src-item{font-size:.88em;color:var(--text);line-height:1.75;margin-bottom:9px;padding-left:14px;border-left:1px solid rgba(255,255,255,.08);}
+.src-item:last-child{margin-bottom:0;}
+.src-item b{color:var(--ivory-dim);font-weight:600;}
+.src-flag{font-family:'Cormorant Garamond',serif;font-size:.66em;letter-spacing:.13em;text-transform:uppercase;padding:2px 8px;border-radius:8px;margin-right:7px;}
+@media(max-width:720px){
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(138,107,168,.10);}
+  .page-he{font-size:1.7em;}
+  .bpm-grid{grid-template-columns:repeat(2,1fr);}
+  .add-grid{grid-template-columns:1fr;}
+  .strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(130,130,124,.14);padding-top:14px;margin-top:10px;}
+  .song-crest{flex-direction:column;gap:6px;}
+  .wrap{padding:44px 20px 90px;}
+}
+
+/* NACH-TEMPEL-KENNZEICHNUNG — priority-badge p-ref, nie p-high */
+.nachtempel{display:inline-block;margin:0 0 18px;padding:6px 18px;
+  border:1px solid rgba(64,96,160,.55);border-radius:2px;background:rgba(64,96,160,.10);
+  color:#7a9ad8;font-family:'EB Garamond',Georgia,serif;font-size:.72rem;
+  letter-spacing:.20em;text-transform:uppercase}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">סִיּוּם הַתּוֹרָה — וְזֹאת הַבְּרָכָה</div>
+    <div class="nav-logo-sub">Simchat Tora · III-2 · Keter · Saba · 52 BPM · unbegleitet</div>
+  </div>
+  <div class="nav-sec"><a href="#chag">הֶחָג</a></div>
+  <div class="nav-sec"><a href="#meta">נְתוּנֵי בִּצּוּעַ</a></div>
+  <div class="nav-sec"><a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#shir">הַשִּׁיר</a></div>
+  <div class="nav-sec"><a href="#mekorot">אִמּוּת מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<!-- ══ [3] SPEZIFISCHER HEADER ══ -->
+<div class="page-header">
+  <div class="chag-tag">שִׂמְחַת תּוֹרָה · Simchat Tora · Karte III-2 von 10</div>
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · שַׁעַר שִׂמְחַת תּוֹרָה</div>
+  <div class="song-crest">
+    <span class="crest-num">ט</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-sef">כֶּתֶר</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-av">סִיּוּם הַתּוֹרָה · חֲתַן תּוֹרָה</span>
+  </div>
+  <div class="page-he">סִיּוּם הַתּוֹרָה — וְזֹאת הַבְּרָכָה</div>
+  <div class="page-de">Keter — Das Ende, das über dem Text steht · MoschES letzte Worte und sein Tod</div>
+
+  <div class="epigraph">
+    <div class="epigraph-he">וְלֹא קָם נָבִיא עוֹד בְּיִשְׂרָאֵל כְּמֹשֶׁה, אֲשֶׁר יְדָעוֹ אֲדֹנָי פָּנִים אֶל פָּנִים</div>
+    <div class="epigraph-src">דְּבָרִים ל״ד:י׳ · Devarim 34:10</div>
+  </div>
+
+  <div class="sec-graphic">
+    <span class="sec-chip">I · שַׁעַר הָעֲצֶרֶת</span>
+    <span class="sec-chip">II · שַׁעַר הַגֶּשֶׁם וְהַפְּרֵדָה</span>
+    <span class="sec-chip on">III · שַׁעַר שִׂמְחַת תּוֹרָה (נָאךְ־תֶּמְפֶּל)</span>
+  </div>
+
+  <div class="nachtempel">Nach-Tempel-Karte · priority p-ref · unbegleitet</div>
+
+  <div class="sefirot-ladder">
+    <span class="sef-step on">כֶּתֶר</span>
+    <span class="sef-step">חׇכְמָה</span>
+    <span class="sef-step">בִּינָה</span>
+    <span class="sef-step">חֶסֶד</span>
+    <span class="sef-step">גְּבוּרָה</span>
+    <span class="sef-step">תִּפְאֶרֶת</span>
+    <span class="sef-step">נֵצַח</span>
+    <span class="sef-step">הוֹד</span>
+    <span class="sef-step">יְסוֹד</span>
+    <span class="sef-step">מַלְכוּת</span>
+  </div>
+
+  <p class="page-desc">
+    <strong>Nach-Tempel-Karte.</strong> Der Jahres-Zyklus der Tora-Lesung ist babylonisch; Talmud
+    Megillah 29b belegt den Unterschied zu Erez Jisrael, wo man in drei Jahren durchlas. Der
+    Abschluss mit Wesot HaBerachah (Devarim 33–34) am achten Tag ist <strong>geonische
+    Praxis</strong>; das Ehrenamt des Chatan Tora ist mittelalterlicher Brauch und in keiner
+    talmudischen Quelle genannt. Die letzten acht Verse — Devarim 34:5–12, der Tod MoschES — sind
+    Gegenstand einer eigenen Diskussion: Talmud Bava Batra 15a, nach einer Meinung schrieb sie
+    Jehoschua, nach einer anderen Mosche selbst unter Tränen. In Erez Jisrael fällt dieser Tag auf
+    Schemini Atzeret, in der Diaspora auf den Tag danach<br><br>
+    <strong>Unbegleitet — zwingend.</strong> Dies ist eine von zwei unbegleiteten Karten der ganzen
+    Reihe von Jom Kippur bis Simchat Tora; die andere ist Jom Kippur II-1, <em>Ketoret lifnai
+    welifnim</em>. Kein Oud, kein Nay, kein Kanun, kein Instrument überhaupt. Für einen Abschluss,
+    der zugleich ein Tod ist, wäre jeder festliche Klang falsch.
+    <br><br>
+    <strong>Und der Ton bleibt offen, weil Bereschit folgt.</strong> Keter gehört nicht zu den
+    auflösenden Sefirot, und diese Karte endet ohnehin nicht — sie übergibt an III-3. Saba
+    erscheint hier zum zweiten Mal, nach dem Tamid des achten Tages (Karte I-1), und verbindet
+    damit die Tempel-Sektion mit der Nach-Tempel-Sektion durch denselben Klang.
+  </p>
+
+  <div class="chag-chain">
+    יְסוֹד · מַלְכוּת · גְּבוּרָה · בִּינָה · נֵצַח · חֶסֶד · הוֹד · תִּפְאֶרֶת · כֶּתֶר · חׇכְמָה
+  </div>
+</div>
+
+<!-- ══ [4] GENERELLER HEADER — in allen zehn Simchat-Tora-Liedern wortgleich ══ -->
+<div class="gen-header" id="chag">
+  <div class="gh-he">שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה — הַיּוֹם הַשְּׁמִינִי וְהַיּוֹם שֶׁלֹּא הָיָה בַּמִּקְדָּשׁ</div>
+  <div class="gh-de">Schemini Atzeret &amp; Simchat Tora — Der Abschluss des Tischrei-Bogens · Zehn Avodot ·
+  Fokus: Tamid · Musaf mit dem einen Par · Sa'ir Chatat · Minchah und Nesachim · Tefillat Geschem ·
+  Der achte Tag Schlomos · Pridah min haMizbeach · Hakafot · Sijum · Hatchalah</div>
+  <div class="gh-src">Quellen: Vayikra 23:36 · Bamidbar 28:1–8, 29:35–38 · Melachim I 8:65–66 ·
+  Divrei HaJamim II 7:8–10 · Sacharja 14:16–17 · Tehillim 118:25 · Mischna Sukkah 4:1, 4:5, 4:8 ·
+  Ta'anit 1:1–3 · Megillah 3:5 · Talmud Sukkah 47a–48a, 55b · Ta'anit 2b–6a · Megillah 29b–31b ·
+  Rambam Temidin uMussafin 10 · Schofar Sukkah weLulav 6 · Tefillah 2, 13 · Rashash Nahar Shalom ·
+  Ramchal Mishkney Elyon · Derech Hashem 4 · Or HaChaim · Ben Ish Chai · Kaf HaChaim Orach Chaim 668</div>
+  <div class="gh-verse">בַּיּוֹם הַשְּׁמִינִי עֲצֶרֶת תִּהְיֶה לָכֶם — בַּמִּדְבָּר כ״ט:ל״ה</div>
+  <div class="gh-pair">הַמִּקְדָּשׁ הַשְּׁלִישִׁי / Dritter Tempel</div>
+  <div class="gh-de" style="margin-top:14px;margin-bottom:0"><strong>Zweiteilung des Fahrplans:</strong>
+  Sektionen I und II tragen Beit-HaMikdash-Avodah nach Bamidbar 29:35–38, Mischna Sukkah 4:5 und
+  Melachim I 8:65–66. Sektion III trägt sie nicht — Simchat Tora ist weder in der Tora noch im
+  Talmud erwähnt und erst ab geonischer Zeit fassbar. Diese Karte gehört zu Sektion III und ist
+  <strong>NACH-TEMPEL</strong> — sie trägt keine Beit-HaMikdash-Avodah. Sie steht in diesem
+  Fahrplan, weil der Bogen bis Simchat Tora reichen soll, nicht weil es dafür eine
+  Mikdasch-Quelle gäbe. Priority-Badge: <strong>p-ref</strong>, nie p-high.</div>
+</div>
+
+<!-- ══ [5] TEMPO &amp; SCHLAGWÖRTER ══ -->
+<div class="meta-box" id="meta">
+  <div class="meta-title">נְתוּנֵי בִּצּוּעַ — Tempo &amp; Schlagwörter</div>
+  <div class="bpm-grid">
+    <div class="bpm-cell"><div class="bpm-val">52</div><div class="bpm-lbl">BPM</div></div>
+    <div class="bpm-cell"><div class="bpm-val">סַבָּא</div><div class="bpm-lbl">Maqam · primär</div></div>
+    <div class="bpm-cell"><div class="bpm-val">—</div><div class="bpm-lbl">unbegleitet, ohne Puls</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4:00</div><div class="bpm-lbl">Dauer ca.</div></div>
+  </div>
+  <div class="kw-row"><b>Musik &amp; Klang:</b> <strong>UNBEGLEITET — kein Instrument</strong> ·
+  Saba, tiefe Lage · sehr langsam, frei, ohne festen Puls · ohne Kadenz, der letzte Ton bleibt
+  offen · schwer, endgültig, nicht festlich</div>
+  <div class="kw-row"><b>Inhalt &amp; Thema:</b> das Ende über dem Text · der Tod MoschES, einmal im
+  Jahr öffentlich gelesen · die acht Verse und ihr Streit · mit eigenen Augen mitlesen · das Grab,
+  das niemand kennt</div>
+  <div class="kw-row"><b>עִבְרִית:</b> וְזֹאת הַבְּרָכָה · חֲתַן תּוֹרָה · כֶּתֶר · שְׁמוֹנָה פְּסוּקִים · מִנְהָג גְּאוֹנִים</div>
+</div>
+
+<!-- ══ [6] SEKTIONS-NAV ══ -->
+<div class="sec-nav">
+  <a href="#chag">הֶחָג</a>
+  <a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a>
+  <a href="#shir">הַשִּׁיר</a>
+  <a href="#mekorot">אִמּוּת מְקוֹרוֹת</a>
+</div>
+
+<!-- ══ [7] QUELLENPRÜFUNG ══ -->
+<div class="crit-box" id="bdika">
+  <div class="crit-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung dieser Karte</div>
+  <div class="crit-title-de">Nur die Punkte, die Karte III-2 betreffen. Jede Stelle einzeln geprüft; was nicht verifizierbar war, ist als solches ausgewiesen. Diese Karte ist NACH-TEMPEL.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Korrigiert</span><strong>Punkt 1 · שִׂמְחַת תּוֹרָה אֵינָהּ עֲבוֹדַת בֵּית הַמִּקְדָּשׁ.</strong>
+  Simchat Tora ist weder in der Tora noch im Talmud erwähnt. Es entstand aus dem babylonischen
+  Jahres-Zyklus der Tora-Lesung — Talmud Megillah 29b belegt den Unterschied zu Erez Jisrael mit
+  seinem drei- bis dreieinhalbjährigen Zyklus — und ist erst ab geonischer Zeit fassbar; der Name
+  selbst noch später. Der Abschluss mit Wesot HaBerachah am achten Tag ist geonische Praxis.
+  Deshalb: <strong>Sektion III trägt keine Tempel-Avodah</strong>, Priority-Badge
+  <strong>p-ref</strong>, nie p-high, und die Kennzeichnung steht sichtbar oben auf dieser
+  Seite.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sonderfall 3 · Die letzten acht Verse — Talmud Bava Batra 15a.</strong>
+  Devarim 34:5–12. Die Gemara überliefert zwei Meinungen: nach der einen schrieb Jehoschua diese
+  Verse, nach der anderen schrieb Mosche selbst sie <em>unter Tränen</em>. Es sind die einzigen
+  Verse der Tora, über deren Verfasserschaft die Gemara streitet, und sie werden im Jahr genau
+  einmal öffentlich gelesen. Beide Meinungen sind hier genannt; das Lied entscheidet nicht zwischen
+  ihnen, sondern sagt nur, <em>dass</em> gestritten wurde
+  (<em>וְעַל מִי כְּתָבָם נֶחְלְקוּ</em>).</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Die Verse selbst.</strong>
+  Devarim 34:5–6: Mosche stirbt im Land Moab und wird im Tal begraben, <em>und niemand kennt sein
+  Grab bis auf diesen Tag</em>. 34:7: hundertzwanzig Jahre, sein Auge war nicht getrübt. 34:8:
+  dreißig Tage beweinten ihn die Kinder Israels in den Ebenen Moabs. 34:10: der Epigraph-Vers. Der
+  Piyut nennt alle diese Angaben, und sie stimmen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sonderfall 2 · Unbegleitet, zwingend.</strong>
+  Der Suno-Prompt sagt <em>unaccompanied, no instrument at all</em>. Kein Oud, kein Nay, kein
+  Kanun. Diese Karte ist eine von zwei unbegleiteten der ganzen Reihe; die andere ist Jom Kippur
+  II-1 (<em>Ketoret lifnai welifnim</em> — es gibt keinen Zeugen). Die Begründung ist hier eine
+  andere und ebenso zwingend: für einen Abschluss, der ein Tod ist, wäre jeder festliche Klang
+  falsch. Die Instrumentierungs-Zelle des Meta-Blocks trägt deshalb keinen BPM-Puls, sondern einen
+  Strich.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Punkt 7 · חֲתַן תּוֹרָה — מִנְהָג, לֹא הֲלָכָה מִסִּינַי.</strong>
+  Das Ehrenamt des Chatan Tora — der Abschluss von Wesot HaBerachah — ist mittelalterlicher Brauch
+  und in keiner talmudischen Quelle genannt. Der Fahrplan führt es als Brauch, und dieses Lied tut
+  es auch: es steht im Kartentitel und in den Mitzva-Tags, aber <strong>der gesungene Piyut
+  behandelt es nicht</strong>. Was gesungen wird, ist die Lesung selbst, nicht die Ehre. Kol
+  HaNe'arim ist aschkenasische Praxis und wird nicht übernommen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Erez Jisrael und Diaspora.</strong>
+  In Erez Jisrael fällt der Sijum auf Schemini Atzeret selbst, in der Diaspora auf den Tag danach.
+  Der Piyut nennt deshalb <strong>kein Datum</strong> und sagt nur <em>בַּיּוֹם הַזֶּה</em>. Wer
+  den Text singt, singt ihn an dem Tag, an dem sein Ort ihn liest.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Sonderfall 5 · Der Ton bleibt offen, weil Bereschit folgt.</strong>
+  Keter gehört nicht zu den auflösenden Sefirot (Chesed · Hod · Malchut), und unabhängig davon
+  endet diese Karte nicht: unmittelbar danach wird Bereschit gelesen. Die Chatimah ist deshalb als
+  Übergabe an Karte III-3 gebaut — <em>וּכְבָר פּוֹתְחִים אֶת הַשְּׁנִיָּה</em>. Kein Zielton,
+  keine Fermate, kein Ausklingen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Abgegrenzt</span><strong>Sonderfall 4 der Sektion · Vollzug, aber Nach-Tempel.</strong>
+  Die Lesung wird heute vollzogen — die Handlung ist vollständig ausführbar, es gibt nichts zu
+  ersetzen und keinen Konjunktiv. Zugleich war sie nie Avodah im Mikdasch. Beides steht im Lied:
+  der Chesron sagt <em>וְלַיּוֹם הַזֶּה לֹא הָיְתָה עֲבוֹדָה מֵעוֹלָם</em>, der Tikkun sagt
+  <em>וְאֵין זֶה כְּאִלּוּ</em>. <strong>Menachot 110a und Hoschea 14:3 werden hier nicht
+  verwendet</strong> — sie tragen den Ersatz-Tikkun und wären auf dieser Karte falsch.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Die Berachah dieser Karte ist eine echte Berachah.</strong>
+  Nach zwei Karten, deren Schluss-Box ausdrücklich <em>keine</em> Berachah trug (II-3 · III-1),
+  steht hier wieder eine: die <em>Birkat HaTorah</em> nach der Lesung, ein belegter liturgischer
+  Text des sephardischen Siddur. Sie ist nicht konstruiert und nicht erweitert, und sie ist der
+  Ort, an dem die Achse dieses Liedes landet — die Klimax endet auf
+  <em>וְעָלָיו הַבְּרָכָה</em>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>Punkt 9 · בְּרָכוֹת שֶׁל הַכֹּהֲנִים עַל כָּל קָרְבָּן.</strong>
+  Wie in allen Karten dieser Reihe. Für diese Karte stellt sich die Frage nicht: sie hat kein
+  Korban, und die Berachah, die sie trägt, ist über die Tora und nicht über ein Opfer. Es wird
+  nichts konstruiert.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Wortlaut nicht gegengelesen</span><strong>Ramchal, Derech Hashem Teil 4 · Ben Isch Chai, Schanah Rischonah, Wesot HaBerachah · Kaf HaChaim, Orach Chaim 669 · Chazon Ovadia · Rambam, Hilchot Tefillah Kap. 13 · Hilchot Sefer Tora.</strong>
+  Alle als Werk und Stelle plausibel und im geprüften Bestand der Karte enthalten; der genaue
+  Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Ben Isch Chai ohne
+  Paragraphenzahl, Kaf HaChaim mit Siman ohne Se'if, Chazon Ovadia ohne Band- und Seitenangabe,
+  Rambam mit Kapitel ohne Halachah-Zahl, Hilchot Sefer Tora ganz ohne Kapitelzahl — nach
+  Projekt-Regel: lieber ohne Angabe als falsch.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Bewusst nicht ausgedeutet</span><strong>Der Tod MoschES.</strong>
+  Der Piyut sagt, was in Devarim 34 steht, und nicht mehr. <strong>Keine Midraschim zum Sterben
+  MoschES</strong>, keine Deutung von <em>עַל פִּי אֲדֹנָי</em>, keine Ausmalung der letzten
+  Stunde. Das ist nicht Zurückhaltung aus Quellenmangel, sondern die Sefirah der Karte: Keter ist
+  das, was über der Aussage liegt — was der Text selbst nicht sagt, sagt dieses Lied auch
+  nicht.</div>
+
+  <div class="add-grid">
+    <div class="add-cell"><b>Ergänzt:</b> Devarim 34:5–8 im Einzelnen — im Fahrplan-Bestand über
+    „Devarim 33–34" angebunden, hier für Ma'aseh und Middah einzeln geprüft.</div>
+    <div class="add-cell"><b>Ergänzt:</b> Mischna Megillah 3:5 für die Festtags-Lesungen; im
+    Bestand der Karte geführt, im Liedtext nicht zitiert.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> Menachot 110a · Hoschea 14:3 — Grundlage des
+    Ersatz-Tikkun; diese Karte ist Vollzug.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> Kol HaNe'arim (aschkenasisch), die Hakafot
+    (III-1), der Beginn von Bereschit (III-3) — bis auf die Übergabe der letzten Zeile.</div>
+  </div>
+
+  <div class="vocal-note">
+    <strong>Zur Vokalisierung:</strong> Voller Niqqud in allen sieben Abschnitten. Kein Kamatz
+    Katan (U+05C7) und kein Cholam Chaser (U+05BA) im gesungenen Text — <em>קָרְבָּן</em> im
+    Pizmon steht mit gewöhnlichem Kamatz; das Zeichen U+05C7 erscheint ausschließlich in der nicht
+    gesungenen Sefirot-Leiter (<em>חׇכְמָה</em>). Die gehaltenen Töne liegen auf den offenen Enden
+    <em>הַסֵּפֶר · כָהֲתָה · בַּשָּׁנָה · אֵיפֹה · מִלָּה · הַבְּרָכָה</em>. Weil die Karte
+    unbegleitet ist, trägt die Stimme allein: die Liegetöne sind länger zu halten als in allen
+    anderen Karten dieser Reihe, und die Atempausen sind Teil der Form. Die Verbatim-Passagen aus
+    Devarim 34 stehen zeichengenau.
+  </div>
+</div>
+
+<!-- ══ [8] DER LIEDTEXT ══ -->
+<div class="song-section" id="shir">
+
+<div class="section-block">
+  <div class="section-label">I · פְּתִיחָה — Intro · Anruf des Tages</div>
+  <div class="instr-note">[UNACCOMPANIED — no instrument at all. Solo male voice, Maqam Saba, very
+  slow, freely paced, no steady pulse. The voice enters alone, low, out of silence. Nothing prepares
+  it and nothing supports it. Grave, not festive.]</div>
+  <div class="coda-box coda-whisper">
+    <div class="lyrics-he">
+      <span class="line">בַּיּוֹם הַזֶּה מַגִּיעִים אֶל סוֹף הַסֵּפֶר,</span>
+      <span class="line">וְאֵין אַחֲרָיו עַמּוּד, וְאֵין אַחֲרָיו פָּסוּק,</span>
+      <span class="line">רַק סוֹף הַיְרִיעָה, וְהַשְּׁתִיקָה שֶׁאַחֲרֶיהָ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">An diesem Tag kommt man an das Ende des Buches,</span>
+      <span class="line">und danach ist keine Spalte, und danach ist kein Vers,</span>
+      <span class="line">nur das Ende des Pergaments, und die Stille danach.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Die Petichah ruft den Tag auf, nicht die Person. Kein Datum: in Erez
+  Jisrael fällt der Sijum auf Schemini Atzeret, in der Diaspora auf den Tag danach — deshalb steht
+  hier nur <em>בַּיּוֹם הַזֶּה</em>. Devarim 34:12 endet mit <em>לְעֵינֵי כָּל יִשְׂרָאֵל</em>;
+  danach steht im Sefer Tora nichts mehr.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht</div>
+  <div class="instr-note">[Voice alone, same low register. Four lines of plain narration, no
+  ornament and no expression added to the words. The third line is quoted from the verse and is
+  spoken almost without melody. Breathe between the lines; the breaths carry the form.]</div>
+  <div class="strophe-a">
+    <div class="lyrics-he">
+      <span class="line">קוֹרְאִים אֶת הַפְּסוּקִים הָאַחֲרוֹנִים בְּקוֹל,</span>
+      <span class="line">וּמֹשֶׁה מֵת בְּאֶרֶץ מוֹאָב, וְנִקְבַּר בַּגַּיְא,</span>
+      <span class="line">וְלֹא יָדַע אִישׁ אֶת קְבֻרָתוֹ עַד הַיּוֹם הַזֶּה,</span>
+      <span class="line">וְהַקָּהָל עוֹמֵד וְשׁוֹמֵעַ עַד הַסּוֹף.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Man liest die letzten Verse laut,</span>
+      <span class="line">und Mosche starb im Land Moab und wurde im Tal begraben,</span>
+      <span class="line">und niemand kannte sein Grab bis auf diesen Tag,</span>
+      <span class="line">und die Gemeinde steht und hört bis zum Ende.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Devarim 34:5–6; die dritte Zeile zeichengenau. Das Ma'aseh beschreibt
+  Handlung, nicht Gefühl — auch hier: gelesen wird, gestanden wird, gehört wird. Was der Text nicht
+  sagt, sagt der Piyut nicht (siehe Quellenprüfung, letzter Punkt).</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">III · מִדָּה — Strophe II · Das Maß</div>
+  <div class="instr-note">[The numbers are spoken, one tone each, no melisma and no slowing. The last
+  line is the shortest and the driest — it states a disagreement and does not settle it.]</div>
+  <div class="strophe-b">
+    <div class="lyrics-he">
+      <span class="line">מֵאָה וְעֶשְׂרִים שָׁנָה, וְעֵינוֹ לֹא כָהֲתָה,</span>
+      <span class="line">שְׁלֹשִׁים יוֹם בָּכוּ אוֹתוֹ בְּעַרְבוֹת מוֹאָב,</span>
+      <span class="line">וּשְׁמוֹנָה פְּסוּקִים נִקְרָאִים פַּעַם אַחַת בַּשָּׁנָה,</span>
+      <span class="line">וְנֶחְלְקוּ מִי כְּתָבָם.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Hundertzwanzig Jahre, und sein Auge war nicht getrübt,</span>
+      <span class="line">dreißig Tage beweinten sie ihn in den Ebenen Moabs,</span>
+      <span class="line">und acht Verse werden einmal im Jahr gelesen,</span>
+      <span class="line">und darüber, wer sie schrieb, war man geteilter Meinung.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Devarim 34:7–8 · Talmud Bava Batra 15a: nach einer Meinung schrieb die
+  letzten acht Verse Jehoschua, nach einer anderen Mosche selbst unter Tränen. Der Piyut nennt den
+  Streit und entscheidet ihn nicht — es sind die einzigen Verse der Tora, über deren
+  Verfasserschaft die Gemara streitet.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht</div>
+  <div class="instr-note">[Sung three times, identical each time — no rise, no added ornament, same
+  register. Unaccompanied means there is nothing to drop out beneath the words; instead, let the
+  silence between the three repetitions be exactly equal. This is the axis of the song: korban and
+  berachah.]</div>
+  <div class="refrain-box">
+    <div class="lyrics-he">
+      <span class="line">קָרְבָּן כָּלָה לְעֵינֵי כֹל, וְיָדְעוּ אֵיפֹה,</span>
+      <span class="line">וּבְרָכָה נֶאֶמְרָה עַל סוֹף שֶׁאֵין לוֹ קֶבֶר יָדוּעַ,</span>
+      <span class="line">כִּי הַכֶּתֶר לְמַעְלָה מִן הַכָּתוּב, וְאֵין לוֹ מִלָּה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ein Korban verging vor aller Augen, und man wusste, wo,</span>
+      <span class="line">und eine Berachah wurde über ein Ende gesprochen, das kein bekanntes Grab hat,</span>
+      <span class="line">denn Keter liegt über dem Geschriebenen, und es hat kein Wort dafür.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Die Achse dieses Liedes, wie in der Anweisung vorgegeben:
+  <em>קָרְבָּן ↔ בְּרָכָה</em>. Die erste Zeile steht auf dem Ort, den ein Korban immer hatte; die
+  zweite auf Devarim 34:6 — <em>וְלֹא יָדַע אִישׁ אֶת קְבֻרָתוֹ</em> — und auf der Birkat HaTorah,
+  die nach dieser Lesung gesprochen wird. Die dritte gibt die Sefirah-Begründung: Keter ist die
+  Sefirah vor der Teilung und über der Aussage. Alle drei Zeilen sind neu formuliert und kein
+  Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">V · חֶסְרוֹן — Brücke · Was heute fehlt</div>
+  <div class="instr-note">[Spoken, barely sung, over complete silence — which in this card is no
+  different from the rest, and that is the point. The second line is the hardest sentence of the
+  section and must be said completely flatly. The third line lists; it does not console.]</div>
+  <div class="bridge-box">
+    <div class="lyrics-he">
+      <span class="line">אֵין מִזְבֵּחַ, וְאֵין קָרְבָּן, וְאֵין כֹּהֵן בַּעֲבוֹדָה,</span>
+      <span class="line">וְלַסִּיּוּם הַזֶּה לֹא הָיְתָה עֲבוֹדָה מֵעוֹלָם,</span>
+      <span class="line">וְנִשְׁאֲרוּ: יְרִיעָה, וְעֵינַיִם, וְקוֹל שֶׁקּוֹרֵא.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Kein Altar, kein Korban, kein Kohen,</span>
+      <span class="line">und dieser Tag hatte niemals eine Avodah,</span>
+      <span class="line">und geblieben sind: ein Pergament, Augen, und eine Stimme, die liest.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Zusatzregel dieser Karte: der Chesron trägt hier eine besondere Last — was
+  fehlt, ist nicht ein Tier und nicht ein Gerät, sondern die Avodah selbst. Diese Karte hatte nie
+  eine (Punkt 1). Das wird benannt und nicht beklagt; die dritte Zeile folgt der Stilregel und zählt
+  auf, was geblieben ist — und was sie aufzählt, ist genau das Werkzeug des Tikkun.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VI · תִּקּוּן — Gescher · Was an seine Stelle tritt</div>
+  <div class="instr-note">[First person enters here for the only time. Do not raise the volume —
+  raise the clarity. Unaccompanied throughout; the pauses between the lines are longer here than
+  anywhere else in the song. Tikkun-Typ: VOLLZUG.]</div>
+  <div class="tikkun-box">
+    <div class="tikkun-title-he">מַעֲשֵׂה הַתִּקּוּן — לִקְרֹא אֶת שְׁמוֹנַת הַפְּסוּקִים בְּעֵינַיִם, לֹא בְּאֹזֶן</div>
+    <div class="tikkun-title-de">Die eine ausführbare Handlung: die letzten acht Verse von Devarim 34 mit eigenen Augen mitlesen, während sie vorgelesen werden — nicht auswendig mitsprechen, nicht zuhören, sondern lesen</div>
+    <div class="tikkun-body">
+      Der Tikkun-Typ dieser Karte ist <strong>Vollzug</strong>. Die Lesung geschieht heute; es gibt
+      nichts zu ersetzen und keinen Konjunktiv. Menachot 110a und Hoschea 14:3 tragen den
+      Ersatz-Tikkun der Karten I-1 bis I-4 und II-3 und werden hier nicht angerufen.
+      <br><br>
+      <strong>Die Handlung ist die Unterscheidung zwischen Hören und Lesen.</strong> Wer zuhört,
+      empfängt; wer auswendig mitspricht, wiederholt. Lesen ist etwas Drittes: die Augen gehen über
+      dieselben Buchstaben, über die der Streit der Gemara geht. Es sind die einzigen Verse der
+      Tora, über deren Verfasserschaft gestritten wird (Bava Batra 15a), und sie werden im Jahr
+      genau einmal öffentlich gelesen. Wer sie einmal im Jahr nicht ansieht, hat sie in diesem Jahr
+      nicht gesehen.
+      <br><br>
+      Ben Isch Chai (Schanah Rischonah, Wesot HaBerachah) gibt die sephardische Praxis für diesen
+      Tag knapp: <strong>viel gelesen, wenig geredet</strong>. Ramchal (Derech Hashem, Teil 4)
+      beschreibt die Tora als das Werkzeug, mit dem die Welt gehalten wird — nicht als Gegenstand
+      unter anderen. Das Ehrenamt des Chatan Tora ist mittelalterlicher Brauch und gehört zur
+      Ordnung des Tages, nicht zu dieser Handlung.
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">וְזֹאת הַבְּרָכָה</span>
+        <span class="mitzva-tag">חֲתַן תּוֹרָה</span>
+        <span class="mitzva-tag">כֶּתֶר</span>
+        <span class="mitzva-tag">שְׁמוֹנָה פְּסוּקִים</span>
+        <span class="mitzva-tag">מִנְהָג גְּאוֹנִים</span>
+      </div>
+    </div>
+  </div>
+  <div class="climax-box">
+    <div class="lyrics-he">
+      <span class="line">עַל כֵּן לֹא אֶשְׁמַע בִּלְבַד וְלֹא אֹמַר בְּעַל פֶּה,</span>
+      <span class="line">אֶפְתַּח אֶת הַסֵּפֶר וְאֶקְרָא בְּעֵינַי אֶת שְׁמוֹנַת הַפְּסוּקִים,</span>
+      <span class="line">פַּעַם אַחַת בַּשָּׁנָה, וְלֹא יוֹתֵר,</span>
+      <span class="line">וְאֵין זֶה כְּאִלּוּ — זֶה הַכָּתוּב עַצְמוֹ, וְעָלָיו הַבְּרָכָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Darum höre ich nicht nur und spreche nicht auswendig mit,</span>
+      <span class="line">ich öffne das Buch und lese mit meinen Augen die acht Verse,</span>
+      <span class="line">einmal im Jahr, und nicht öfter,</span>
+      <span class="line">und es ist kein „als ob" — es ist das Geschriebene selbst, und darüber die Berachah.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Talmud Bava Batra 15a · Ben Isch Chai, Schanah Rischonah, Wesot
+  HaBerachah. <em>וְאֵין זֶה כְּאִלּוּ</em> markiert den Tikkun-Typ Vollzug — dieselbe Wendung wie
+  in II-1, II-2 und III-1. Die Schlusszeile führt die Achse <em>קָרְבָּן ↔ בְּרָכָה</em> an die
+  Berachah-Box heran: was hier gesprochen wird, ist die Birkat HaTorah, ein belegter Text.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VII · חֲתִימָה — Coda · Offener Schluss · Übergabe an III-3</div>
+  <div class="instr-note">[Two lines. Do NOT resolve and do NOT slow down — Keter is not one of the
+  three sefirot that may cadence, and beyond that this card does not end at all: Bereschit is read
+  immediately afterwards. The last tone is left hanging where it is. No fermata, no fading. If III-3
+  follows in performance, it begins straight out of this tone.]</div>
+  <div class="coda-box">
+    <div class="lyrics-he">
+      <span class="line">וְנִגְמַר הַסֵּפֶר, וְהַקּוֹל לֹא נֶעֱצַר,</span>
+      <span class="line">כִּי כְּבָר פּוֹתְחִים אֶת הַשְּׁנִיָּה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und das Buch ist zu Ende, und die Stimme hat nicht angehalten,</span>
+      <span class="line">denn man öffnet schon die zweite Rolle.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Sonderfall 5 dieser Karte: der Ton bleibt offen, weil Bereschit folgt.
+  Unmittelbar nach dem Abschluss von Wesot HaBerachah wird aus einer zweiten Rolle gelesen — das ist
+  der Gegenstand von Karte III-3 und wird hier nur übergeben, nicht ausgeführt. Keter gehört zudem
+  nicht zu den auflösenden Sefirot (Chesed · Hod · Malchut).</div>
+</div>
+
+<div class="berachah-box">
+  <div class="berachah-tag">בִּרְכַּת הַתּוֹרָה · Birkat HaTorah</div>
+  <div class="berachah-he">בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן לָנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה אֲדֹנָי, נוֹתֵן הַתּוֹרָה.</div>
+  <div class="berachah-de">Belegter liturgischer Text des sephardischen Siddur — die Berachah nach
+  der Tora-Lesung, keine für diesen Tag konstruierte Formel (siehe Quellenprüfung, Punkt 9). Nach
+  den beiden vorangehenden Karten, deren Schluss-Box ausdrücklich <em>keine</em> Berachah trug
+  (II-3 und III-1), steht hier wieder eine echte. Der Wortlaut folgt Teil C der Vorlage und ist
+  nicht erweitert; die Klimax des Liedes führt auf sie zu.</div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="perf-box">
+  <div class="perf-title">הֶעָרוֹת לַבִּצּוּעַ — Aufführungshinweise</div>
+  <div class="perf-field">
+    <div class="perf-lbl">Instrumentierung</div>
+    <div class="perf-txt"><strong>UNBEGLEITET — kein Instrument, ohne Ausnahme.</strong> Kein Oud,
+    kein Nay, kein Kanun, keine Bordunlage, kein Nachhall als Ersatz. Diese Karte ist eine von zwei
+    unbegleiteten der ganzen Reihe von Jom Kippur bis Simchat Tora; die andere ist Jom Kippur II-1.
+    Dort fehlt das Instrument, weil es keinen Zeugen gibt; hier, weil für einen Abschluss, der ein
+    Tod ist, jeder festliche Klang falsch wäre. Wer begleitet, hebt die Karte auf.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Tempo &amp; Dynamik</div>
+    <div class="perf-txt">52 BPM als Orientierung, <strong>ohne festen Puls</strong> — die Zahl
+    beschreibt die Ruhe, nicht ein Metrum. Durchgehend leise, keine Steigerung an irgendeiner
+    Stelle. Die Atempausen sind Teil der Form und werden nicht verkürzt; sie sind das Einzige, was
+    diese Karte anstelle einer Begleitung hat. Kein Ritardando am Ende.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Maqam</div>
+    <div class="perf-txt">Saba, <strong>primärer</strong> Maqam der Sefirah Keter — der
+    ur-schwellige Modus, der unter allem liegt und nicht über ihm. Saba erscheint in diesem
+    Fahrplan zum zweiten und letzten Mal: die erste Karte (I-1, Tamid des achten Tages) und die
+    vorletzte teilen denselben Klang, und damit ist die Tempel-Sektion mit der Nach-Tempel-Sektion
+    hörbar verbunden. Kein Maqam-Wechsel, auch nicht in der Klimax. Kein Zielton am Schluss.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Vokalführung</div>
+    <div class="perf-txt">Weil die Stimme allein trägt, sind die Liegetöne länger als in allen
+    anderen Karten dieser Reihe. Sie liegen auf den offenen Enden: <em>הַסֵּפֶר</em> (Petichah),
+    <em>כָהֲתָה</em> und <em>בַּשָּׁנָה</em> (Middah), <em>אֵיפֹה</em> und <em>מִלָּה</em>
+    (Pizmon), <em>הַבְּרָכָה</em> (Tikkun). Die Zahlen der Middah werden gesprochen, jede Zahl ein
+    Ton. Die Verse aus Devarim 34 werden ohne Ausdruck genommen, als läse man sie vom Blatt — das
+    ist zugleich die Tikkun-Handlung der Karte.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Was nicht vorkommt</div>
+    <div class="perf-txt"><strong>Kein Instrument.</strong> <strong>Kein festlicher Ton</strong> —
+    kein Jubel, keine Hakafot-Energie (III-1), nichts von der Freude, die der Tag im Namen trägt;
+    dieses Lied ist der Tod im Text, nicht das Fest darum herum. Keine Midraschim zum Sterben
+    MoschES und keine Ausmalung seiner letzten Stunde: was der Text nicht sagt, sagt das Lied nicht.
+    Kein Kol HaNe'arim (aschkenasisch). Kein Chatan Bereschit und kein Bereschit-Text (III-3) — nur
+    die Übergabe der letzten Zeile. Keine Perkussion, keine Trommel, kein fester Beat, kein Chor.
+    Keine Kadenz und kein Schlusston. Und <strong>keine Trauer über den fehlenden Altar</strong>:
+    der Chesron zählt auf, was geblieben ist.</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ══ [9] ORNAMENT + FOOTER ══ -->
+<div class="ornament">✦ ✡ ✦</div>
+
+<div class="footer">
+  <div class="footer-chag">סִיּוּם הַתּוֹרָה — וְזֹאת הַבְּרָכָה</div>
+  <div class="footer-chain">כֶּתֶר · סַבָּא · 52 BPM · unbegleitet · ca. 4:00 · III-2 von 10</div>
+  <div class="footer-de">
+    Sefer HaParashot · Chagei Beit HaMikdash · Schemini Atzeret / Simchat Tora · Sefer-Buchstabe ד ·
+    Sektion III — שַׁעַר שִׂמְחַת תּוֹרָה, Tor der Tora-Freude. Status:
+    <strong>NACH-TEMPEL</strong> — keine Beit-HaMikdash-Avodah; der Abschluss mit Wesot HaBerachah
+    am achten Tag ist geonische Praxis, das Ehrenamt Chatan Tora mittelalterlicher Brauch.
+    Priorität: <strong>p-ref</strong> — „Nach-Tempel", nie p-high. Instrumentierung:
+    <strong>unbegleitet</strong>, eine von zwei unbegleiteten Karten der Reihe. Text-Modus B: der
+    Piyut wurde für diese Karte neu geschrieben und ist ab jetzt fix. Achse
+    <em>קָרְבָּן ↔ בְּרָכָה</em>. Leitstelle <em>וְלֹא קָם נָבִיא עוֹד בְּיִשְׂרָאֵל כְּמֹשֶׁה</em>
+    (Devarim 34:10); die letzten acht Verse nach Bava Batra 15a, beide Meinungen genannt und nicht
+    entschieden. Tikkun-Typ: <strong>Vollzug</strong> — ausführbar, aber nie Avodah. Kadenz: nicht
+    erlaubt — Keter löst nicht auf, und der Ton bleibt offen, weil Bereschit folgt. Übergabe an
+    Karte III-3. Nussach Zadoq · sephardische Autorität · Maqam-Tradition
+    Aleppo–Jerusalem–Damaskus–Marokko–Jemen · Tetragramm durchgängig als אֲדֹנָי · Maschiach ben
+    David · Stand August 2026.
+  </div>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+<!-- ══ [10] QUELLENVERIFIKATION ══ -->
+<div class="sources-box" id="mekorot">
+  <div class="src-title">אִמּוּת מְקוֹרוֹת — Quellenverifikation dieses Liedes</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Kernbefund</span><b>Simchat Tora hat keine
+  Mikdasch-Quelle.</b> Der Abschluss mit Wesot HaBerachah am achten Tag ist geonische Praxis, das
+  Ehrenamt Chatan Tora mittelalterlicher Brauch. Das ist kein Mangel des Apparats, sondern der
+  Status der Karte, und es steht sichtbar oben auf der Seite, im Fließtext, im Liedtext und im
+  Footer.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Devarim 34:5–12</b> —
+  Tod und Begräbnis im Land Moab, das unbekannte Grab, hundertzwanzig Jahre, das ungetrübte Auge,
+  die dreißig Tage in den Ebenen Moabs, und 34:10 als Epigraph-Vers. Trägt Petichah, Ma'aseh,
+  Middah und Pizmon; die Verbatim-Passagen zeichengenau.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Talmud Bava Batra
+  15a</b> — die Machloket über die letzten acht Verse: Jehoschua oder Mosche selbst unter Tränen.
+  <strong>Beide Meinungen sind genannt, keine entschieden.</strong> Trägt die Schlusszeile der
+  Middah und den Tikkun-Text.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Talmud Megillah
+  29b–31b</b> — die Lesezyklen; 29b belegt den Unterschied zwischen dem babylonischen Jahres-Zyklus
+  und dem drei- bis dreieinhalbjährigen Zyklus in Erez Jisrael. Das ist die Herkunft des Tages und
+  trägt Punkt 1.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Mischna Megillah 3:5</b> — die
+  Festtags-Lesungen. Im Bestand der Karte geführt; im Liedtext nicht zitiert, weil dieses Lied nur
+  den Abschluss behandelt und nicht die Leseordnung.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Präzisiert</span><b>Rambam, Hilchot Tefillah
+  Kap. 13 · Hilchot Sefer Tora</b> — Leseordnung und Ehrfurcht gegenüber der Rolle. <strong>Den
+  Sijum als Fest kennt Rambam nicht</strong>, und das Lied behauptet nichts anderes. Hilchot Sefer
+  Tora ohne Kapitelzahl geführt, nach Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt</span><b>Birkat HaTorah</b> — belegter
+  Text des sephardischen Siddur, Berachah nach der Lesung. Nicht konstruiert, nicht erweitert; sie
+  ist die einzige echte Berachah in der Sektion III.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Abgrenzung dokumentiert</span><b>Menachot 110a ·
+  Hoschea 14:3</b> — die beiden Säulen des Ersatz-Tikkun. In dieser Karte <strong>nicht
+  verwendet</strong>: ihr Tikkun-Typ ist Vollzug.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Wortlaut nicht gegengelesen</span><b>Ramchal,
+  Derech Hashem Teil 4 · Ben Isch Chai, Schanah Rischonah, Wesot HaBerachah · Kaf HaChaim, Orach
+  Chaim 669 · Chazon Ovadia</b>. Alle als Werk und Stelle plausibel; der genaue Wortlaut wurde in
+  dieser Sitzung nicht gegen den Primärtext gelesen. Ben Isch Chai ohne Paragraphenzahl, Kaf HaChaim
+  mit Siman ohne Se'if, Chazon Ovadia ohne Band- und Seitenangabe — nach Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Benannt, nicht übernommen</span><b>Kol
+  HaNe'arim</b> — aschkenasische Praxis. Nach der Projektnorm benannt und nicht als sephardisch
+  ausgegeben; im Liedtext kommt sie nicht vor.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Bewusst nicht ausgedeutet</span><b>Der Tod
+  MoschES</b> — keine Midraschim, keine Deutung von <em>עַל פִּי אֲדֹנָי</em>, keine Ausmalung der
+  letzten Stunde. Was der Text sagt, steht im Lied; was er nicht sagt, fehlt dort mit Absicht. Das
+  ist die Sefirah der Karte.</div>
+</div>
+
+</div>
+
+
+</body></html>

@@ -89,6 +89,18 @@ nav.side{position:sticky;top:0;padding:30px 0 20px;max-height:100vh;overflow-y:a
 .catlist button:hover{background:var(--layer);color:var(--parch)}
 .catlist button[aria-current="true"]{border-left-color:var(--ocher);background:var(--layer);color:var(--ocher-lt)}
 .catlist .n{font-size:.7rem;color:var(--dim);font-variant-numeric:tabular-nums}
+.catlist button{align-items:center}
+.catlist .lbl{display:flex;flex-direction:column;gap:2px;min-width:0}
+.catlist .cat-he{font-family:var(--he-font);direction:rtl;unicode-bidi:isolate;font-size:1.02rem;line-height:1.3;letter-spacing:0;color:var(--parch)}
+.catlist .cat-tr{font-size:.63rem;letter-spacing:.06em;line-height:1.35;color:var(--dim);overflow-wrap:anywhere}
+.catlist button:hover .cat-tr{color:var(--muted)}
+.catlist button[aria-current="true"] .cat-he{color:var(--ocher-lt)}
+.catlist button[aria-current="true"] .cat-tr{color:var(--copper-lt)}
+section.group > h2 .lbl{display:inline-flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+section.group > h2 .cat-he{font-family:var(--he-font);direction:rtl;unicode-bidi:isolate;font-size:1.24rem;line-height:1.2;letter-spacing:0;text-transform:none;color:var(--parch)}
+section.group > h2 .cat-tr{color:var(--copper-lt);letter-spacing:.14em}
+.sig .he{font-family:var(--he-font);font-size:1.26em;letter-spacing:0;color:var(--muted)}
+.sig .cat-tr{text-transform:none;letter-spacing:.06em}
 .chips{display:flex;flex-wrap:wrap;gap:5px;font-family:var(--ui-font);font-size:.68rem}
 .chip{
   border:1px solid var(--line);background:transparent;color:var(--muted);
@@ -465,7 +477,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
       <button class="btn quiet" id="btn-reset">Auf Dateistand zurücksetzen</button>
     </div>
 
-    <details id="side-help" open="">
+    <details id="side-help">
       <summary>So funktioniert die Sammlung</summary>
       <p>Diese Datei gehört in denselben Ordner wie Ihre Liedseiten, Klang- und Videodateien. Die Karten verweisen auf die Dateinamen daneben.</p>
       <p>Über <em>Niggun aufnehmen</em> legen Sie HTML-Seiten, <code>.wav</code>, <code>.mp3</code>, <code>.mp4</code> und <code>.webm</code> ab — auch alles auf einmal. Dateien mit gleichem Namen finden von selbst zusammen: <code>Schirat.html</code>, <code>Schirat.wav</code> und <code>Schirat.mp4</code> werden eine Karte.</p>
@@ -542,7 +554,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
 </div>
 
 <!-- ══ Seiteneditor ══ -->
-<div id="edit" hidden="" role="dialog" aria-modal="true" aria-label="Seite bearbeiten">
+<div id="edit" role="dialog" aria-modal="true" aria-label="Seite bearbeiten" hidden="">
   <div class="ehead">
     <span class="efile" id="ed-file" data-runtime=""></span>
     <span class="edirty" id="ed-dirty" hidden="">ungespeichert</span>
@@ -589,7 +601,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
 </div>
 
 <!-- ══ Lesefenster ══ -->
-<div id="read" hidden="" role="dialog" aria-modal="true" aria-label="Liedtext mitlesen">
+<div id="read" role="dialog" aria-modal="true" aria-label="Liedtext mitlesen" hidden="">
   <div class="rhead">
     <b id="rd-name" data-runtime=""></b>
     <span class="rsub" id="rd-sub" data-runtime=""></span>
@@ -732,9 +744,2121 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
 
 <script id="seed" type="application/json">
 {
-  "stamp": 1787488756698,
-  "entries": [],
-  "playlists": []
+  "stamp": 1788359711431,
+  "entries": [
+    {
+      "id": "n-gssyn85",
+      "sig": "RSH-01",
+      "title": "Das Morgentamid · Grundpfeiler des Tages",
+      "titleHe": "תָּמִיד שֶׁל שַׁחַר",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Saba",
+      "bpm": "52",
+      "sefira": "Yesod — Die unbewegliche Grundlage, auf der jeder Tag des Beit HaMikdash gegründet ist - יְסוֹד",
+      "voicing": "",
+      "desc": "אֶת הַכֶּבֶשׂ אֶחָד תַּעֲשֶׂה בַבֹּקֶר — Das eine Lamm sollst du am Morgen bereiten. Der Tamid schel Schachar ist der erste Ton dieses Fahrplans und zugleich die eine Hälfte seiner Or-Chozer-Klammer: Karte I-1 und Karte III-4 tragen beide Jesod, beide Maqam Saba, beide 50–52 BPM. Der Krönungstag wird durch dieselbe Sefirah und denselben Maqam eröffnet und vollendet. Auch der Tag der Hamlachah beginnt wie jeder andere Tag — mit demselben Lamm, in derselben Ordnung, ohne festlichen Zuschlag. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D der Prompt-Vorlage. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה — was gebracht wurde und was heute an seine Stelle tritt. Die Chatimah schließt ohne Kadenz: Jesod gehört nicht zu den drei auflösenden Sefirot (Chesed · Hod · Malchut). Ab jetzt gilt für diesen Text automatisch Modus A — er ist fix.",
+      "tags": [
+        "תָּמִיד",
+        "שַׁחַר",
+        "יְסוֹד",
+        "הָנֵץ הַחַמָּה",
+        "חִדּוּשׁ הַיּוֹם"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — תָּמִיד שֶׁל שַׁחַר-RoschHaschana_I-1_Jesod_Tamid_Schachar.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — תָּמִיד שֶׁל שַׁחַר-RoschHaschana_I-1_Jesod_Tamid_Schachar.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/oVzumW4z1_M",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 51576,
+        "duration": 428,
+        "audioBytes": 10280595
+      },
+      "lang": "he-IL",
+      "added": 1788290891329,
+      "updated": 1788292660023
+    },
+    {
+      "id": "n-wbbbp4m",
+      "sig": "RSH-02",
+      "title": "Das Nachmittagstamid",
+      "titleHe": "תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Nahawand",
+      "bpm": "58",
+      "sefira": "Hod — Die demütige, gesammelte Pracht, mit der jeder Tempel-Tag besiegelt wird",
+      "voicing": "",
+      "desc": "וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּיִם — Und das zweite Lamm sollst du gegen Abend bereiten. Das Nachmittagstamid besiegelt den Krönungstag. Nach ihm kommt kein Opfer mehr — was an diesem Tag geschehen ist, ist geschehen. Die Gemara sagt es als Regel und nicht als Stimmung: alles wird auf dem Morgen-Olah vollendet, und das Letzte, was auf den Altar kommt, ist das Lamm des Abends (Joma 33a). Darum trägt diese Karte Hod — die Sefirah der Hoda'ah, des Bekennens und Dankens: der Tag wird nicht abgebrochen, er wird eingesammelt. Und weil heute weder Altar noch Lamm da sind, bleibt von dem Korban genau das übrig, was ihn immer getragen hat: die Berachah. Diese Karte ist eine von nur drei, deren Chatimah kadenzieren darf (Chesed · Hod · Malchut) — und sie ist die erste des Fahrplans, die es tut. Dieses Einzellied wurde in Text-Modus B geschrieben; seither gilt für den Piyut Modus A: der hebräische Text ist fix. Diese Datei ist eine Neuformatierung in den Hausstil der Referenzdatei — Buchstaben, Nikkud und Zeilenumbrüche des Liedtextes sind byte-identisch übernommen, geändert wurde ausschließlich die Umgebung.",
+      "tags": [
+        "תָּמִיד",
+        "בֵּין הָעַרְבָּיִם",
+        "הוֹד",
+        "מִנְחָה",
+        "הוֹדָאָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss mit Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם-RoschHaschana_I-2_Hod_Tamid_Bein_HaArbayim.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם-RoschHaschana_I-2_Hod_Tamid_Bein_HaArbayim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/7GFFWYaNS0o",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53671,
+        "duration": 198,
+        "audioBytes": 4466704
+      },
+      "lang": "he-IL",
+      "added": 1788292192933,
+      "updated": 1788292603663
+    },
+    {
+      "id": "n-1pciuk4",
+      "sig": "RSH-03",
+      "title": "Das Räucherwerk der elf Spezereien",
+      "titleHe": "קְטֹרֶת הַסַּמִּים",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Bayat",
+      "bpm": "56",
+      "sefira": "Binah — Die mütterliche, einhüllende Wolke der Verbindung Himmel–Erde",
+      "voicing": "",
+      "desc": "וְשָׁחַקְתָּ מִמֶּנָּה הָדֵק — Und du sollst davon fein zerstoßen. Die Ketoret bindet die obere und die untere Welt. Sie ist die einzige Avodah dieses Fahrplans, die nicht sühnt, sondern heilt — und das ist keine Metapher: als die Plage im Lager ausbrach, trat Aharon mit der Kohlenpfanne zwischen die Toten und die Lebenden, und die Plage wurde gehemmt (Bamidbar 17:11–13). Sie ist auch das einzige Korban ohne Blut, dargebracht nicht in der Azarah, sondern drinnen im Heichal, wo in dieser Stunde kein Mensch zusehen darf. Darum trägt diese Karte Binah: die Mutter-Sefirah, aus der die Verbindung trinkt. Und darum schließt dieses Lied nicht — Binah gehört nicht zu den drei auflösenden Sefirot, und Bayat löst ohnehin nicht auf. Der Rauch steigt, er kommt nicht an. Dieses Einzellied wurde in Text-Modus B geschrieben; seither gilt für den Piyut Modus A: der hebräische Text ist fix. Diese Datei ist eine Neuformatierung in den Hausstil der Referenzdatei — Buchstaben, Nikkud und Zeilenumbrüche des Liedtextes sind byte-identisch übernommen, geändert wurde ausschließlich die Umgebung.",
+      "tags": [
+        "קְטֹרֶת",
+        "בִּינָה",
+        "פִּטּוּם הַקְּטֹרֶת",
+        "י״א סַמִּים",
+        "קִשּׁוּר עוֹלָמוֹת"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · offener Schluss, ohne Kadenz"
+      ],
+      "page": "קְטֹרֶת הַסַּמִּים-RoschHaschana_I-3_Binah_Ketoret.html",
+      "audio": "קְטֹרֶת הַסַּמִּים-RoschHaschana_I-3_Binah_Ketoret.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/XyzqprszGKU",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53952,
+        "duration": 254,
+        "audioBytes": 5641880
+      },
+      "lang": "he-IL",
+      "added": 1788297150149,
+      "updated": 1788297475655
+    },
+    {
+      "id": "n-nx8bw45",
+      "sig": "RSH-04",
+      "title": "Par, Ayil und sieben Kevasim · Das Krönungs-Olah",
+      "titleHe": "מוּסַף עוֹלָה",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Rast",
+      "bpm": "64",
+      "sefira": "Tiferet — Die königliche Mitte, die das jährliche Musaf trägt",
+      "voicing": "",
+      "desc": "פַּר בֶּן בָּקָר אֶחָד, אַיִל אֶחָד, כְּבָשִׂים בְּנֵי שָׁנָה שִׁבְעָה תְּמִימִם — Ein junger Stier, ein Widder, sieben einjährige Lämmer ohne Makel. Das Musaf-Olah von Rosch Haschana ist das Krönungs-Korban des Tages, und die Zahl, die es trägt, ist nicht die Menge, sondern die Einzahl: ein Par, nicht zwei wie am Rosch Chodesch — weil ein König allein gekrönt wird. Deshalb setzt der Original-Prompt dieser Karte das Fortissimo ausdrücklich auf das Wort אֶחָד. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D der Prompt-Vorlage. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה — hier besonders eng, weil die Berachah dieser Karte Kedushat HaYom ist: die Krönungs-Berachah des Musaf selbst. Was am Mizbe'ach in neun Tieren geschah, geschieht heute in einer aufrecht gesprochenen Amidah. Die Chatimah schließt ohne Kadenz: Tiferet gehört nicht zu den drei auflösenden Sefirot (Chesed · Hod · Malchut) — Rast bleibt in der Mitte stehen und behauptet nichts. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "מוּסַף",
+        "תִּפְאֶרֶת",
+        "הַמְלָכָה",
+        "פַּר אֶחָד",
+        "שִׁבְעָה כְּבָשִׂים"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — מוּסַף עוֹלָה-RoschHaschana_II-1_Tiferet_Musaf_Olah.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — מוּסַף עוֹלָה-RoschHaschana_II-1_Tiferet_Musaf_Olah.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/hbbXSudsJhM",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53971,
+        "duration": 208,
+        "audioBytes": 4855827
+      },
+      "lang": "he-IL",
+      "added": 1788297798728,
+      "updated": 1788297965494
+    },
+    {
+      "id": "n-8vpx9h7",
+      "sig": "RSH-05",
+      "title": "Mehlopfer mit Öl gemischt · zu jedem Tier",
+      "titleHe": "מִנְחָה בְּלוּלָה בַשֶּׁמֶן",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Ajam",
+      "bpm": "64",
+      "sefira": "Chesed — Die warme, großzügige Strömung, die jedes Korban begleitet",
+      "voicing": "",
+      "desc": "וּמִנְחָתָם סֹלֶת בְּלוּלָה בַשָּׁמֶן — Und ihr Mehlopfer: Feinmehl, mit Öl vermengt. Zu jedem Tier des Musaf gehört eine vorgeschriebene Mehl-Öl-Gabe. Sie ist keine eigenständige Minchat Nedavah, sondern Begleit-Minchah — sie kommt nicht für sich, und der Piyut erhebt sie deshalb nicht zu einem eigenen Korban. Das Öl wird hineingemengt (בְּלוּלָה), nicht darübergegossen: Mehl und Öl werden nicht übereinandergelegt, sondern ineinander. Diese Karte ist die einzige Ajam-Karte des ganzen Rosch-Haschana-Fahrplans und zugleich eine von nur drei Karten, deren Chatimah kadenzieren darf (Chesed · Hod · Malchut). Beides gehört zusammen: an dieser einen Stelle des Krönungstages lässt die Spannung nach. Wo die Lieder I-1 und II-1 offen abbrechen mussten, weil Jesod und Tiferet nicht auflösen dürfen, darf hier zum ersten Mal geschlossen werden — die Minchah fordert nichts. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "מִנְחָה",
+        "חֶסֶד",
+        "בְּלוּלָה בַשֶּׁמֶן",
+        "סֹלֶת",
+        "צְדָקָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss mit Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — מִנְחָה בְּלוּלָה בַשֶּׁמֶן-RoschHaschana_II-2_Chesed_Minchah.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — מִנְחָה בְּלוּלָה בַשֶּׁמֶן-RoschHaschana_II-2_Chesed_Minchah.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/NaAfzV9ORGw",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53980,
+        "duration": 242,
+        "audioBytes": 5583121
+      },
+      "lang": "he-IL",
+      "added": 1788298045681,
+      "updated": 1788331291438
+    },
+    {
+      "id": "n-7iyhfj6",
+      "sig": "NIG-01",
+      "title": "Die Wein-Trankopfer zu jedem Olah-Tier",
+      "titleHe": "נְסָכִים",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Bayat",
+      "bpm": "60",
+      "sefira": "Netzach — Die beständige, dauerhaft-strömende Pfeiler-Sefirah",
+      "voicing": "",
+      "desc": "וְנִסְכֵּיהֶם: חֲצִי הַהִין יִהְיֶה לַפָּר — Und ihre Trankopfer: ein halbes Hin für den Stier. Zu jedem Olah-Tier gehört eine bestimmte Menge Wein, die auf dem Mizbeach durch zwei silberne Sefalim ausgegossen wird und durch die Schittin in die Tiefen der Erde läuft. Es ist die flüchtigste Handlung des ganzen Systems: nichts brennt, nichts bleibt liegen, keine Spur bleibt auf dem Altar zurück. Genau daraus folgt die Kadenz-Regel dieser Karte. Netzach gehört nicht zu den drei auflösenden Sefirot (Chesed · Hod · Malchut), und Bayat löst ohnehin nicht auf. Was ausgegossen wird, kommt nicht zurück — die Linie bricht ab, sie endet nicht. Nach der einzigen erlaubten Kadenz des Fahrplans in Karte II-2 kehrt hier die offene Form zurück. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה — hier besonders direkt, weil der Ersatz für den Nesech heute die Berachah über einen Becher Wein ist. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "נְסָכִים",
+        "נֵצַח",
+        "יַיִן",
+        "חֲצִי הַהִין",
+        "שִׁיתִין"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — נְסָכִים-RoschHaschana_II-3_Netzach_Nesachim.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — נְסָכִים-RoschHaschana_II-3_Netzach_Nesachim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/dhE-36XbvN8",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53199,
+        "duration": 233,
+        "audioBytes": 5359166
+      },
+      "lang": "he-IL",
+      "added": 1788331432217,
+      "updated": 1788331732041
+    },
+    {
+      "id": "n-ko88lu9",
+      "sig": "RSH-06",
+      "title": "Ein Ziegenbock als Sünd-Opfer",
+      "titleHe": "שְׂעִיר עִזִּים לְחַטָּאת",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Hijaz",
+      "bpm": "58",
+      "sefira": "Gevurah — Die königliche Strenge, die das Gericht des Jom HaDin trägt",
+      "voicing": "",
+      "desc": "וּשְׂעִיר עִזִּים אֶחָד לְחַטָּאת לְכַפֵּר עֲלֵיכֶם — Und ein Ziegenbock als Sündopfer, um euch zu sühnen. Der Zweck steht im Vers selbst; der Piyut muss ihn nicht erfinden, er muss ihn nur zitieren. Der Sa'ir trägt das Gericht des Jom HaDin — und er steht vor der Krönung, nicht nach ihr. Rosch HaSchanah 16b ordnet die Reihenfolge: erst die Sühnung, dann Malchuyot, Zichronot, Schofrot. Die Krönung ist ohne vorherige Sühnung nicht möglich. Diese Karte ist das Musterbeispiel der Regel, dass die Sefirah den Maqam bestimmt und der Inhalt nur Register und Tempo. Hijaz erscheint im Fahrplan zweimal: hier als Gevurah bei 58 BPM, dunkel und mit schweren Akzenten — und in Karte III-2 als Malchut bei 62 BPM, triumphal. Derselbe Maqam, entgegengesetzte Aussage. Ein Lied zu II-4 darf nicht wie III-2 klingen. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה — hier in ihrer schärfsten Form, weil über diesem Korban keine Berachah steht und die Berachot des Tages erst nach ihm kommen. Die Chatimah schließt ohne Kadenz: Gevurah gehört nicht zu den auflösenden Sefirot, der Schnitt löst sich nicht auf, er wird von der nächsten Karte abgelöst.",
+      "tags": [
+        "חַטָּאת",
+        "גְּבוּרָה",
+        "שָׂעִיר",
+        "יוֹם הַדִּין",
+        "תַּשְׁלִיךְ"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Zeiten, Ordnung",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — שְׂעִיר עִזִּים לְחַטָּאת-RoschHaschana_II-4_Gevurah_Sair_Chatat.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — שְׂעִיר עִזִּים לְחַטָּאת-RoschHaschana_II-4_Gevurah_Sair_Chatat.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/l7AaV7d8mAU",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 55718,
+        "duration": 237,
+        "audioBytes": 5407325
+      },
+      "lang": "he-IL",
+      "added": 1788331662003,
+      "updated": 1788331779797
+    },
+    {
+      "id": "n-vuzt0dr",
+      "sig": "RSH-07",
+      "title": "Schofar-Blasen im Beit HaMikdash · flankiert von zwei Chatzotzrot",
+      "titleHe": "תְּקִיעַת שׁוֹפָר בַּמִּקְדָּשׁ",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Saba",
+      "bpm": "50",
+      "sefira": "Keter — Die ur-schwellige, höchste sakrale Schwelle des Krönungs-Klangs",
+      "voicing": "",
+      "desc": "תִּקְעוּ בַחֹדֶשׁ שׁוֹפָר, בַּכֵּסֶה לְיוֹם חַגֵּנוּ — Blast im Neumond das Schofar, zur bestimmten Zeit für unseren Festtag. Der zentrale vor-sprachliche Ruf des Jahres. Im Beit HaMikdasch stand der Schofar in der Mitte, flankiert von zwei silbernen Chatzotzrot, und sein Ton war länger als der ihre — weil das Gebot des Tages der Schofar ist und nicht die Trompeten. Außerhalb des Mikdasch: nur der Schofar. Der Tikkun-Status dieser Karte ist Vollzug mit Fehlstelle, und das ist ihr wichtigster Punkt. Der Schofar wird bis heute geblasen — aber nicht mehr im Mikdasch und nicht mehr von zwei Chatzotzrot flankiert. Die Fehlstelle wird im Piyut benannt, nicht überspielt: wer diese Karte als ungebrochene Fortsetzung schreibt, hat die Zerstörung wegretuschiert. Der Abschnitt תִּקּוּן endet deshalb auf וְזוֹ הַמִּצְוָה נַעֲשֵׂית — אַךְ לֹא בִּמְקוֹמָהּ. Zugleich ist dies die erste Karte des Fahrplans, deren Box eine echte Berachah trägt und keinen Pasuk: Birkat HaSchofar. Damit dreht sich die Achse קׇרְבָּן ↔ בְּרָכָה um. In den Karten I-1 bis II-4 war der Korban die Sache und die Berachah der Ersatz; hier ist die Berachah wirklich da und wird gesprochen — und was fehlt, ist der Ort. Die Chatimah schließt ohne Kadenz: Keter gehört nicht zu den auflösenden Sefirot, der Ton bricht ab, wo der Klang aufsteigt.",
+      "tags": [
+        "שׁוֹפָר",
+        "כֶּתֶר",
+        "תְּקִיעָה",
+        "שְׁבָרִים",
+        "תְּרוּעָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Töne, Ordnung",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · Vollzug mit Fehlstelle",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — תְּקִיעַת שׁוֹפָר בַּמִּקְדָּשׁ-RoschHaschana_III-1_Keter_Tekiat_Schofar.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — תְּקִיעַת שׁוֹפָר בַּמִּקְדָּשׁ-RoschHaschana_III-1_Keter_Tekiat_Schofar.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/_SWdLdYkg2c",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 56162,
+        "duration": 242,
+        "audioBytes": 5697926
+      },
+      "lang": "he-IL",
+      "added": 1788331855220,
+      "updated": 1788331984152
+    },
+    {
+      "id": "n-i0pzrtx",
+      "sig": "RSH-08",
+      "title": "Die Berachah der Königs-Erklärung · zehn Pesukim",
+      "titleHe": "בִּרְכַּת מַלְכֻיּוֹת",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Hijaz",
+      "bpm": "62",
+      "sefira": "Malchut — Die königliche Krönung Adonais über die ganze Schöpfung",
+      "voicing": "",
+      "desc": "אֲדֹנָי יִמְלֹךְ לְעוֹלָם וָעֶד — Adonai wird König sein für immer und ewig. Zehn Verse der Königsherrschaft, besiegelt durch Schma Jisrael: die Krönung, auf die der ganze Tag zuläuft. Mischna Rosch HaSchanah 4:6 gibt die Struktur — drei aus der Tora, drei aus den Ketuvim, drei aus den Nevi'im, und ein abschließender Vers wieder aus der Tora. Diese Zehner-Struktur wird im Piyut gespiegelt, nicht ersetzt: der Abschnitt מַעֲשֶׂה folgt ihr in vier Zeilen, der Abschnitt מִדָּה zählt sie aus. Der Tikkun-Status ist Vollzug — ohne Fehlstelle. Was in den Karten I-1 bis II-4 fehlte, fehlt hier nicht: die zehn Pesukim und die Berachah werden heute vollständig gesprochen. Deshalb steht in der Chazarah nicht mehr eine Lücke, sondern ein Ungleichgewicht: קׇרְבָּן חָסֵר וּבְרָכָה שְׁלֵמָה. Und deshalb darf diese Chatimah kadenzieren: Malchut gehört zu den drei auflösenden Sefirot — als einzige der drei Musaf-Berachot; Zichronot (Chochma) und Schofrot (Jesod) schließen offen. Register-Warnung: Hijaz trägt im Fahrplan auch Karte II-4 (Gevurah, 58 BPM, dunkel, schwere Akzente). Diese Karte ist das Gegenteil — triumphal, steigernd, 62 BPM. Wer beide gleich vertont, hat die Regel verfehlt, dass Register und Tempo färben und nicht der Maqam. Das Fortissimo liegt auf מֶלֶךְ und bleibt dort.",
+      "tags": [
+        "מַלְכֻיּוֹת",
+        "מַלְכוּת",
+        "עֲשָׂרָה פְּסוּקִים",
+        "קֵץ הַיָּמִין",
+        "הַמְלָכָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Ordnung, Reihenfolge",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · Vollzug",
+        "ז · חֲתִימָה — Chatimah · Schluss mit Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — בִּרְכַּת מַלְכֻיּוֹת-RoschHaschana_III-2_Malchut_Malchuyot.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — בִּרְכַּת מַלְכֻיּוֹת-RoschHaschana_III-2_Malchut_Malchuyot.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/o-3UDMLvi4E",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 56546,
+        "duration": 234,
+        "audioBytes": 5522210
+      },
+      "lang": "he-IL",
+      "added": 1788332047546,
+      "updated": 1788332219369
+    },
+    {
+      "id": "n-8amz5kc",
+      "sig": "RSH-09",
+      "title": "Die Berachah der Erinnerungen · zehn Pesukim",
+      "titleHe": "בִּרְכַּת זִכְרוֹנוֹת",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Rast",
+      "bpm": "62",
+      "sefira": "Chochma — Die weise, klare Quelle, aus der das Gedenken Adonais hervorgeht",
+      "voicing": "",
+      "desc": "וְזָכַרְתִּי אֶת בְּרִיתִי — Und ich werde meines Bundes gedenken. Die zweite der drei Musaf-Berachot. Zehn Verse proklamieren nicht, dass der Mensch sich erinnert, sondern dass Adonai gedenkt: Noach in der Tebah, die Awot, die Akedah, der Brit. Das ist keine Rührung, sondern eine Aussage über die Zeit — was Er „erinnert\", war nie weg. Darum trägt die Karte Chochma: die blitzhafte Erkenntnis, in der der ganze Plan auf einmal gegenwärtig ist. Der Tikkun-Status dieser Karte ist VOLLZUG, nicht Ersatz — und daraus ergibt sich die Achse des Liedes. Bei den Karten I-1 bis II-4 fehlte beides, Korban und Handlung. Hier fehlt nur der Korban: die Berachah selbst wird bis heute vollständig gesprochen, Wort für Wort, mit ihren zehn Pesukim und ihrer Chatimah. Das Lied sagt darum nicht „an seine Stelle tritt etwas\", sondern: הַקׇּרְבָּן חָסֵר וְהַבְּרָכָה שְׁלֵמָה. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D, mit gespiegelter Zehner-Struktur und Tekiah-Schevarim-Teruah-Tekiah vor der Chatimah. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "זִכְרוֹנוֹת",
+        "חׇכְמָה",
+        "בְּרִית",
+        "עֲקֵדָה",
+        "סֵפֶר הַזִּכְרוֹנוֹת"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · offener Schluss, ohne Kadenz"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — בִּרְכַּת זִכְרוֹנוֹת-RoschHaschana_III-3_Chochma_Zichronot.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — בִּרְכַּת זִכְרוֹנוֹת-RoschHaschana_III-3_Chochma_Zichronot.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/-mtw5wnWVPA",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 56332,
+        "duration": 175,
+        "audioBytes": 4116662
+      },
+      "lang": "he-IL",
+      "added": 1788332279495,
+      "updated": 1788332390079
+    },
+    {
+      "id": "n-za0u9fo",
+      "sig": "RSH-10",
+      "title": "Die Berachah der Schofar-Klänge · zehn Pesukim · Vor-Klang des Maschiach",
+      "titleHe": "בִּרְכַּת שׁוֹפָרוֹת",
+      "category": "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Saba",
+      "bpm": "50",
+      "sefira": "Yesod — Der Grundpfeiler des kommenden Jahres und der zukünftigen Erlösung",
+      "voicing": "",
+      "desc": "וְהָיָה בַּיּוֹם הַהוּא יִתָּקַע בְּשׁוֹפָר גָּדוֹל — Und es wird geschehen an jenem Tag, da wird in ein großes Schofar gestoßen. Die letzte Karte des Fahrplans. Zehn Verse proklamieren den Schofar-Klang in drei Dimensionen: das Schofar am Sinai, das Schofar der Mo'adim im Mikdasch, und das große künftige Schofar. Der Tag endet also nicht mit dem Klang von heute, sondern mit dem kommenden. Deshalb trägt diese Karte Jesod und nicht Malchut. Erwartbar wäre die Krone am Schluss eines Krönungstages — aber die Krönung stand in III-2. Hier steht der Grundpfeiler des kommenden Jahres: der Kanal, durch den der Schefa der beiden vorangehenden Berachot hinabfließt. Und weil Karte I-1 (Tamid schel Schachar) dieselbe Sefirah und denselben Maqam trägt, schließt sich hier die Or-Chozer-Klammer des ganzen Tages — der Original-Prompt schreibt das Echo ausdrücklich vor, und die Chatimah dieses Liedes führt es aus. Der Tikkun-Status ist VOLLZUG: die Berachah wird bis heute gesprochen und die Tekiot werden geblasen. Was fehlt, ist der Ort und das Korban — kein Mikdasch, keine Chatzotzrot an der Seite des Schofars, kein Musaf, das mit dieser Berachah dargebracht würde. Die Achse des Liedes ist darum: der Korban schweigt und die Berachah ruft. Dieses Einzellied ist in Text-Modus B gebaut, in sieben Abschnitten nach Teil D, mit gespiegelter Zehner-Struktur, Tekiah-Schevarim-Teruah-Tekiah vor der Chatimah und der Tekiah Gedolah danach. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "שׁוֹפָרוֹת",
+        "יְסוֹד",
+        "תְּקִיעָה גְּדוֹלָה",
+        "קִבּוּץ גָּלֻיּוֹת",
+        "מָשִׁיחַ בֶּן דָּוִד"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · offener Schluss · Or-Chozer zu Karte I-1"
+      ],
+      "page": "רֹאשׁ הַשָּׁנָה — בִּרְכַּת שׁוֹפָרוֹת-RoschHaschana_III-4_Jesod_Schofrot.html",
+      "audio": "רֹאשׁ הַשָּׁנָה — בִּרְכַּת שׁוֹפָרוֹת-RoschHaschana_III-4_Jesod_Schofrot.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/3Yb4WSyvPos",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 59136,
+        "duration": 279,
+        "audioBytes": 6707153
+      },
+      "lang": "he-IL",
+      "added": 1788332447010,
+      "updated": 1788332546549
+    },
+    {
+      "id": "n-jjopnih",
+      "sig": "KIP-01",
+      "title": "Der Stier für ihn und sein Haus",
+      "titleHe": "פַּר חַטָּאת שֶׁל כֹּהֵן גָּדוֹל",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Hijaz",
+      "bpm": "74",
+      "sefira": "Gevurah — Wer für andere sühnt, sühnt zuerst für sich · aus eigenem Vermögen",
+      "voicing": "",
+      "desc": "וְהִקְרִיב אַהֲרֹן אֶת פַּר הַחַטָּאת אֲשֶׁר לוֹ — Und Aharon bringt den Stier des Sündopfers dar, der ihm gehört. Zwei Wörter tragen die ganze Karte: אֲשֶׁר לוֹ. Der Par kommt aus dem Privatvermögen des Kohen Gadol, nicht aus der Tempelkasse. Er legt beide Hände auf, spricht den ersten Widuj — und erst danach berührt er irgendetwas, das dem Volk gehört. Für die Achse קׇרְבָּן ↔ בְּרָכָה ist dies die schärfste Karte des Fahrplans, weil sie sie umkehrt: über diesem Korban steht keine Berachah. Was an ihrer Stelle steht, ist ein Widuj — kein Segen, sondern sein Gegenteil. Die Box dieser Karte trägt deshalb den Wortlaut der Mischna (Yoma 3:8) und ist ausdrücklich als Widuj beschriftet. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Die Chatimah schließt ohne Kadenz — Gevurah gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "פַּר חַטָּאת",
+        "אֲנִי וּבֵיתִי",
+        "מִשֶּׁלּוֹ",
+        "גְּבוּרָה",
+        "סְמִיכָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — פַּר חַטָּאת שֶׁל כֹּהֵן גָּדוֹל-JomKippur_I-2_Gevurah_Par_Chatat.html",
+      "audio": "יוֹם הַכִּפּוּרִים — פַּר חַטָּאת שֶׁל כֹּהֵן גָּדוֹל-JomKippur_I-2_Gevurah_Par_Chatat.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/Z1bX5TCNsEk",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53522,
+        "duration": 237,
+        "audioBytes": 5984056
+      },
+      "lang": "he-IL",
+      "added": 1788333243134,
+      "updated": 1788333495007
+    },
+    {
+      "id": "n-lfb5u8n",
+      "sig": "RSH-11",
+      "title": "Das Morgentamid des Sühnetags",
+      "titleHe": "תָּמִיד שֶׁל שַׁחַר",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Saba",
+      "bpm": "52",
+      "sefira": "Jesod — Auch der heiligste Tag des Jahres beginnt wie jeder andere",
+      "voicing": "",
+      "desc": "Kein Sühnewerk vor dem Tamid. Der Tag, an dem der Kohen Gadol hinter den Vorhang geht, beginnt mit derselben Handlung wie ein gewöhnlicher Dienstag: ein einjähriges Lamm, ein Issaron Feinmehl, ein Viertel Hin Öl, ein Viertel Hin Wein. Erst danach beginnt das, was diesen Tag von allen anderen unterscheidet. Die Ordnung ist unumkehrbar — wer den Tamid überspringt, um zum Widuj zu kommen, hat den Seder HaAvodah umgekehrt. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und sie liegt hier ungewöhnlich genau: die Berachah dieser Karte ist Retzeh — die alltägliche Awodah-Berachah der Amidah, kein Jom-Kippur-Sonderformular. Was am Mizbeach die gewöhnlichste Handlung des Jahres war, ist heute der gewöhnlichste Satz des Tages. Die Chatimah schließt ohne Kadenz: Jesod gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "תָּמִיד",
+        "בִּגְדֵי זָהָב",
+        "יְסוֹד",
+        "טְבִילָה רִאשׁוֹנָה",
+        "סֵדֶר הָעֲבוֹדָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — תָּמִיד שֶׁל שַׁחַר-JomKippur_I-1_Jesod_Tamid_Schachar.html",
+      "audio": "יוֹם הַכִּפּוּרִים — תָּמִיד שֶׁל שַׁחַר-JomKippur_I-1_Jesod_Tamid_Schachar.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/UQUxgfojmVg",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 52185,
+        "duration": 315,
+        "audioBytes": 7373816
+      },
+      "lang": "he-IL",
+      "added": 1788333551799,
+      "updated": 1788334144929
+    },
+    {
+      "id": "n-rqcvgmq",
+      "sig": "RSH-12",
+      "title": "Ich und mein Haus · die Söhne Aharons · das ganze Haus Israel",
+      "titleHe": "שְׁלֹשָׁה וִדּוּיִים",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Bayat",
+      "bpm": "58",
+      "sefira": "Binah — Der Kreis weitet sich in drei Schritten, nie in einem",
+      "voicing": "",
+      "desc": "Dreimal fast derselbe Wortlaut, und nur der Kreis wird weiter. Mischna Yoma 3:8 für ihn und sein Haus; Yoma 4:2 zusätzlich für die Söhne Aharons; Yoma 6:2 für das ganze Haus Israel. Drei Widujim — aber über zwei Tieren: die ersten beiden über demselben Par, der dritte über dem Sa'ir LaAzazel. Zwischen dem ersten und dem zweiten liegt die Hagralot; der dritte steht am Ende der inneren Avodah. Die Achse קׇרְבָּן ↔ בְּרָכָה steht auf dieser Karte anders als sonst: was der Kohen Gadol spricht, ist kein Segen, sondern ein Bekenntnis — und die Berachah kommt vom Volk. Bei jedem Widuj sprach er den Schem HaMeforasch aus, und Volk und Kohanim antworteten בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד und warfen sich nieder. Die Box dieser Karte trägt deshalb diese Antwort und nicht den Widuj-Text selbst. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Die Chatimah schließt ohne Kadenz — Binah gehört nicht zu den auflösenden Sefirot, und der Original-Prompt sagt ausdrücklich never brought to cadence: dreimal dieselbe Melodie, jedes Mal eine Terz höher, und keine davon löst auf. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "וִדּוּי",
+        "אֲנִי וּבֵיתִי",
+        "בְּנֵי אַהֲרֹן",
+        "כָּל בֵּית יִשְׂרָאֵל",
+        "בִּינָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Zeiten, Ordnung",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — שְׁלֹשָׁה וִדּוּיִים-JomKippur_I-3_Binah_Widuj.html",
+      "audio": "יוֹם הַכִּפּוּרִים — שְׁלֹשָׁה וִדּוּיִים-JomKippur_I-3_Binah_Widuj.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/5a2XrQXMamA",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53238,
+        "duration": 243,
+        "audioBytes": 5853628
+      },
+      "lang": "he-IL",
+      "added": 1788333694346,
+      "updated": 1788334156563
+    },
+    {
+      "id": "n-fmjqhd5",
+      "sig": "KIP-02",
+      "title": "Zwei Ziegenböcke – das Losverfahren",
+      "titleHe": "שְׁנֵי שְׂעִירֵי עִזִּים — הַגְרָלוֹת",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Rast",
+      "bpm": "64",
+      "sefira": "Chochma — Zwei gleiche Böcke, und ein Los entscheidet · der Blitz ohne Gewicht",
+      "voicing": "",
+      "desc": "Zwei Tiere, die einander gleichen sollen, und ein Zettel aus einer Urne. Der eine geht zum Mizbeach, der andere in die Wüste — und was sie voneinander unterscheidet, kommt nicht aus ihnen. Die Mischna verlangt sogar, dass sie sich gleichen: in Aussehen, in Höhe, im Preis, und dass sie am selben Tag erworben werden. Der ganze Unterschied ist eine Handbewegung, die keine Wahl ist. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und sie liegt hier eigentümlich: das Korban wird von niemandem gewählt, und die Berachah wird von allen gesprochen — denn wenn der Kohen Gadol das Los auflegt und den Namen nennt, antwortet die ganze Azarah Baruch Schem kewod malchuto le'olam wa'ed. Kein Mensch entscheidet, und alle bekennen. Die Chatimah schließt ohne Kadenz: Chochma gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "הַגְרָלָה",
+        "קַלְפִּי",
+        "לְשׁוֹן שֶׁל זְהוֹרִית",
+        "חׇכְמָה",
+        "שָׁוִין בְּמַרְאֶה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — שְׁנֵי שְׂעִירֵי עִזִּים-JomKippur_I-4_Chochma_Hagralot.html",
+      "audio": "יוֹם הַכִּפּוּרִים — שְׁנֵי שְׂעִירֵי עִזִּים-JomKippur_I-4_Chochma_Hagralot.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/CLdwxPdc9n0",
+      "stats": {
+        "links": 5,
+        "sections": 7,
+        "bytes": 61664,
+        "duration": 198,
+        "audioBytes": 4942188
+      },
+      "lang": "he-IL",
+      "added": 1788333962717,
+      "updated": 1788334115379
+    },
+    {
+      "id": "n-ysi4rfv",
+      "sig": "KIP-03",
+      "title": "Das Räucherwerk im Allerheiligsten",
+      "titleHe": "קְטֹרֶת לִפְנַי וְלִפְנִים",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Saba",
+      "bpm": "52",
+      "sefira": "Keter — Einmal im Jahr · die einzige Avodah ohne Zeugen",
+      "voicing": "",
+      "desc": "Der einzige Dienst des ganzen Systems, der keinen Zeugen hat. Vayikra 16:17 verlangt ausdrücklich, dass kein Mensch im Ohel Mo'ed sei, während er drinnen sühnt. Es gibt also niemanden, der berichten könnte, was dort geschah — und die Mischna, die sonst jede Handbewegung des Tages festhält, beschreibt hier nur, was man von draußen wissen kann: dass er hineinging, dass das Haus sich mit Rauch füllte und dass er rückwärts wieder herauskam. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und beide Seiten sind hier ohne Gegenüber: ein Korban, das niemand sieht, und eine Berachah, der niemand Amen antwortet. Die Karte ist unbegleitet — eine von nur zwei im ganzen Bogen. Kein Nay, kein Oud, kein Kanun, auch kein gehaltener Ton unter der Stimme; es gibt keinen Zeugen, also auch kein zweites Instrument. Die Chatimah bricht ab, sie endet nicht. Keter gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "קְטֹרֶת",
+        "לִפְנַי וְלִפְנִים",
+        "אֶבֶן הַשְּׁתִיָּה",
+        "כֶּתֶר",
+        "אַחַת בַּשָּׁנָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz — er bricht ab"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — קְטֹרֶת לִפְנַי וְלִפְנִים-JomKippur_II-1_Keter_Ketoret_lifnai_velifnim.html",
+      "audio": "יוֹם הַכִּפּוּרִים — קְטֹרֶת לִפְנַי וְלִפְנִים-JomKippur_II-1_Keter_Ketoret_lifnai_velifnim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/tRzJp66kKNk",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 56611,
+        "duration": 200,
+        "audioBytes": 4381990
+      },
+      "lang": "he-IL",
+      "added": 1788334357476,
+      "updated": 1788334519778
+    },
+    {
+      "id": "n-blq8cs4",
+      "sig": "KIP-04",
+      "title": "Der Bock, dessen Blut hineingeht",
+      "titleHe": "שָׂעִיר לַאדֹנָי",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Hijaz",
+      "bpm": "72",
+      "sefira": "Gevurah — Sühne für die Verunreinigung des Heiligtums selbst",
+      "voicing": "",
+      "desc": "וְכִפֶּר עַל הַקֹּדֶשׁ מִטֻּמְאֹת בְּנֵי יִשְׂרָאֵל — Und er sühnt über das Heiligtum von den Unreinheiten der Kinder Israels. Das Ziel steht im Vers, und es ist nicht der Mensch: hier wird der Ort gereinigt. Der Bock, auf den das Los LaAdonai fiel, wird als Chatat geschlachtet, sein Blut geht hinter die Parochet, wird mit dem Blut des Par gemischt und auf die Hörner des goldenen Mizbeach gegeben. Für die Achse קׇרְבָּן ↔ בְּרָכָה ergibt das eine Asymmetrie, die der Piyut nicht glättet: der Korban gilt dem Ort, die Berachah gilt uns. Die Box dieser Karte trägt Berachat Selichah — eine echte, belegte Berachah der Amidah, die um persönliche Vergebung bittet. Beides steht nebeneinander, ohne ineinander übersetzt zu werden. Der Piyut darf diesen Chatat nicht in eine persönliche Sühnung umdeuten. Dieses Einzellied ist in Text-Modus B gebaut, in sieben Abschnitten nach Teil D. Die Chatimah schließt ohne Kadenz — Gevurah gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "שָׂעִיר לַאדֹנָי",
+        "חַטָּאת פְּנִימִית",
+        "פָּרֹכֶת",
+        "גְּבוּרָה",
+        "טֻמְאֹת בְּנֵי יִשְׂרָאֵל"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Orte, Ordnung",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — שָׂעִיר לַאדֹנָי-JomKippur_II-2_Gevurah_Sair_LaAdonai.html",
+      "audio": "יוֹם הַכִּפּוּרִים — שָׂעִיר לַאדֹנָי-JomKippur_II-2_Gevurah_Sair_LaAdonai.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/-rGQOSd7Vo4",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 52974,
+        "duration": 258,
+        "audioBytes": 6075564
+      },
+      "lang": "he-IL",
+      "added": 1788334585612,
+      "updated": 1788334678154
+    },
+    {
+      "id": "n-597i5hu",
+      "sig": "KIP-05",
+      "title": "Der Bock, der hinausgeht",
+      "titleHe": "שָׂעִיר לַעֲזָאזֵל",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Nahawand",
+      "bpm": "60",
+      "sefira": "Hod — Das Bekenntnis wird auf ihn gelegt und getragen · das einzige Tier, das lebend bleibt",
+      "voicing": "",
+      "desc": "וְנָשָׂא הַשָּׂעִיר עָלָיו אֶת כָּל עֲוֺנֹתָם אֶל אֶרֶץ גְּזֵרָה — Und der Bock trägt auf sich alle ihre Verfehlungen in ein abgeschnittenes Land. Das einzige Opfertier des ganzen Systems, das nicht geschlachtet wird. Es bleibt lebend vor Adonai stehen, der Kohen Gadol legt beide Hände auf und spricht den dritten Widuj für das ganze Haus Israel — und dann geht es hinaus und kommt nicht zurück. Für die Achse קׇרְבָּן ↔ בְּרָכָה ist dies der Grenzfall des Fahrplans: hier gibt es weder Blut am Mizbeach noch eine Berachah. Was an ihrer Stelle steht, ist das Bekenntnis selbst — und Hod ist die Sefirah der Hoda'ah, des Zugebens und Zurückgebens. Was benannt wurde, bekommt eine Gestalt, die überhaupt weggetragen werden kann; was nicht benannt ist, geht nicht fort. Diese Karte trägt als eine von zwei im ganzen Fahrplan eine erlaubte Kadenz — und der maqam-tag nennt sie „die einzige echte Kadenz des Tages\". Sie geschieht durch Ausdünnen, nicht durch Abbrechen: der Ton geht mit dem Tier hinaus und wird leiser, statt zu enden. Text-Modus B; ab jetzt gilt für diesen Text automatisch Modus A.",
+      "tags": [
+        "שָׂעִיר לַעֲזָאזֵל",
+        "יָעֳמַד חַי",
+        "אֶרֶץ גְּזֵרָה",
+        "הוֹד",
+        "לְשׁוֹן שֶׁל זְהוֹרִית"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Stationen, Wege",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss mit Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — שָׂעִיר לַעֲזָאזֵל-JomKippur_II-3_Hod_Sair_LaAzazel.html",
+      "audio": "יוֹם הַכִּפּוּרִים — שָׂעִיר לַעֲזָאזֵל-JomKippur_II-3_Hod_Sair_LaAzazel.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/287eH76jCAk",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 54666,
+        "duration": 247,
+        "audioBytes": 6085291
+      },
+      "lang": "he-IL",
+      "added": 1788334773027,
+      "updated": 1788334925453
+    },
+    {
+      "id": "n-ob77sj5",
+      "sig": "KIP-06",
+      "title": "Zwei Abschnitte aus der Rolle, einer auswendig",
+      "titleHe": "קְרִיאַת הַכֹּהֵן הַגָּדוֹל",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Rast",
+      "bpm": "70",
+      "sefira": "Tiferet — Der Tag erklärt sich selbst · geschriebene und mündliche Tora nebeneinander",
+      "voicing": "",
+      "desc": "Zwei Abschnitte aus der Rolle, einer auswendig. Wenn das Innerste vollzogen ist, wird gelesen: der Kohen Gadol nimmt die Rolle stehend entgegen, liest Acharei Mot und Ach be'Assor, rollt sie zusammen, legt sie an seine Brust und sagt: mehr als ich euch vorgelesen habe, steht hier geschrieben. Den dritten Abschnitt spricht er aus dem Gedächtnis — und die dritte Lesung hat keine Rolle unter sich. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und diese Karte ist der Ort, an dem sie sichtbar wird: hier tut der Kohen Gadol nichts mehr, hier sagt er, was getan wurde, und spricht acht Berachot darüber. In der Zeit des Mikdasch stand die Lesung neben dem Korban; heute ist von beidem nur sie übrig. Was diese Karte beschreibt, ist die Form, in der der ganze Fahrplan überhaupt noch möglich ist. Die Chatimah schließt ohne Kadenz: Tiferet gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "אַחֲרֵי מוֹת",
+        "אַךְ בֶּעָשׂוֹר",
+        "עַל פֶּה",
+        "תִּפְאֶרֶת",
+        "כְּבוֹד הַצִּבּוּר"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — קְרִיאַת הַכֹּהֵן הַגָּדוֹל-JomKippur_III-1_Tiferet_Kriat_HaKohen_HaGadol.html",
+      "audio": "יוֹם הַכִּפּוּרִים — קְרִיאַת הַכֹּהֵן הַגָּדוֹל-JomKippur_III-1_Tiferet_Kriat_HaKohen_HaGadol.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/1-LA-X_fYf8",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 58478,
+        "duration": 234,
+        "audioBytes": 5610302
+      },
+      "lang": "he-IL",
+      "added": 1788337661761,
+      "updated": 1788337852288
+    },
+    {
+      "id": "n-x4iuvgd",
+      "sig": "KIP-07",
+      "title": "Die acht Berachot nach der Lesung",
+      "titleHe": "בִּרְכוֹת כֹּהֵן גָּדוֹל",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Hijaz",
+      "bpm": "66",
+      "sefira": "Malchut — Tora · Avodah · Dank · Vergebung · Mikdasch · Israel · Jeruschalajim · Kohanim · Gebet",
+      "voicing": "",
+      "desc": "Acht Berachot nach der Lesung — und neun Themen. Mischna Yoma 7:1 nennt die Zahl acht; die überlieferte Themenliste zählt neun, und die Handschriften unterscheiden sich darin, ob Jeruschalajim mitgezählt wird. Der Fahrplan nennt die Liste vollständig und weist die Differenz aus, statt eine Variante zu bevorzugen — und der Piyut glättet sie nicht, sondern macht sie zum Inhalt seines Abschnitts מִדָּה. Für die Achse קׇרְבָּן ↔ בְּרָכָה ist dies der Umkehrpunkt des Fahrplans: hier gibt es kein Korban mehr. Was bleibt, sind Berachot, die aufzählen, was an diesem Tag geschehen ist, und es zurückgeben. Malchut ist die Sefirah, die nichts Eigenes hat und alles aufnimmt — die Berachah ist ein Gefäß, keine Handlung. Und die Chatimah dieser Berachah ist der einzige Text des Tages, der wörtlich vom Mikdasch in den Machsor durchgereicht wurde. Dieses Einzellied ist in Text-Modus B gebaut. Die Chatimah schließt ohne Kadenz — dazu gibt es einen Widerspruch zwischen zwei Teilen der Referenzvorlage, der in der Quellenprüfung benannt und nicht stillschweigend aufgelöst wird. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "שְׁמוֹנֶה בְּרָכוֹת",
+        "תּוֹרַת אֱמֶת",
+        "מְחִילַת הֶעָוֺן",
+        "מַלְכוּת",
+        "שׁוֹמֵעַ תְּפִלָּה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: eine Zahl, die nicht aufgeht",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — בִּרְכוֹת כֹּהֵן גָּדוֹל-JomKippur_III-2_Malchut_Schmoneh_Berachot.html",
+      "audio": "יוֹם הַכִּפּוּרִים — בִּרְכוֹת כֹּהֵן גָּדוֹל-JomKippur_III-2_Malchut_Schmoneh_Berachot.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/z3JBB4PWTQo",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 52833,
+        "duration": 246,
+        "audioBytes": 5804166
+      },
+      "lang": "he-IL",
+      "added": 1788337908304,
+      "updated": 1788338005625
+    },
+    {
+      "id": "n-khq02gy",
+      "sig": "KIP-08",
+      "title": "Sein eigener Widder",
+      "titleHe": "אַיִל לְעֹלָה שֶׁל כֹּהֵן גָּדוֹל",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Ajam",
+      "bpm": "68",
+      "sefira": "Chesed — Nach der Sühnung die Gabe · nichts wird zurückbehalten",
+      "voicing": "",
+      "desc": "וְיָצָא וְעָשָׂה אֶת עֹלָתוֹ וְאֶת עֹלַת הָעָם — Und er ging hinaus und brachte seine Olah und die Olah des Volkes. Der Widder des Kohen Gadol kommt wie der Par aus seinem eigenen Vermögen — aber er steht am anderen Ende des Tages. Erst wäscht er sich, zieht die goldenen Gewänder wieder an, geht hinaus; und erst dann gibt er. Die Olah wird vollständig verbrannt: nichts davon kommt zurück, weder an den Kohen noch an die Besitzer. Diese Karte ist die einzige Ajam-Karte des ganzen Jom-Kippur-Fahrplans — und sie erscheint erst an zehnter Stelle. Nach einem Tag, der ausschließlich gerechnet hat, ist das die Wendung: Chesed ist das Überfließende, das nicht rechnet. Es ist die eine Stelle des Tages, an der die Spannung nachlässt, und deshalb darf diese Chatimah kadenzieren. Für die Achse קׇרְבָּן ↔ בְּרָכָה steht hier ein Korban, von dem nichts zurückkommt, neben einer Formel, die um Rückkehr bittet: die Musaf-Formel וְשָׁם נַעֲשֶׂה לְפָנֶיךָ. Text-Modus B; ab jetzt gilt für diesen Text automatisch Modus A.",
+      "tags": [
+        "אַיִל לְעֹלָה",
+        "בִּגְדֵי זָהָב",
+        "חֶסֶד",
+        "כָּלִיל",
+        "אִסּוּר תְּמוּרָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Ordnung, Grenzen",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss mit Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — אַיִל לְעֹלָה שֶׁל כֹּהֵן גָּדוֹל-JomKippur_IV-1_Chesed_Ayil_Kohen_Gadol.html",
+      "audio": "יוֹם הַכִּפּוּרִים — אַיִל לְעֹלָה שֶׁל כֹּהֵן גָּדוֹל-JomKippur_IV-1_Chesed_Ayil_Kohen_Gadol.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/JY-ATCPimRI",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53614,
+        "duration": 268,
+        "audioBytes": 6224454
+      },
+      "lang": "he-IL",
+      "added": 1788338062911,
+      "updated": 1788338178640
+    },
+    {
+      "id": "n-hwc5rrp",
+      "sig": "KIP-09",
+      "title": "Der Widder der Gemeinde",
+      "titleHe": "אַיִל לְעֹלָה שֶׁל הָעָם",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Bayat",
+      "bpm": "62",
+      "sefira": "Netzach — Was nicht einem gehört, sondern allen · Beständigkeit statt Größe",
+      "voicing": "",
+      "desc": "Zwei Widder, ein Feuer, und ein einziger Unterschied: wessen Geld sie bezahlt hat. Der eine kommt aus dem Privatvermögen des Kohen Gadol, der andere aus der öffentlichen Kasse. Sie werden im selben Atemzug dargebracht, und an der Handlung ist nichts zu unterscheiden. Damit sind an Jom Kippur beide Formen des Korban vertreten — Korban Jachid und Korban Tzibbur — und nur eine davon überdauert den Mann, der sie bringt. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und sie liegt hier auf der Mehrzahl: ein Korban, das keinen einzelnen Eigentümer hat, und ein Bekenntnis, das auch der Alleinbetende in der Wir-Form spricht. Diese Karte ist die einzige des Fahrplans, deren Tikkun nicht allein ausführbar ist. Die Chatimah schließt ohne Kadenz: Netzach gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "עֹלַת הָעָם",
+        "קָרְבַּן צִבּוּר",
+        "נֶצַח",
+        "לְשׁוֹן רַבִּים",
+        "מִנְיָן"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — אַיִל לְעֹלָה שֶׁל הָעָם-JomKippur_IV-2_Netzach_Ayil_HaAm.html",
+      "audio": "יוֹם הַכִּפּוּרִים — אַיִל לְעֹלָה שֶׁל הָעָם-JomKippur_IV-2_Netzach_Ayil_HaAm.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/Ga8M9fp-HMQ",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 54138,
+        "duration": 263,
+        "audioBytes": 6223767
+      },
+      "lang": "he-IL",
+      "added": 1788338226639,
+      "updated": 1788338382564
+    },
+    {
+      "id": "n-lc4hmme",
+      "sig": "KIP-10",
+      "title": "Das Opfer am Versöhnungstag – ein Stier, ein Widder, sieben Schafe",
+      "titleHe": "מוּסַף יוֹם הַכִּפּוּרִים — פַּר אֶחָד, אַיִל אֶחָד, שִׁבְעָה כְבָשִׂים",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Rast",
+      "bpm": "70",
+      "sefira": "Tiferet — Der Musaf, der zu allem anderen hinzutritt · und sein eigener Sa'ir",
+      "voicing": "",
+      "desc": "מִלְּבַד — außer, daneben, hinzu. Der Musaf des Jom Kippur tritt zu allem anderen hinzu, ohne dass irgendetwas entfällt: neben die Chatat der Sühnung und neben das beständige Ganzopfer. Dieses eine Wort im Schlussvers ist die ganze Karte — und es hat eine harte halachische Folge: der Sa'ir dieses Abschnitts ist ein eigenes, zusätzliches Tier, eine Chatat Chitzonah, deren Blut an den äußeren Mizbeach kommt. Er ist weder der Sa'ir LaAdonai noch der Bock für Azazel. An Jom Kippur werden damit drei Se'irim gebraucht. Dieses Einzellied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil D. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und sie liegt hier auf dem Zählen: der Musaf-Text der Amidah sagt nicht, dass das Gebet an die Stelle der Opfer trete, sondern zählt sie auf — Temidim keSidram uMusafim keHilchatam. Die Rezitation ersetzt nicht, sie addiert; das ist dieselbe Bewegung wie milvad. Die Chatimah schließt ohne Kadenz: Tiferet gehört nicht zu den auflösenden Sefirot; an Jom Kippur tragen eine echte Kadenz ausschließlich die Karten II-3 und IV-1. Ab jetzt gilt für diesen Text automatisch Modus A: er ist fix.",
+      "tags": [
+        "מוּסָף",
+        "מִלְּבַד",
+        "שְׂעִיר הַמּוּסָף",
+        "תִּפְאֶרֶת",
+        "סֵדֶר הָעֲבוֹדָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — מוּסַף יוֹם הַכִּפּוּרִים-JomKippur_IV-3_Tiferet_Musaf.html",
+      "audio": "יוֹם הַכִּפּוּרִים — מוּסַף יוֹם הַכִּפּוּרִים-JomKippur_IV-3_Tiferet_Musaf.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/9fRB8gk7scI",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 55829,
+        "duration": 229,
+        "audioBytes": 5429973
+      },
+      "lang": "he-IL",
+      "added": 1788338430058,
+      "updated": 1788338623400
+    },
+    {
+      "id": "n-c77ymcs",
+      "sig": "KIP-11",
+      "title": "Soletmehl zu jedem Tier",
+      "titleHe": "מִנְחָה בְּלוּלָה בַּשֶּׁמֶן",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Bayat",
+      "bpm": "60",
+      "sefira": "Binah — Das genaue Maß an einem Tag, an dem niemand isst",
+      "voicing": "",
+      "desc": "An dem einzigen Tag des Jahres, an dem kein Mensch in Israel isst, wird Mehl in exakten Maßen gewogen und verbrannt. Drei Issaron Solet zum Par, zwei zum Ayil, je eines zu jedem der sieben Kevasim — mit Öl vermengt, gesiebt, gewogen. Vayikra 23:27–32 verlangt we'initem et nafschotechem; die Avodah geht davon unberührt weiter. Das ist die Aussage der Karte, und der Original-Prompt macht daraus eine Aufführungsanweisung: a counting even line kept very quiet … indifferent to hunger. Der Piyut zählt und kommentiert nicht. Keine Ironie, kein Kontrast, kein Erstaunen darüber, dass am Fasttag Mehl gewogen wird — die Zeile וְהַמִּדָּה אֵינָהּ יוֹדַעַת שֶׁהַיּוֹם צָם ist nüchtern gemeint. Für die Achse קׇרְבָּן ↔ בְּרָכָה steht hier die schlichteste Form des ganzen Fahrplans: die Box trägt das Jehi Ratzon nach dem Seder Korbanot, das ausdrücklich כְּאִלּוּ sagt — als hätten wir das Korban zu seiner Zeit dargebracht. Text-Modus B; die Chatimah schließt ohne Kadenz. Ab jetzt gilt Modus A.",
+      "tags": [
+        "מִנְחָה",
+        "סֹלֶת בְּלוּלָה בַשֶּׁמֶן",
+        "עִשָּׂרוֹן",
+        "בִּינָה",
+        "וְעִנִּיתֶם"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Mengen, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — מִנְחָה בְּלוּלָה בַּשֶּׁמֶן-JomKippur_IV-4_Binah_Minchah.html",
+      "audio": "יוֹם הַכִּפּוּרִים — מִנְחָה בְּלוּלָה בַּשֶּׁמֶן-JomKippur_IV-4_Binah_Minchah.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/Xa3Nqm9J1Rk",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 52285,
+        "duration": 276,
+        "audioBytes": 6625796
+      },
+      "lang": "he-IL",
+      "added": 1788338679876,
+      "updated": 1788338825617
+    },
+    {
+      "id": "n-5rnk7xh",
+      "sig": "KIP-12",
+      "title": "Trankopfer – das Weinopfer auf dem Altar",
+      "titleHe": "נְסָכִים — נֶסֶךְ הַיַּיִן עַל הַמִּזְבֵּחַ",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Rast",
+      "bpm": "64",
+      "sefira": "Chochma — Wein am Tag des Fastens · was ausgegossen wird und verschwindet",
+      "voicing": "",
+      "desc": "An dem Tag, an dem kein Mensch trinkt, wird Wein auf den Mizbeach gegossen. Ein halbes Hin zum Par, ein Drittel zum Ayil, ein Viertel zu jedem Keves — in eine der beiden Sefalim an der Südwestecke, und von dort in die Schittin, die Kanäle unter dem Altar. Vayikra 23:29 droht demjenigen, der sich an diesem Tag nicht kasteit; der Mizbeach ist davon nicht betroffen. Diese Karte hat einen strukturellen Sonderfall, den keine andere des Fahrplans trägt: der Original-Prompt verlangt one single continuous line without any repetition figure. Deshalb hat dieser Piyut als einziger keine Chazarah — keine wiederkehrende Zeile, keinen Refrain, keine Wiederholungsfigur. Was ausgegossen wird, kommt nicht zurück, und die Form bildet das ab. Für die Achse קׇרְבָּן ↔ בְּרָכָה läuft alles über dieselbe Substanz: Wein am Mizbeach, über dem keine Berachah steht — und Wein im Becher der Hawdalah, über dem eine steht. Text-Modus B; die Chatimah schließt ohne Kadenz. Ab jetzt gilt Modus A.",
+      "tags": [
+        "נֶסֶךְ",
+        "שִׁיתִין",
+        "סְפָלִים",
+        "חׇכְמָה",
+        "הַבְדָּלָה"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Brüche, Zeiten",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — נְסָכִים-JomKippur_IV-5_Chochma_Nesachim.html",
+      "audio": "יוֹם הַכִּפּוּרִים — נְסָכִים-JomKippur_IV-5_Chochma_Nesachim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/Ckx01yjZMHk",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 53315,
+        "duration": 245,
+        "audioBytes": 5861005
+      },
+      "lang": "he-IL",
+      "added": 1788338879924,
+      "updated": 1788339123926
+    },
+    {
+      "id": "n-6oth00x",
+      "sig": "KIP-13",
+      "title": "Das Nachmittagstamid und die Ne'ilah",
+      "titleHe": "תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם",
+      "category": "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "Nahawand",
+      "bpm": "58",
+      "sefira": "Hod — Der Tag wird geschlossen wie jeder andere · und dann schließen sich die Tore",
+      "voicing": "",
+      "desc": "Nach allem, was an diesem Tag geschehen ist — dem Allerheiligsten, dem Los, dem Bock in der Wüste — endet der Tag mit demselben Lamm, mit dem jeder andere Tag endet. Das ist die Pointe des ganzen Fahrplans, und sie steht in dieser Karte. Der Kohen Gadol wechselt ein letztes Mal, verrichtet Ketoret und Hatawat Nerot, bringt das Tamid Bein HaArbayim und geht in den goldenen Gewändern hinaus — heil. Die Achse קׇרְבָּן ↔ בְּרָכָה schließt hier den Bogen zu Karte I-1: dort das Lamm am Morgen mit Retzeh, hier das Lamm am Abend mit Modim. Hod ist die Sefirah der Hoda'ah — des Zugebens und Zurückgebens —, und der Tikkun besteht darin, nach Ausgang des Tages die beiden Verse zu lesen, die ihn rahmen: Bamidbar 28:4 und 28:8. Der Fahrplan schließt nicht in Saba, mit dem er geöffnet hat, sondern in Nahawand — weil der Tag nicht zum Ausgangspunkt zurückkehrt, sondern jemanden entlässt, der etwas hinter sich hat. Die Chatimah schließt ohne Kadenz: die letzte Phrase neigt sich nach unten und bleibt dort liegen. Text-Modus B; ab jetzt gilt Modus A.",
+      "tags": [
+        "בֵּין הָעַרְבָּיִם",
+        "הוֹד",
+        "נְעִילָה",
+        "אֵל נוֹרָא עֲלִילָה",
+        "יוֹם טוֹב לְאוֹהֲבָיו"
+      ],
+      "headings": [
+        "א · פְּתִיחָה — Petichah · Anruf des Tages",
+        "ב · מַעֲשֶׂה — Ma'aseh · was tatsächlich geschieht",
+        "ג · מִדָּה — Middah · das Maß: Zahlen, Zeiten, Rahmen",
+        "ד · פְּנִים — Penim · was innen geschieht und niemand sieht",
+        "ה · חֶסְרוֹן — Chesron · was heute fehlt",
+        "ו · תִּקּוּן — Tikkun · was an seine Stelle tritt",
+        "ז · חֲתִימָה — Chatimah · Schluss ohne Kadenz"
+      ],
+      "page": "יוֹם הַכִּפּוּרִים — תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם-JomKippur_IV-6_Hod_Tamid_BeinHaArbayim_Neilah.html",
+      "audio": "יוֹם הַכִּפּוּרִים — תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם-JomKippur_IV-6_Hod_Tamid_BeinHaArbayim_Neilah.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/sn7--8gT-Uk",
+      "stats": {
+        "links": 4,
+        "sections": 7,
+        "bytes": 55245,
+        "duration": 266,
+        "audioBytes": 6159625
+      },
+      "lang": "he-IL",
+      "added": 1788339174027,
+      "updated": 1788339308575
+    },
+    {
+      "id": "n-nd0r7dt",
+      "sig": "SUK-01",
+      "title": "das morgendliche Tamid-Opfer",
+      "titleHe": "תָּמִיד שֶׁל שַׁחַר",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "סַבָּא",
+      "bpm": "52",
+      "sefira": "Jesod — Die unbewegliche Grundlage, die auch am opferreichsten Tag zuerst kommt",
+      "voicing": "",
+      "desc": "מִלְּבַד עֹלַת הַתָּמִיד — außer dem ständigen Ganzopfer. Am ersten Tag des Chag stehen dreizehn Parim, zwei Eilim und vierzehn Kevasim im Vorhof — die größte Opfermenge des Jahres. Und der Vers, der sie aufzählt, endet damit, dass sie hinzutreten. Das Tamid wird durch keine Menge verdrängt; es steht in seiner Ordnung, während sich um es herum die Zahlen von Tag zu Tag ändern. Zur Abgrenzung: Der Tamid Schachar erscheint auch als Rosch Haschana I-1. Das dortige Lied behandelt den Jahresbeginn; dieses setzt das voraus und wiederholt es nicht. Hier ist das Thema מִלְּבַד. Und diese Karte öffnet den Chag in Saba — den Rahmen, den erst Karte III-4 (Hakhel) schließt. Der Schluss bleibt deshalb offen.",
+      "tags": [
+        "תָּמִיד",
+        "מִלְּבַד",
+        "יְסוֹד",
+        "הָנֵץ הַחַמָּה",
+        "סֵדֶר קָרְבָּנוֹת"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — תָּמִיד שֶׁל שַׁחַר-Sukkoth_I-1_Jesod_Tamid_Schachar.html",
+      "audio": "חַג הַסֻּכּוֹת — תָּמִיד שֶׁל שַׁחַר-Sukkoth_I-1_Jesod_Tamid_Schachar.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/xcTYN6mRhlU",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 44819,
+        "duration": 268,
+        "audioBytes": 6079944
+      },
+      "lang": "he-IL",
+      "added": 1788349839671,
+      "updated": 1788349966535
+    },
+    {
+      "id": "n-4di9pbu",
+      "sig": "SUK-02",
+      "title": "das Tamid-Opfer für die Zeit zwischen den Abenden",
+      "titleHe": "תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "נָהָוַנד",
+      "bpm": "58",
+      "sefira": "Hod — Die gesammelte Pracht, hinter der an Sukkot die Simchat Beit HaSchoevah beginnt",
+      "voicing": "",
+      "desc": "Das zweite Lamm schließt auch den Festtag — und erst danach beginnt die Nacht. Sobald der Tamid Bein HaArbayim vollendet war, stiegen sie hinab zur Ezrat Naschim: Leuchter, Chalil, die Lewi'im auf den fünfzehn Stufen mit den fünfzehn Schir HaMa'alot. Die Mischna sagt, wer die Simchat Beit HaSchoevah nicht gesehen hat, habe in seinen Tagen keine Freude gesehen. Das Nachmittagstamid ist die Schwelle dorthin. Die Reihenfolge ist die Lehre dieser Karte: erst Hod, dann die Freude. Hod ist die Sefirah der Hoda'ah — nicht die Freude erzeugt den Dank, sondern der Dank öffnet die Freude. Die Achse קׇרְבָּן ↔ בְּרָכָה läuft entsprechend: ein Korban, das den Tag siegelt, und Modim, die Berachah des Dankes, die heute an seiner Stelle steht. Diese Karte darf auflösen. Hod ist in der Grundvorlage ausdrücklich als begründete Ausnahme genannt: Dank ist keine offene Frage. Der Schluss kadenziert weich — anders als bei Karte I-1, die den Saba-Rahmen offen lässt.",
+      "tags": [
+        "בֵּין הָעַרְבָּיִם",
+        "הוֹד",
+        "שִׂמְחַת בֵּית הַשּׁוֹאֵבָה",
+        "חָלִיל",
+        "שִׁיר הַמַּעֲלוֹת"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם-Sukkoth_I-2_Hod_Tamid_BeinHaArbayim.html",
+      "audio": "חַג הַסֻּכּוֹת — תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם-Sukkoth_I-2_Hod_Tamid_BeinHaArbayim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/dh8kr4C3JW0",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 46390,
+        "duration": 305,
+        "audioBytes": 7240847
+      },
+      "lang": "he-IL",
+      "added": 1788349992019,
+      "updated": 1788350057663
+    },
+    {
+      "id": "n-63ixgu6",
+      "sig": "SUK-03",
+      "title": "das Mussaf-Opfer des ersten Tages",
+      "titleHe": "מוּסַף יוֹם רִאשׁוֹן",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "עַ׳גַ׳ם",
+      "bpm": "66",
+      "sefira": "Chesed — Die größte Zahl des Jahres · dreizehn Parim, zwei Eilim, vierzehn Kevasim",
+      "voicing": "",
+      "desc": "Dreißig Tiere in einem einzigen Musaf — die größte Einzeltags-Opferzahl des ganzen Jahres. Dreizehn Parim, zwei Eilim, vierzehn Kevasim als Olot, dazu ein Sa'ir Izim als Chatat. Und nach Sukkah 55b geht diese Gabe nicht nach innen, sondern nach außen: für die Völker. Chesed ist nicht das Genaue, sondern das Überfließende — und genau darum trägt diese Karte die Sefirah der Güte, obwohl sie die längste Zahlenreihe des Fahrplans enthält. Die Achse קׇרְבָּן ↔ בְּרָכָה läuft entsprechend auseinander: ein Korban, das hinausgeht, und die Musaf-Formel וְשָׁם נַעֲשֶׂה לְפָנֶיךָ, die um Rückkehr bittet. Diese Karte darf auflösen. Die Grundvorlage nennt die Chesed-Karten ausdrücklich als begründete Ausnahme: die Gabe und der Tisch stellen keine offene Frage. Der Tikkun-Typ ist Lesung.",
+      "tags": [
+        "מוּסָף",
+        "שְׁלֹשָׁה עָשָׂר פָּרִים",
+        "חֶסֶד",
+        "מִלְּבַד עֹלַת הַתָּמִיד",
+        "אִסּוּר תְּמוּרָה"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — מוּסַף יוֹם רִאשׁוֹן-Sukkoth_I-3_Chesed_Musaf_Jom_Rischon.html",
+      "audio": "חַג הַסֻּכּוֹת — מוּסַף יוֹם רִאשׁוֹן-Sukkoth_I-3_Chesed_Musaf_Jom_Rischon.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/s2YZ8ZwGE9o",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 47164,
+        "duration": 269,
+        "audioBytes": 6434132
+      },
+      "lang": "he-IL",
+      "added": 1788350116201,
+      "updated": 1788350190511
+    },
+    {
+      "id": "n-cpankyv",
+      "sig": "SUK-04",
+      "title": "die Mussaf-Opfer der Tage 2–7",
+      "titleHe": "מוּסְפֵי יָמִים ב׳–ז׳",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "רָאסְט",
+      "bpm": "70",
+      "sefira": "Tiferet — Die absteigende Reihe zwölf · elf · zehn · neun · acht · sieben",
+      "voicing": "",
+      "desc": "Nur die Parim nehmen ab: zwölf, elf, zehn, neun, acht, sieben. Die Eilim bleiben zwei, die Kevasim vierzehn, der Sa'ir einer — unverändert an jedem Tag. Mit den dreizehn des ersten Tages ergibt das siebzig, und Sukkah 55b sagt im Namen R. Elazars, wem sie entsprechen: den siebzig Völkern. Der Abstieg ist die Aussage. Tiferet ist die mittlere Linie, die Chesed und Gevurah verbindet, und die abnehmende Par-Reihe ist ihr genaues Bild: nicht Zunahme, nicht Bruch, sondern ein gleichmäßiges, gemessenes Weniger-Werden. Musikalisch heißt das: dieselbe Melodie an allen sechs Tagen, nur jeweils eine Wiederholung weniger. Die Form macht die Zahl hörbar; der Maqam bleibt. Für die Achse קׇרְבָּן ↔ בְּרָכָה stehen sich hier zwei Bewegungen gegenüber: ein Korban, das jeden Tag abnimmt, und die Chatimah der Fest-Amidah, die an jedem dieser Tage dieselbe bleibt. Tikkun-Typ: Lesung. Tiferet löst nicht auf — die mittlere Linie hält, sie schließt nicht; der Abstieg endet nicht in diesem Lied, sondern in Karte III-3.",
+      "tags": [
+        "שִׁבְעִים פָּרִים",
+        "שִׁבְעִים אֻמּוֹת",
+        "כַּמִּשְׁפָּט",
+        "תִּפְאֶרֶת",
+        "חוֹל הַמּוֹעֵד"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — מוּסְפֵי יָמִים ב׳–ז׳-Sukkoth_I-4_Tiferet_Musafim_Jamim_2-7.html",
+      "audio": "חַג הַסֻּכּוֹת — מוּסְפֵי יָמִים ב׳–ז׳-Sukkoth_I-4_Tiferet_Musafim_Jamim_2-7.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/Nbz4xulGP6M",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 47144,
+        "duration": 259,
+        "audioBytes": 6134723
+      },
+      "lang": "he-IL",
+      "added": 1788350206869,
+      "updated": 1788350266431
+    },
+    {
+      "id": "n-ku0cgxr",
+      "sig": "SUK-05",
+      "title": "ein Ziegenbock als Sündopfer",
+      "titleHe": "שְׂעִיר עִזִּים אֶחָד לְחַטָּאת",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "חִגָ׳אז",
+      "bpm": "74",
+      "sefira": "Gevurah — Der Sühne-Anker, der an jedem der acht Tage neu gesetzt wird",
+      "voicing": "",
+      "desc": "An jedem einzelnen Tag — auch am achten — steht ein Sa'ir Izim echad chatat. Bamidbar 29:16, 19, 22, 25, 28, 31, 34 und 38: achtmal derselbe Satz, achtmal mit der Formel milvad olat hatamid. Es ist keine einmalige, sondern eine achtfach wiederholte Avodah, und darum trägt sie im Fahrplan eine eigene Karte über den ganzen Chag hinweg. Dass ausgerechnet Zeman Simchatenu an jedem Tag eine Chatat trägt, ist die Pointe. Die Freude wird nicht durch Vergessen erreicht, sondern durch tägliches Zurechtrücken. Gevurah ist der Schnitt, die Grenze, das Maß — und hier steht sie mitten in der Freude, nicht gegen sie. Die Achse קׇרְבָּן ↔ בְּרָכָה läuft über die Wiederholung: ein Korban, das an jedem Tag wiederkehrt, und Selach lanu, die Berachah, die in jeder Amidah wiederkehrt. Tikkun-Typ: Lesung. Der Schluss löst nicht auf — morgen steht ein anderer Bock. Die schärfste Karte des Chag: 74 BPM, der höchste Wert des Fahrplans, und die einzige Karte mit klarem Puls — aber ohne jede Perkussion. Die Festigkeit kommt aus der Artikulation der Konsonanten. Und trotzdem kein Klagestück: die Chatat ist eine Grenze, keine Trauer.",
+      "tags": [
+        "שְׂעִיר חַטָּאת",
+        "גְּבוּרָה",
+        "מִלְּבַד עֹלַת הַתָּמִיד",
+        "הוֹשַׁעְנָא רַבָּה",
+        "סְלַח לָנוּ"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — שְׂעִיר עִזִּים אֶחָד לְחַטָּאת-Sukkoth_I-5_Gevurah_Sair_Chatat.html",
+      "audio": "חַג הַסֻּכּוֹת — שְׂעִיר עִזִּים אֶחָד לְחַטָּאת-Sukkoth_I-5_Gevurah_Sair_Chatat.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/XD42m33X-EU",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 47497,
+        "duration": 288,
+        "audioBytes": 6669923
+      },
+      "lang": "he-IL",
+      "added": 1788350308649,
+      "updated": 1788350396287
+    },
+    {
+      "id": "n-dcpzi25",
+      "sig": "SUK-06",
+      "title": "ein mit Öl vermengtes Speiseopfer",
+      "titleHe": "מִנְחָה בְּלוּלָה בַּשֶּׁמֶן",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "בַּיַּאת",
+      "bpm": "60",
+      "sefira": "Binah — Das genaue Maß · drei Issaron zum Par, zwei zum Ayil, eines zum Keves",
+      "voicing": "",
+      "desc": "Ohne die Issaron-Angaben wäre die Par-Reihe eine Ansammlung, mit ihnen ist sie ein Bau. Drei Issaron Solet zu jedem Par, zwei zu jedem der beiden Eilim, je eines zu jedem der vierzehn Kevasim — bei dreizehn Parim allein neununddreißig Issaron, und jedes einzeln gewogen und gesiebt. Die Minchah ist keine Zutat, sondern ein eigenständiges Korban — die Tora nennt sie in jedem Vers neu. Und sie ist belulah: hineingemengt, nicht darübergegossen. Raschasch liest darin das Bild der Chochmah, die in die Binah eingeht; das ist die Sefirah-Begründung dieser Karte und steht im Lied. Die Achse קׇרְבָּן ↔ בְּרָכָה steht hier so schlicht wie in keiner anderen Karte: ein Korban, das gewogen wird, und das Jehi Ratzon des Seder Korbanot, das an seiner Stelle gesagt wird. Tikkun-Typ: Lesung. Bayat löst nicht auf — eine Minchah wird verbrannt und hinterlässt nichts, was man vorzeigen kann; die Musik darf das nicht in einen Schluss führen. Zur Abgrenzung: Der Rosch-Haschana-Fahrplan behandelt die Minchah als Chesed-Karte. Hier ist sie Binah — das Maß, nicht die Großzügigkeit. Das dortige Lied wird vorausgesetzt und nicht wiederholt.",
+      "tags": [
+        "מִנְחָה",
+        "סֹלֶת בְּלוּלָה בַשֶּׁמֶן",
+        "עִשָּׂרוֹן",
+        "בִּינָה",
+        "יְהִי רָצוֹן"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — מִנְחָה בְּלוּלָה בַּשֶּׁמֶן-Sukkoth_II-1_Bina_Minchah.html",
+      "audio": "חַג הַסֻּכּוֹת — מִנְחָה בְּלוּלָה בַּשֶּׁמֶן-Sukkoth_II-1_Bina_Minchah.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/heOeMYgAAMg",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 47734,
+        "duration": 272,
+        "audioBytes": 6371888
+      },
+      "lang": "he-IL",
+      "added": 1788350427377,
+      "updated": 1788350498959
+    },
+    {
+      "id": "n-qyun9de",
+      "sig": "SUK-07",
+      "title": "Trankopfer — das Ausgießen des Weines auf den Altar",
+      "titleHe": "נְסָכִים — נֶסֶךְ הַיַּיִן עַל הַמִּזְבֵּחַ",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "רָאסְט",
+      "bpm": "64",
+      "sefira": "Chochma — Der Wein, der in den Schittin verschwindet · ½ Hin zum Par, ⅓ zum Ayil, ¼ zum Keves",
+      "voicing": "",
+      "desc": "Der einzige Korban, von dem nichts übrig bleibt. Der Nesech brennt nicht, er liegt nicht auf dem Feuer, er hinterlässt keine Asche. Der Kohen stieg die Rampe hinauf, wandte sich nach links zur südwestlichen Ecke, goss in die östliche der beiden silbernen Schalen — und der Wein lief durch die Öffnung auf die Altarfläche und von dort in die Schittin, die Kanäle unter dem Mizbeach. Ein halbes Hin zum Par, ein Drittel zum Ayil, ein Viertel zum Keves. Danach war nichts mehr zu sehen. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil C der Vorlage. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה — ein Korban, das nicht gesehen wird, und eine Berachah, die nicht verloren geht. Denn auch die Berachah ist ein Atemzug, der vergeht; gezählt wird sie trotzdem ganz. In der Berachah-Box steht deshalb Boré Peri HaGefen, ein belegter Text des sephardischen Siddur — keine für den Nesech konstruierte Formel. Zur Abgrenzung: Die Nesachim erscheinen auch als Rosch Haschana II-3. Nach Sonderfall E setzt dieses Lied die dortige Argumentation voraus und wiederholt sie nicht. Und das Wasser gehört zu Karte II-3: hier läuft nur der Wein. Der Kontrast wird angelegt, nicht ausgeführt — die Coda gibt ihn weiter. Chochma löst nicht auf.",
+      "tags": [
+        "נֶסֶךְ",
+        "שִׁיתִין",
+        "סְפָלִים",
+        "חׇכְמָה",
+        "כַּמִּשְׁפָּט"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — נְסָכִים — נֶסֶךְ הַיַּיִן עַל הַמִּזְבֵּחַ-Sukkoth_II-2_Chochma_Nesachim.html",
+      "audio": "חַג הַסֻּכּוֹת — נְסָכִים — נֶסֶךְ הַיַּיִן עַל הַמִּזְבֵּחַ-Sukkoth_II-2_Chochma_Nesachim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/ETpVdrV78rc",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 51243,
+        "duration": 259,
+        "audioBytes": 6164928
+      },
+      "lang": "he-IL",
+      "added": 1788350524274,
+      "updated": 1788350608479
+    },
+    {
+      "id": "n-si2f3lm",
+      "sig": "SUK-08",
+      "title": "Wasserguss — aus der Schiloach-Quelle",
+      "titleHe": "נִסּוּךְ הַמַּיִם — מִן הַשִּׁלּוֹחַ",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "סַבָּא",
+      "bpm": "52",
+      "sefira": "Keter — Was über der geschriebenen Tora steht · sieben Tage lang, nur an Sukkot",
+      "voicing": "",
+      "desc": "Die einzige Avodah des Jahres, für die es keinen geschriebenen Befehl gibt. Ein goldener Krug, drei Log, gefüllt aus dem Schiloach. Am Wassertor Tekiah, Teruah, Tekiah. Der Kohen steigt die Rampe hinauf, wendet sich nach links und gießt in die westliche der beiden silbernen Schalen. Sieben Tage lang, und an keinem anderen Tag des Jahres. Und wo im Text steht, dass man es tun soll, ist eine offene tannaitische Machloket: der eine sagt Halachah le-Moschè miSinai, der andere zählt überzählige Buchstaben, der dritte hört einen Plural. Genau das ist die Stellung des Keter zum Baum — הַלְמַעְלָה מִן הַכָּתוּב, oberhalb des Geschriebenen. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil C der Vorlage. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und sie hat hier eine besondere Schärfe: ein Korban ohne Schriftbefehl und eine Berachah, die einen hat. Die Berachah über das Wasser ist belegt, festgelegt, im Siddur nachlesbar — die Avodah, an deren Stelle sie tritt, war es nie. In der Berachah-Box steht deshalb Schehakol, ein belegter Text, keine für den Nisuch konstruierte Formel. Zur Abgrenzung: Der Wein gehört zu Karte II-2. Hier ist der Kontrast das Thema, nicht die Wiederholung der Nesachim-Mengen. Keter trägt Saba — denselben Modus und denselben Wert wie I-1 und III-4. Der Schluss löst nicht auf; die Coda übergibt an die Aravah.",
+      "tags": [
+        "נִסּוּךְ הַמַּיִם",
+        "שִׁלּוֹחַ",
+        "שַׁעַר הַמַּיִם",
+        "כֶּתֶר",
+        "מַעַיְנֵי הַיְשׁוּעָה"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — נִסּוּךְ הַמַּיִם — מִן הַשִּׁלּוֹחַ-Sukkoth_II-3_Keter_Nisuch_HaMayim.html",
+      "audio": "חַג הַסֻּכּוֹת — נִסּוּךְ הַמַּיִם — מִן הַשִּׁלּוֹחַ-Sukkoth_II-3_Keter_Nisuch_HaMayim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/c0uKI_qq_u8",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 51887,
+        "duration": 275,
+        "audioBytes": 6369387
+      },
+      "lang": "he-IL",
+      "added": 1788350627130,
+      "updated": 1788350692687
+    },
+    {
+      "id": "n-qrw7j2e",
+      "sig": "SUK-09",
+      "title": "Das Gebot der Weidenzweige — die Umrundungen des Altars",
+      "titleHe": "מִצְוַת עֲרָבָה — הַקָּפוֹת הַמִּזְבֵּחַ",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "בַּיַּאת",
+      "bpm": "62",
+      "sefira": "Netzach — Täglich eine Umkreisung, siebenfach an Hoschana Rabbah",
+      "voicing": "",
+      "desc": "Unterhalb von Jeruschalajim lag ein Ort namens Motza. Von dort holte man lange Weidenzweige, stellte sie aufrecht an die Seiten des Mizbeach, die Spitzen über den Altar geneigt — und umkreiste den Altar einmal an jedem Tag mit Tehillim 118:25. Am siebten Tag siebenmal. Beim Abschied: יְפִי לְךָ מִזְבֵּחַ. Netzach ist die Frequenz, nicht die Höhe. Sechsmal dasselbe, und beim siebten Mal siebenfach — die Wiederholung selbst ist die Aussage, nicht ihre Steigerung. Die Achse dieser Karte ist ein Sonderfall: über der Aravah wird keine Berachah gesprochen. Sukkah 44a–b entscheidet die Frage zugunsten von minhag newi'im, und die Praxis folgt dem. In der Box steht deshalb kein Segen, sondern der Pasuk der Umkreisung — und der Piyut sagt es in seinem Refrain: הַקָּפָה בְּלִי בְּרָכָה, וּפָסוּק שֶׁנּוֹשֵׂא אוֹתָהּ. Diese Karte ist Vollzug, kein Ersatz. Die Hakafot werden heute wirklich gegangen — kein Konjunktiv, kein „als hätten wir umkreist\". Der Schluss löst nicht auf.",
+      "tags": [
+        "עֲרָבָה",
+        "מוֹצָא",
+        "הַקָּפוֹת",
+        "נֶצַח",
+        "הוֹשַׁעְנָא רַבָּה"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — מִצְוַת עֲרָבָה — הַקָּפוֹת הַמִּזְבֵּחַ-Sukkoth_II-4_Netzach_Mitzvat_Aravah.html",
+      "audio": "חַג הַסֻּכּוֹת — מִצְוַת עֲרָבָה — הַקָּפוֹת הַמִּזְבֵּחַ-Sukkoth_II-4_Netzach_Mitzvat_Aravah.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/_D2SG-K7oFE",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 48546,
+        "duration": 279,
+        "audioBytes": 6445734
+      },
+      "lang": "he-IL",
+      "added": 1788350711584,
+      "updated": 1788350794421
+    },
+    {
+      "id": "n-3t5y77a",
+      "sig": "SUK-10",
+      "title": "Das Nehmen von Lulav und Etrog",
+      "titleHe": "נְטִילַת לוּלָב וְאֶתְרוֹג",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "רָאסְט",
+      "bpm": "70",
+      "sefira": "Tiferet — Was gebunden wird, hält zusammen · sephardische Ordnung der Berachah",
+      "voicing": "",
+      "desc": "Diese Mitzwah ist die einzige Sukkot-Avodah, die heute vollständig ausgeführt werden kann und keinen Ersatz braucht. Vier Arten in einer Hand — Etrog, Lulav, drei Hadassim, zwei Arawot —, und sie gleichen einander überhaupt nicht. Tiferet ist die Sefirah der Mitte, die Verschiedenes zusammenhält, ohne es gleichzumachen; die vier Arten sind das älteste Bild dafür. Der Prüfpunkt dieser Karte ist die Reihenfolge. Weil die Berachah gesprochen wird, bevor die Mitzwah vollzogen ist, greift man sephardisch zuerst nur das Lulav-Bündel in die rechte Hand, dann die Berachah al netilat lulav, am ersten Tag zusätzlich Schehechejanu — und erst danach den Etrog in die linke Hand, mit dem Pitom nach oben. Wer den Etrog vor der Berachah aufnimmt, hat die sephardische Ordnung verfehlt, und das steht hörbar im Lied. Für die Achse קׇרְבָּן ↔ בְּרָכָה kehrt sich hier alles um: die übrigen Karten des Zyklus enden auf ich habe nichts als einen Mund und eine Berachah. Diese endet auf ich habe eine Hand und eine Berachah — denn sie wird vollzogen und nicht ersetzt. Der Schluss löst trotzdem nicht auf.",
+      "tags": [
+        "אַרְבַּעַת הַמִּינִים",
+        "לוּלָב",
+        "אֶתְרוֹג",
+        "תִּפְאֶרֶת",
+        "שֶׁהֶחֱיָנוּ"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — נְטִילַת לוּלָב וְאֶתְרוֹג-Sukkoth_III-1_Tiferet_Netilat_Lulav.html",
+      "audio": "חַג הַסֻּכּוֹת — נְטִילַת לוּלָב וְאֶתְרוֹג-Sukkoth_III-1_Tiferet_Netilat_Lulav.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/2sjZKbihQz8",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 49052,
+        "duration": 298,
+        "audioBytes": 7224669
+      },
+      "lang": "he-IL",
+      "added": 1788350825334,
+      "updated": 1788350900856
+    },
+    {
+      "id": "n-8dpx3gj",
+      "sig": "SUK-11",
+      "title": "Erscheinungs-Brandopfer · Festopfer · Freudenopfer",
+      "titleHe": "עוֹלַת רְאִיָּה · שַׁלְמֵי חֲגִיגָה · שַׁלְמֵי שִׂמְחָה",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "עַגָ׳ם",
+      "bpm": "68",
+      "sefira": "Chesed — Die drei Pflichten jedes Pilgers · Erscheinen, Festopfer, Freudenopfer",
+      "voicing": "",
+      "desc": "Drei Korbanot steigen mit dem Pilger hinauf — eines ganz nach oben, zwei auf den Tisch. Die Olat Re'iyah ist ein Ganzopfer und bleibt oben. Die Schalmei Chagigah und die Schalmei Simchah sind Friedopfer: sie werden geteilt und gegessen. Rambam führt die drei in einem einzigen Satz zusammen, und R. Jose HaGlili sagt es schon in der Braita — drei Mitzwot wurden Israel geboten, wenn es hinaufzieht, und jede hat etwas, das die beiden anderen nicht haben. Deshalb eine Karte und ein Lied. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in sieben Abschnitten nach Teil C der Vorlage. Seine Achse ist das Paar קׇרְבָּן ↔ בְּרָכָה, und sie steht hier warm statt scharf: ein Korban, das gegessen wird, und eine Berachah, die in der Sukkah gesprochen wird. Das ist keine Metapher. Die Berachah-Box trägt Leschew BaSukkah mit dem Tag vollzogen, nicht ersetzt. Sonderfall C: Diese Karte kennt keinen Konjunktiv. Sukkah, Simchah und Zedakah sind heute vollständig ausführbar — kein „als hätten wir geopfert\". Und sie ist eine der wenigen Karten des Fahrplans, die auflösen darf: die Gabe stellt keine offene Frage. Der Musaf gehört zu I-3 und I-4; hier geht es ausschließlich um die Korbanot des einzelnen Pilgers, nicht um die des Tzibbur.",
+      "tags": [
+        "רְאִיָּה",
+        "חֲגִיגָה",
+        "שִׂמְחָה",
+        "חֶסֶד",
+        "לֵישֵׁב בַּסֻּכָּה"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — עוֹלַת רְאִיָּה · שַׁלְמֵי חֲגִיגָה · שַׁלְמֵי שִׂמְחָה-Sukkoth_III-2_Chesed_Korbenot_HaRegel.html",
+      "audio": "חַג הַסֻּכּוֹת — עוֹלַת רְאִיָּה · שַׁלְמֵי חֲגִיגָה · שַׁלְמֵי שִׂמְחָה-Sukkoth_III-2_Chesed_Korbenot_HaRegel.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/pI-hPNfTcYk",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 54147,
+        "duration": 247,
+        "audioBytes": 5669309
+      },
+      "lang": "he-IL",
+      "added": 1788350914805,
+      "updated": 1788351018009
+    },
+    {
+      "id": "n-2tt2uid",
+      "sig": "SUK-12",
+      "title": "das Mussaf-Opfer von Schemini Azeret",
+      "titleHe": "מוּסַף שְׁמִינִי עֲצֶרֶת",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "חִגָ׳אז",
+      "bpm": "64",
+      "sefira": "Malchut — Der eine Par für das eine Volk · und der Beginn der Geschem-Erwähnung",
+      "voicing": "",
+      "desc": "Nach siebzig Parim für die Völker ein einziger Par für das eine Volk. Am achten Tag ist Atzeret: ein Par, ein Ajil, sieben Kevasim, ein Sa'ir Chatat — und der Kontrast zu den dreizehn Parim des ersten Tages ist die Aussage. Sukkah 55b bringt dazu das Gleichnis vom König, der nach dem großen Gastmahl seinen Freund um ein kleines bittet, damit er ihn allein genießen kann. Die Achse קׇרְבָּן ↔ בְּרָכָה läuft auf eine Eins zu und auf einen Satz: ab dem Musaf dieses Tages beginnt die Geschem-Erwähnung. Diese Karte ist Vollzug, kein Ersatz — מַשִּׁיב הָרוּחַ וּמוֹרִיד הַגֶּשֶׁם wird heute wirklich gesprochen, und der Piyut setzt an dieser Stelle keinen Konjunktiv. Zur Abgrenzung: Der Abstieg der Parim über die sieben Tage gehört zu Karte I-4; hier ist nur der Zielpunkt Thema — die Eins. Und: kein Simchat Tora. Das ist ein späterer Brauch und gehört nicht in den Beit-HaMikdash-Fahrplan; der achte Tag ist Schemini Atzeret. Der Schluss bleibt offen, weil Regen noch nicht gefallen ist.",
+      "tags": [
+        "שְׁמִינִי עֲצֶרֶת",
+        "פַּר אֶחָד",
+        "מַלְכוּת",
+        "מַשִּׁיב הָרוּחַ",
+        "פ״ז ר״ק ש״ב"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — מוּסַף שְׁמִינִי עֲצֶרֶת-Sukkoth_III-3_Malchut_Musaf_Schemini_Atzeret.html",
+      "audio": "חַג הַסֻּכּוֹת — מוּסַף שְׁמִינִי עֲצֶרֶת-Sukkoth_III-3_Malchut_Musaf_Schemini_Atzeret.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/LRveoopx_NY",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 47418,
+        "duration": 284,
+        "audioBytes": 6744955
+      },
+      "lang": "he-IL",
+      "added": 1788351082373,
+      "updated": 1788351239849
+    },
+    {
+      "id": "n-2intoxc",
+      "sig": "SUK-13",
+      "title": "Versammlung des Volkes",
+      "titleHe": "מַקָּאם סַבָּא",
+      "category": "סֻכּוֹת · שְׁלֹשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם",
+      "world": "",
+      "maqam": "סַבָּא",
+      "bpm": "52",
+      "sefira": "Keter — Alle sieben Jahre · das ganze Volk hört die Tora wie am Sinai",
+      "voicing": "",
+      "desc": "Diese Karte schließt den Fahrplan bewusst nicht mit einem Opfer, sondern mit einem Hören. Nach siebzig Parim und einem Par bleibt die Tora. In der Azarah wurde eine Holz-Bimah aufgestellt, und die Rolle ging durch vier Hände, bis der König sie stehend entgegennahm und sitzend las. Männer, Frauen und Kinder, dazu der Ger — auch wer nicht versteht, hört. Die wichtigste Korrektur des ganzen Fahrplans steht in dieser Karte. Hakhel findet nicht schlicht „alle sieben Jahre\" statt, sondern nach Mischna Sotah 7:8 am Ausgang des ersten Feiertags von Sukkot im achten Jahr — also im Jahr nach Ablauf der Schemitah, nicht im Schemitah-Jahr selbst. Für die Achse קׇרְבָּן ↔ בְּרָכָה ist dies der Grenzfall des Chag: hier gibt es kein Korban. Was auf der einen Seite steht, ist ein Hören; auf der anderen die Birkat HaTorah. Und der Tikkun-Typ ist weder Vollzug noch Lesung: die Mitzwah ruht — sie braucht Mikdasch, König und Volk im Land. Das Lied benennt das, ohne zu klagen. Unbegleitet — Hakhel ist ein Hören, kein Spielen. Und Keter trägt Saba: der Fahrplan schließt in demselben Modus, in dem er geöffnet hat (Karte I-1, Jesod · Saba · 52). Das ist die Or-Chozer-Bewegung — das Licht kehrt an seinen Ausgangspunkt zurück, aber auf der oberen Stufe. Der letzte Ton verklingt ohne Kadenz.",
+      "tags": [
+        "הַקְהֵל",
+        "פָּרָשַׁת הַמֶּלֶךְ",
+        "בַּשְּׁמִינִית",
+        "כֶּתֶר",
+        "כְּיוֹם מַתַּן תּוֹרָה"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro",
+        "II · בֵּית א — Strophe I",
+        "III · בֵּית ב — Strophe II",
+        "IV · פִּזְמוֹן — Refrain ×3",
+        "V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן",
+        "VI · שִׂיא — Klimax",
+        "VII · קוֹדָה — Outro"
+      ],
+      "page": "חַג הַסֻּכּוֹת — הַקְהֵל-Sukkoth_III-4_Keter_Hakhel.html",
+      "audio": "חַג הַסֻּכּוֹת — הַקְהֵל-Sukkoth_III-4_Keter_Hakhel.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/bgJRKabigog",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 48411,
+        "duration": 182,
+        "audioBytes": 4302844
+      },
+      "lang": "he-IL",
+      "added": 1788351320902,
+      "updated": 1788351508030
+    },
+    {
+      "id": "n-a71qjst",
+      "sig": "SMT-01",
+      "title": "das Tamid-Opfer des achten Tages",
+      "titleHe": "תָּמִיד שֶׁל הַיּוֹם הַשְּׁמִינִי",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "סַבָּא",
+      "bpm": "52",
+      "sefira": "Jesod — Nach der größten Fülle des Jahres wieder zwei Lämmer",
+      "voicing": "",
+      "desc": "מִלְּבַד עֹלַת הַתָּמִיד — außer dem ständigen Ganzopfer. Sieben Tage lang sind die Parim des Chag abgestiegen: dreizehn, zwölf, elf, zehn, neun, acht, sieben. Am achten Tag steht ein einziger Par im Vorhof — und darunter, unverändert, dieselben zwei einjährigen Kevasim wie an jedem gewöhnlichen Morgen des Jahres. Der Vers, der die Fülle aufzählt, endet damit, dass sie hinzutritt. Kanäle werden nicht größer, wenn mehr durch sie fließt. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: der Korban, den keine Menge verdrängt, und die Berachah, die keine Menge vergrößert. Ab jetzt gilt für diesen Text Modus A — er ist fix. Was diese Karte allein trägt: das Pajis, die Neuauslosung der Kohanim am achten Tag (Sukkah 47a–48a) — auch der Dienst wird neu verteilt, als hätte ein neues Fest begonnen. Der eine Par und das Gleichnis vom König gehören zu Karte I-2, der Sa'ir Chatat zu I-3; beides wird hier nicht ausgeführt. Zur Abgrenzung und zum Schluss: Dieselbe Avodah trägt in den Fahrplänen von Rosch Haschana und Sukkot je ein eigenes Thema — dort der Jahresbeginn, dort milvad unter der Fest-Fülle. Hier ist das Thema die Schwelle: der achte Morgen ist kein Neuanfang und kein Ende. Karte I-1 öffnet den Fahrplan in Saba; derselbe Klang kehrt erst in Karte III-2 (Sijum HaTora) wieder. Jesod gehört nicht zu den auflösenden Sefirot — der Schluss bleibt offen, ohne Kadenz und ohne Zielton.",
+      "tags": [
+        "תָּמִיד",
+        "מִלְּבַד",
+        "יְסוֹד",
+        "פַּיִס",
+        "סֵדֶר קָרְבָּנוֹת"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — תָּמִיד שֶׁל הַיּוֹם הַשְּׁמִינִי-SimchatTora_I-1_Jesod_Tamid_Achter_Tag.html",
+      "audio": "שמיני עצרת ושמחת תורה — תָּמִיד שֶׁל הַיּוֹם הַשְּׁמִינִי-SimchatTora_I-1_Jesod_Tamid_Achter_Tag.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/oAD82-zEa5o",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 48327,
+        "duration": 305,
+        "audioBytes": 6899401
+      },
+      "lang": "he-IL",
+      "added": 1788357935983,
+      "updated": 1788358269467
+    },
+    {
+      "id": "n-7whpokg",
+      "sig": "SMT-02",
+      "title": "das Mussaf-Opfer von Schemini Azeret",
+      "titleHe": "מוּסַף שְׁמִינִי עֲצֶרֶת",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "רַאסְט",
+      "bpm": "66",
+      "sefira": "Malchut — Ein Par für ein Volk · nach siebzig für die Völker",
+      "voicing": "",
+      "desc": "פַּר אֶחָד, אַיִל אֶחָד, שִׁבְעָה כְבָשִׂים. Sieben Tage lang stiegen siebzig Parim auf. Am achten Tag steht ein einziger im Vorhof. Talmud Sukkah 55b fragt, wem die siebzig entsprachen — den siebzig Völkern; und wem der eine entspricht — dem einen Volk. Dazu das Gleichnis vom König, der seinen Dienern ein großes Gastmahl auftrug und danach seinem Freund ein kleines, damit ich mich an dir freue. Der Tag ist auf die Zahl Eins gebaut. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban für ein Volk, und eine Berachah, die nicht nach außen geht. Ab jetzt gilt für diesen Text Modus A — er ist fix. Der sekundäre Maqam wird begründet, nicht nur benannt. Malchut trägt primär Hijaz und sekundär Rast. Hier steht bewusst der sekundäre: Hijaz wäre der Klang der Grenze und des Schnitts, aber Atzeret heißt Zurückhalten, nicht Abschneiden. Wer Hijaz setzt, hat den Tag mit Gevurah verwechselt. Diese Begründung steht im Maqam-Feld und ist in den Pizmon des Liedes selbst aufgenommen: עֲצִירָה, וְלֹא כְּרִיתָה. Zum Schluss: Malchut gehört zu den drei Sefirot, die auflösen dürfen (Chesed · Hod · Malchut). Die Chatimah kadenziert — und sie tut es auf einem belegten liturgischen Text, nicht auf einer eigenen Formulierung.",
+      "tags": [
+        "עֲצֶרֶת",
+        "פַּר אֶחָד",
+        "אֻמָּה יְחִידָה",
+        "מַלְכוּת",
+        "פ״ז ר״ק ש״ב"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Kadenz erlaubt"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — מוּסַף שְׁמִינִי עֲצֶרֶת-SimchatTora_I-2_Malchut_Musaf_Schemini_Atzeret.html",
+      "audio": "שמיני עצרת ושמחת תורה — מוּסַף שְׁמִינִי עֲצֶרֶת-SimchatTora_I-2_Malchut_Musaf_Schemini_Atzeret.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/vCStJdZ9hGE",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 50075,
+        "duration": 280,
+        "audioBytes": 6590008
+      },
+      "lang": "he-IL",
+      "added": 1788358326253,
+      "updated": 1788358482496
+    },
+    {
+      "id": "n-ku4vs6q",
+      "sig": "SMT-03",
+      "title": "der Sündopfer-Ziegenbock des achten Tages",
+      "titleHe": "שְׂעִיר חַטָּאת שֶׁל הַיּוֹם הַשְּׁמִינִי",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "חִיגָ׳אז",
+      "bpm": "74",
+      "sefira": "Gevurah — Der letzte der acht Sühne-Anker des Chag",
+      "voicing": "",
+      "desc": "וּשְׂעִיר חַטָּאת אֶחָד — und ein Ziegenbock als Chatat. An jedem der acht Tage des Chag steht ein Sa'ir. Dieser ist der achte und letzte. Dass der Abschlusstag von Zeman Simchatenu wieder eine Chatat trägt, ist die Pointe des ganzen Bogens: die Freude wird nicht dadurch vollständig, dass man am Ende aufhört zu prüfen. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: der Korban, der die Dinim abzieht, und die Berachah, die heute an seiner Stelle um Vergebung bittet — Selach lanu. Ab jetzt gilt für diesen Text Modus A: er ist fix. Chatat chitzonah, nicht penimit. Der Sa'ir des achten Tages ist eine äußere Chatat: sein Blut kommt an die vier Hörner des äußeren Mizbeach, sein Fleisch wird von den Kohanim in der Azarah gegessen (Mischna Zevachim 5:3 · Rambam, Hilchot Temidin u'Mussafin 10:3). Damit unterscheidet er sich grundsätzlich vom inneren Sa'ir des Jom Kippur, dessen Blut hinter die Parochet getragen und dessen Fleisch außerhalb des Lagers verbrannt wird. Die beiden werden in diesem Lied ausdrücklich auseinandergehalten. Zum Klang und zum Schluss: Dies ist die schnellste Karte des Fahrplans und die einzige mit klarem Puls — aber ohne jede Perkussion; die Festigkeit kommt allein aus der Artikulation der Konsonanten. Hijaz steht hier zwischen Rast (I-2) und Bayat (I-4), ohne Vorbereitung und ohne Nachklang: der Schnitt kommt und ist vorbei. Gevurah gehört nicht zu den auflösenden Sefirot — der Schluss bleibt offen, ohne Kadenz und ohne Zielton.",
+      "tags": [
+        "שְׂעִיר חַטָּאת",
+        "גְּבוּרָה",
+        "חַטָּאת חִיצוֹנָה",
+        "מִלְּבַד",
+        "סְלַח לָנוּ"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — שְׂעִיר חַטָּאת שֶׁל הַיּוֹם הַשְּׁמִינִי-SimchatTora_I-3_Gevurah_Sair_Chatat.html",
+      "audio": "שמיני עצרת ושמחת תורה — שְׂעִיר חַטָּאת שֶׁל הַיּוֹם הַשְּׁמִינִי-SimchatTora_I-3_Gevurah_Sair_Chatat.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/LE3ZLMMWvQ8",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 50258,
+        "duration": 256,
+        "audioBytes": 6040564
+      },
+      "lang": "he-IL",
+      "added": 1788358535016,
+      "updated": 1788358639268
+    },
+    {
+      "id": "n-snqiosy",
+      "sig": "SMT-04",
+      "title": "Speiseopfer und Trankopfer des achten Tages",
+      "titleHe": "מִנְחָה וּנְסָכִים שֶׁל הַיּוֹם הַשְּׁמִינִי",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "בַּיָּאת",
+      "bpm": "60",
+      "sefira": "Binah — Drei Issaron, zwei, eines · und der Wein zum letzten Mal",
+      "voicing": "",
+      "desc": "בְּמִסְפָּרָם כַּמִּשְׁפָּט — nach ihrer Zahl, wie es Recht ist. Drei Issaron Solet mit Öl zum Par, zwei zum Ayil, je eines zu den sieben Kevasim; Wein ein halbes Hin, ein Drittel Hin, ein Viertel Hin. Der Wein läuft über die Sefalim an der Südwestecke in die Schittin. Und entscheidend für diesen Tag: die Nisuch HaMayim entfällt. Ab heute wird nur noch Wein gegossen. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban, der ganz verbrannt wird und nichts zurücklässt, und eine Berachah, die genau davon spricht — das Jehi Ratzon nach dem Seder Korbanot, in dem das Sagen an die Stelle des Darbringens tritt. Ab jetzt gilt für diesen Text Modus A: er ist fix. Die Zäsur ist eine Pause, kein Satz. Nach den Weisen gehört die Wasser-Libation zu den sieben Tagen von Sukkot und nicht zum achten (Mischna Sukkah 4:1, 4:9; R. Jehudah ist abweichender Meinung). Der Fahrplan macht daraus die stille Zäsur des ganzen Bogens: die Ausnahme-Handlung der sieben Tage ist vorbei, das Regelmäßige geht weiter. Musikalisch steht an der Stelle, an der bisher das Wasser kam, eine Pause, die nicht gefüllt wird. Zum Schluss: Eine Minchah wird verbrannt, ein Nesech versickert — die Musik darf beides nicht in einen Schluss führen. Binah gehört nicht zu den auflösenden Sefirot; die Linie bricht ab, statt zu enden.",
+      "tags": [
+        "מִנְחָה",
+        "נְסָכִים",
+        "כַּמִּשְׁפָּט",
+        "בִּינָה",
+        "בְּלֹא נִסּוּךְ הַמַּיִם"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — מִנְחָה וּנְסָכִים שֶׁל הַיּוֹם הַשְּׁמִינִי-SimchatTora_I-4_Binah_Minchah_Nesachim.html",
+      "audio": "שמיני עצרת ושמחת תורה — מִנְחָה וּנְסָכִים שֶׁל הַיּוֹם הַשְּׁמִינִי-SimchatTora_I-4_Binah_Minchah_Nesachim.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/nhHEzD_5Y1w",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 50383,
+        "duration": 279,
+        "audioBytes": 6497710
+      },
+      "lang": "he-IL",
+      "added": 1788358702248,
+      "updated": 1788358810418
+    },
+    {
+      "id": "n-f94vvf6",
+      "sig": "SMT-05",
+      "title": "Gebet um Regen",
+      "titleHe": "תְּפִלַּת גֶּשֶׁם",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "נַהַאוַנְד",
+      "bpm": "62",
+      "sefira": "Netzach — Der eine Punkt im Jahr, an dem dieser Satz beginnt",
+      "voicing": "",
+      "desc": "מַשִּׁיב הָרוּחַ וּמוֹרִיד הַגֶּשֶׁם. Im Musaf des Schemini Atzeret beginnt der Satz, der von nun an ein halbes Jahr lang dreimal täglich gesprochen wird. Es ist der einzige Punkt im Jahr, an dem dieser Wechsel geschieht — und er dauert zwei Sekunden. Netzach ist nicht die Größe, sondern die Frequenz: etwas wird an einem einzigen Punkt geöffnet und trägt danach von selbst weiter, ohne dass man es noch bemerkt. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban steigt an seinem Tag auf und ist zu Ende, eine Berachah, die heute beginnt, hört ein halbes Jahr lang nicht auf. Ab jetzt gilt für diesen Text Modus A: er ist fix. Erwähnung und Bitte sind zwei verschiedene Termine — der wichtigste Punkt dieser Karte und der häufigste Fehler zum Tag. Die Erwähnung (maschiv haruach umorid hageschem) beginnt im Musaf des Schemini Atzeret; Mischna Ta'anit 1:1 überliefert dazu die Machloket zwischen R. Eli'ezer (erster Tag des Chag) und R. Jehoschua (letzter Tag), und die Halachah folgt R. Jehoschua. Die Bitte (weten tal umatar liwrachah) beginnt erst am 7. Marcheschwan, fünfzehn Tage später (Ta'anit 1:3, R. Gamliel), in der Diaspora sechzig Tage nach der Tekufah. Beides ist im Lied getrennt gehalten. Tikkun-Typ VOLLZUG, nicht Ersatz. Diese Karte ist die erste des Fahrplans, die nicht durch Lesen ersetzt, was fehlt: der Satz wird bis heute genau so gesprochen. Kein Konjunktiv, kein „als sprächen wir\". Der Schluss bleibt trotzdem offen — Netzach gehört nicht zu den auflösenden Sefirot.",
+      "tags": [
+        "מַשִּׁיב הָרוּחַ",
+        "מוֹרִיד הַטַּל",
+        "נֶצַח",
+        "ז׳ בְּמַרְחֶשְׁוָן",
+        "נְהַר פְּרָת"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — תְּפִלַּת גֶּשֶׁם-SimchatTora_II-1_Netzach_Tefillat_Geschem.html",
+      "audio": "שמיני עצרת ושמחת תורה — תְּפִלַּת גֶּשֶׁם-SimchatTora_II-1_Netzach_Tefillat_Geschem.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/yImHhVHyxsg",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 52733,
+        "duration": 290,
+        "audioBytes": 6639175
+      },
+      "lang": "he-IL",
+      "added": 1788358866319,
+      "updated": 1788358952829
+    },
+    {
+      "id": "n-px7c585",
+      "sig": "SMT-06",
+      "title": "Am achten Tag entließ er das Volk",
+      "titleHe": "בַּיּוֹם הַשְּׁמִינִי שִׁלַּח אֶת הָעָם",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "עַגַ׳ם",
+      "bpm": "68",
+      "sefira": "Chesed — Vierzehn Tage Fest, und am achten wird entlassen · froh und guten Herzens",
+      "voicing": "",
+      "desc": "שִׁבְעַת יָמִים וְשִׁבְעַת יָמִים, אַרְבָּעָה עָשָׂר יוֹם. Bei der Einweihung des ersten Beit HaMikdash feierte Schlomo sieben Tage Chanukat HaBayit und sieben Tage Sukkot. Am achten Tag entließ er das Volk; es segnete den König und zog nach Hause, froh und guten Herzens wegen all des Guten. Damit ist der achte Tag als Entlassungstag biblisch verankert, bevor die Rabbinen ihn gedeutet haben — und das Bild vom König, der die Gäste noch einen Tag behält, hat hier seinen historischen Grund. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban ist zu Ende und die Menschen stehen noch da — und was sie fortschickt, ist keine Handlung am Mizbeach, sondern ein gutes Wort. Ab jetzt gilt für diesen Text Modus A: er ist fix. Die einzige Karte dieses Fahrplans mit echter Kadenz. Ajam erscheint genau einmal, und nur hier darf aufgelöst werden: Chesed ist eine der drei Sefirot, die das dürfen. Für die Aufführung heißt das mittleres Register, Tischklang, kein Pathos — ein Abschied unter Menschen, die wiederkommen. Alle neun anderen Karten enden offen; diese eine nicht. Tikkun-Typ VOLLZUG, und der einzige Tikkun der Reihe ohne Text. Es wird nichts gelesen und nichts gesprochen, was einen Korban ersetzt. Gäste werden einzeln verabschiedet, und jedem wird ein Satz gesagt, der sich auf ihn bezieht. Das ist heute vollständig ausführbar — kein Konjunktiv.",
+      "tags": [
+        "חֲנֻכַּת הַבַּיִת",
+        "שִׁלַּח אֶת הָעָם",
+        "שְׂמֵחִים וְטוֹבֵי לֵב",
+        "חֶסֶד",
+        "אַרְבָּעָה עָשָׂר יוֹם"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Kadenz erlaubt"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — בַּיּוֹם הַשְּׁמִינִי שִׁלַּח אֶת הָעָם-SimchatTora_II-2_Chesed_Achter_Tag_Schlomos.html",
+      "audio": "שמיני עצרת ושמחת תורה — בַּיּוֹם הַשְּׁמִינִי שִׁלַּח אֶת הָעָם-SimchatTora_II-2_Chesed_Achter_Tag_Schlomos.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/wUNrWZgGIqA",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 51650,
+        "duration": 286,
+        "audioBytes": 6578701
+      },
+      "lang": "he-IL",
+      "added": 1788359002817,
+      "updated": 1788359090373
+    },
+    {
+      "id": "n-m5uoxvf",
+      "sig": "SMT-07",
+      "title": "Schönheit gebührt dir, Altar",
+      "titleHe": "יְפִי לְךָ מִזְבֵּחַ",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "בַּיָּאת",
+      "bpm": "58",
+      "sefira": "Hod — Die einzige überlieferte Abschiedsformel gegenüber einem Gerät des Mikdasch",
+      "voicing": "",
+      "desc": "Nicht Adonai, nicht der Kohen — der Altar wird angesprochen. Sieben Tage lang umkreisten sie den Mizbeach mit den Aravot, am siebten siebenmal. Und beim Abschied, sagt die Mischna, sprachen sie: Jofi lecha mizbeach, jofi lecha mizbeach. Es ist die einzige Stelle im ganzen Korpus, an der ein Gerät des Mikdasch direkt angeredet und verabschiedet wird. Chronologisch fällt der Abschied auf den Ausgang von Hoschana Rabbah und damit unmittelbar in den achten Tag hinein: die Aravot werden ab jetzt nicht mehr gebracht, und die Nisuch HaMayim ist beendet. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה — und diese Karte ist die einzige der Reihe, in der das zweite Glied verneint wird: ein Korban ist zu Ende, das Gerät steht noch da, und was gesprochen wird, ist keine Berachah, sondern ein Abschiedswort. Ab jetzt gilt für diesen Text Modus A: er ist fix. Keine Berachah — die Formel selbst. Die Box am Ende des Liedes trägt ausdrücklich die Beschriftung פְּרֵדָה · Kein Berachah. Sie wird nicht zu „Berachah\" umbenannt und nicht mit einer Formel aufgefüllt. In diesem Punkt ist die Karte strenger als alle vorangehenden. Zum Klang und zum Schluss: Zwei identische Phrasen — jofi lecha mizbeach steht zweimal da — und dann Stille, ohne Schlusston, ohne Ritardando, ohne Ausklingen. Der Maqam ist der sekundäre Bayat statt des primären Nahawand, weil die vorangehenden Karten II-1 in Nahawand und II-2 in Ajam stehen; inhaltlich trägt es, denn Bayat löst nicht auf, und ein Abschied vom Mizbeach ist keine Sache, die aufgelöst wird.",
+      "tags": [
+        "יְפִי לְךָ מִזְבֵּחַ",
+        "פְּרֵדָה",
+        "הוֹד",
+        "הוֹשַׁעְנָא רַבָּה",
+        "סוֹף הֶחָג"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — יְפִי לְךָ מִזְבֵּחַ-SimchatTora_II-3_Hod_Pridah_min_haMizbeach.html",
+      "audio": "שמיני עצרת ושמחת תורה — יְפִי לְךָ מִזְבֵּחַ-SimchatTora_II-3_Hod_Pridah_min_haMizbeach.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/LPdlRrHVafc",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 52669,
+        "duration": 246,
+        "audioBytes": 5663331
+      },
+      "lang": "he-IL",
+      "added": 1788359147908,
+      "updated": 1788359241606
+    },
+    {
+      "id": "n-t8mrd00",
+      "sig": "SMT-08",
+      "title": "sieben Umrundungen mit der Torarolle",
+      "titleHe": "שֶׁבַע הַקָּפוֹת בְּסֵפֶר תּוֹרָה",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "רַאסְט",
+      "bpm": "70",
+      "sefira": "Tiferet — Dieselbe Zahl, ein anderer Gegenstand · die Form wandert",
+      "voicing": "",
+      "desc": "Nach-Tempel-Karte. Für die sieben Hakafot mit dem Sefer Tora gibt es keine talmudische Quelle; sie sind mittelalterlicher Brauch. Ausdrücklich zu unterscheiden sind sie von den sieben Umkreisungen des Mizbeach an Hoschana Rabbah (Mischna Sukkah 4:5), die eine Mikdasch-Avodah waren. Die Zahl ist übernommen, der Gegenstand ausgetauscht: was um den Altar getragen wurde, wird jetzt um die Bimah getragen. Nach der Zerstörung des Mikdasch bleibt die Tora-Rolle der einzige Gegenstand, um den ein Umzug noch möglich ist. Rambam behandelt in Hilchot Sefer Tora 10:11 die Ehrfurcht gegenüber der Rolle; die Hakafot selbst kennt er nicht. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban wurde verbrannt und war an seinem Ort zu Ende, eine Berachah geht mit dem mit, der sie trägt — das ist die Form, die wandern kann, und das ist der ganze Inhalt dieser Karte. Ab jetzt gilt für diesen Text Modus A: er ist fix. Übertragung, nicht Identität. Der Altar ist nicht durch eine Rolle ersetzt worden; die Form des Umkreisens hat einen neuen Gegenstand gefunden, weil der alte fehlt. Tiferet ist die mittlere Linie, die Verschiedenes zusammenhält, ohne es gleichzumachen — hier hält sie zwei Zeiten zusammen, die des Mizbeach und die der Bimah. Der Piyut sagt die Nicht-Gleichsetzung ausdrücklich: וְאֵין אוֹמְרִים: זֶה הוּא זֶה. Vollzug — aber Nach-Tempel. Die Hakafot werden heute vollzogen; das ist kein Widerspruch zur Kennzeichnung. Die Handlung ist ausführbar, aber sie war nie Avodah im Mikdasch, und beides steht im Lied. Der Chesron-Abschnitt trägt deshalb hier eine besondere Last: was fehlt, ist nicht ein Tier und nicht ein Gerät, sondern die Avodah selbst — diese Karte hatte nie eine. Das wird benannt, nicht beklagt. Der Schluss bleibt offen; Tiferet gehört nicht zu den auflösenden Sefirot.",
+      "tags": [
+        "הַקָּפוֹת",
+        "סֵפֶר תּוֹרָה",
+        "תִּפְאֶרֶת",
+        "מִנְהָג",
+        "אַחַר הַחֻרְבָּן"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — שֶׁבַע הַקָּפוֹת בְּסֵפֶר תּוֹרָה-SimchatTora_III-1_Tiferet_Schewa_Hakafot.html",
+      "audio": "שמיני עצרת ושמחת תורה — שֶׁבַע הַקָּפוֹת בְּסֵפֶר תּוֹרָה-SimchatTora_III-1_Tiferet_Schewa_Hakafot.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/oG42kbT-x-s",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 53052,
+        "duration": 290,
+        "audioBytes": 6910456
+      },
+      "lang": "he-IL",
+      "added": 1788359281554,
+      "updated": 1788359392493
+    },
+    {
+      "id": "n-6u5mote",
+      "sig": "SMT-09",
+      "title": "Abschluss der Tora — WeSot HaBeracha",
+      "titleHe": "סִיּוּם הַתּוֹרָה — וְזֹאת הַבְּרָכָה",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "סַבָּא",
+      "bpm": "52",
+      "sefira": "Keter — Das Ende, das über dem Text steht · MoschES letzte Worte und sein Tod",
+      "voicing": "",
+      "desc": "Nach-Tempel-Karte. Der Jahres-Zyklus der Tora-Lesung ist babylonisch; Talmud Megillah 29b belegt den Unterschied zu Erez Jisrael, wo man in drei Jahren durchlas. Der Abschluss mit Wesot HaBerachah (Devarim 33–34) am achten Tag ist geonische Praxis; das Ehrenamt des Chatan Tora ist mittelalterlicher Brauch und in keiner talmudischen Quelle genannt. Die letzten acht Verse — Devarim 34:5–12, der Tod MoschES — sind Gegenstand einer eigenen Diskussion: Talmud Bava Batra 15a, nach einer Meinung schrieb sie Jehoschua, nach einer anderen Mosche selbst unter Tränen. In Erez Jisrael fällt dieser Tag auf Schemini Atzeret, in der Diaspora auf den Tag danach. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban verging vor aller Augen, und man wusste, wo — hier wird eine Berachah über ein Ende gesprochen, dessen Grab niemand kennt (Devarim 34:6). Ab jetzt gilt für diesen Text Modus A: er ist fix. Unbegleitet — zwingend. Dies ist eine von zwei unbegleiteten Karten der ganzen Reihe von Jom Kippur bis Simchat Tora; die andere ist Jom Kippur II-1, Ketoret lifnai welifnim. Kein Oud, kein Nay, kein Kanun, kein Instrument überhaupt. Für einen Abschluss, der zugleich ein Tod ist, wäre jeder festliche Klang falsch. Und der Ton bleibt offen, weil Bereschit folgt. Keter gehört nicht zu den auflösenden Sefirot, und diese Karte endet ohnehin nicht — sie übergibt an III-3. Saba erscheint hier zum zweiten Mal, nach dem Tamid des achten Tages (Karte I-1), und verbindet damit die Tempel-Sektion mit der Nach-Tempel-Sektion durch denselben Klang.",
+      "tags": [
+        "וְזֹאת הַבְּרָכָה",
+        "חֲתַן תּוֹרָה",
+        "כֶּתֶר",
+        "שְׁמוֹנָה פְּסוּקִים",
+        "מִנְהָג גְּאוֹנִים"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss · Übergabe an III-3"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — סִיּוּם הַתּוֹרָה — וְזֹאת הַבְּרָכָה-SimchatTora_III-2_Keter_Sijum_HaTora.html",
+      "audio": "שמיני עצרת ושמחת תורה — סִיּוּם הַתּוֹרָה — וְזֹאת הַבְּרָכָה-SimchatTora_III-2_Keter_Sijum_HaTora.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/rWb912hbfm8",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 54591,
+        "duration": 228,
+        "audioBytes": 5388987
+      },
+      "lang": "he-IL",
+      "added": 1788359440666,
+      "updated": 1788359526820
+    },
+    {
+      "id": "n-qbufjj5",
+      "sig": "SMT-10",
+      "title": "Beginn von Bereschit — Chatan Bereschit",
+      "titleHe": "הַתְחָלַת בְּרֵאשִׁית — חֲתַן בְּרֵאשִׁית",
+      "category": "שְׁמִינִי עֲצֶרֶת · וְשִׂמְחַת תּוֹרָה · בְּמַקָּאם",
+      "world": "",
+      "maqam": "רַאסְט",
+      "bpm": "64",
+      "sefira": "Chochma — Der erste Punkt · der Zyklus schließt nicht, er beginnt",
+      "voicing": "",
+      "desc": "Nach-Tempel-Karte. Unmittelbar nach dem Abschluss von Wesot HaBerachah wird aus einer zweiten Rolle Bereschit gelesen; das Ehrenamt heißt Chatan Bereschit und ist wie sein Gegenstück mittelalterlicher Brauch. Der Grund für die unmittelbare Fortsetzung ist einfach und alt: damit zwischen Ende und Anfang kein Tag liegt, an dem der Zyklus unterbrochen wäre. Der Jahres-Zyklus beginnt förmlich erst am ersten Schabbat nach dem Chag mit Parascha Bereschit; die Lesung an diesem Tag ist die Eröffnung, nicht die Parascha selbst. Der Musaf des Tages ist derselbe wie an Schemini Atzeret (Bamidbar 29:35–38) — in der Diaspora wird an beiden Tagen derselbe Abschnitt gelesen. Dieses Lied ist in Text-Modus B gebaut: der Piyut wurde für diese Karte neu geschrieben, in den sieben Abschnitten nach Teil D der Vorlage — Petichah · Ma'aseh · Middah · Penim · Chesron · Tikkun · Chatimah. Seine Achse ist, wie vorgegeben, das Paar קָרְבָּן ↔ בְּרָכָה: ein Korban war zu Ende und ließ Asche zurück — eine Berachah endet und beginnt in derselben Atmung. Genau das geschieht an diesem Tag zwischen den beiden Rollen. Ab jetzt gilt für diesen Text Modus A: er ist fix. Diese Karte schließt den ganzen Tischrei-Bogen. Rosch Haschana, Jom Kippur, Sukkot, Schemini Atzeret und Simchat Tora — neunundvierzig Avodot über vier Fahrpläne — enden hier. Und der Bogen endet in Chochma, dem ersten Punkt, nicht in Malchut und nicht in Keter. Das ist Absicht: der Zyklus schließt nicht mit einer Kadenz, sondern mit einem ersten Punkt. Die kürzeste Karte des Fahrplans. Musikalisch: eine einzige aufsteigende Phrase, die abbricht, bevor sie ihren Zielton erreicht. Chochma gehört nicht zu den auflösenden Sefirot, und hier fällt das mit dem Inhalt zusammen — der ganze Bogen endet auf einem Ton, der noch nicht angekommen ist.",
+      "tags": [
+        "בְּרֵאשִׁית",
+        "חֲתַן בְּרֵאשִׁית",
+        "חׇכְמָה",
+        "נְקֻדָּה רִאשׁוֹנָה",
+        "בְּלִי הֶפְסֵק"
+      ],
+      "headings": [
+        "I · פְּתִיחָה — Intro · Anruf des Tages",
+        "II · מַעֲשֶׂה — Strophe I · Was tatsächlich geschieht",
+        "III · מִדָּה — Strophe II · Das Maß",
+        "IV · פְּנִים — Pizmon ×3 · Was innen geschieht und niemand sieht",
+        "V · חֶסְרוֹן — Brücke · Was heute fehlt",
+        "VI · תִּקּוּן — Gescher · Was an seine Stelle tritt",
+        "VII · חֲתִימָה — Coda · Offener Schluss · Sijum des Tischrei-Bogens"
+      ],
+      "page": "שמיני עצרת ושמחת תורה — הַתְחָלַת בְּרֵאשִׁית — חֲתַן בְּרֵאשִׁית-SimchatTora_III-3_Chochma_Hatchalah_Bereschit.html",
+      "audio": "שמיני עצרת ושמחת תורה — הַתְחָלַת בְּרֵאשִׁית — חֲתַן בְּרֵאשִׁית-SimchatTora_III-3_Chochma_Hatchalah_Bereschit.mp3",
+      "video": "",
+      "youtube": "https://youtu.be/ZF-xEPnqsMQ",
+      "stats": {
+        "links": 9,
+        "sections": 7,
+        "bytes": 54198,
+        "duration": 266,
+        "audioBytes": 6446278
+      },
+      "lang": "he-IL",
+      "added": 1788359581015,
+      "updated": 1788359665088
+    }
+  ],
+  "playlists": [],
+  "pub": {
+    "on": true,
+    "ts": 1788359711431
+  }
 }
 </script>
 
@@ -863,6 +2987,50 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
   ];
   var FIXED_SET = {};
   FIXED_CATS.forEach(function (c) { FIXED_SET[c] = 1; });
+  var CAT_TR = [
+    [FIXED_CATS[0], "Rosch HaSchana · Achat Essre Awodot · beMaqam"],
+    [FIXED_CATS[1], "Jom HaKippurim · Chamesch Essre Awodot · beMaqam"],
+    [FIXED_CATS[2], "Sukkot · Schlosch Essre Awodot · beMaqam"],
+    [FIXED_CATS[3], "Schmini Azeret · weSimchat Tora · beMaqam"],
+    [FIXED_CATS[4], "Mischmerot HaMikdasch"],
+    [FIXED_CATS[5], "Pessach · Arba Essre Awodot · beMaqam"],
+    [FIXED_CATS[6], "Schawuot · Schlosch Essre Awodot · beMaqam"]
+  ];
+  var CAT_MAP = null;
+  function catNormKey(c) {
+    return plain(String(c == null ? "" : c))
+      .replace(/[\u05f3\u05f4'\u201c\u201d\"]/g, "")
+      .replace(/[\u2013\u2014\u2012-]+/g, "-")
+      .replace(/\s+/g, " ").trim();
+  }
+  function catTr(c) {
+    if (!CAT_MAP) {
+      CAT_MAP = {};
+      for (var i = 0; i < CAT_TR.length; i++) CAT_MAP[catNormKey(CAT_TR[i][0])] = CAT_TR[i][1];
+    }
+    var key = catNormKey(c);
+    if (!key) return "";
+    if (CAT_MAP[key]) return CAT_MAP[key];
+    return /[\u0590-\u05FF]/.test(String(c || "")) ? "" : String(c || "");
+  }
+  function catText(c) {
+    var raw = String(c == null ? "" : c).trim() || "Ohne Abteilung";
+    var tr = catTr(raw);
+    return tr && tr !== raw ? raw + " · " + tr : raw;
+  }
+  function catHTML(c) {
+    var raw = String(c == null ? "" : c).trim() || "Ohne Abteilung";
+    var tr = catTr(raw);
+    if (!tr || tr === raw) return '<span class="lbl">' + esc(raw) + "</span>";
+    return '<span class="lbl"><span class="cat-he">' + esc(raw) + '</span><span class="cat-tr">' + esc(tr) + "</span></span>";
+  }
+  function catSig(c) {
+    var raw = String(c == null ? "" : c).trim() || "Ohne Abteilung";
+    var tr = catTr(raw);
+    if (!tr || tr === raw) return esc(raw);
+    return '<span class="he">' + esc(raw) + '</span> · <span class="cat-tr">' + esc(tr) + "</span>";
+  }
+
   var CAT_ABBR = {
     "רֹאשׁ הַשָּׁנָה · אַחַת עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם": "RSH",
     "יוֹם הַכִּפּוּרִים · חֲמֵשׁ עֶשְׂרֵה עֲבוֹדוֹת · בְּמַקָּאם": "KIP",
@@ -968,7 +3136,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
         if (state.carrier !== "none" && !has(e, state.carrier)) return false;
       }
       if (!q) return true;
-      var hay = plain([e.title, e.titleHe, e.desc, e.page, e.audio, e.video, e.category, e.world,
+      var hay = plain([e.title, e.titleHe, e.desc, e.page, e.audio, e.video, catText(e.category), e.world,
         e.maqam, e.sefira, e.voicing, e.sig, (e.tags || []).join(" "), (e.headings || []).join(" ")].join(" ")).toLowerCase();
       return hay.indexOf(qp) > -1;
     });
@@ -1005,7 +3173,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
     if (state.pl && e._pos) pos = '<span class="posn">' + e._pos + ".</span>";
     return '' +
       '<article class="card" data-id="' + esc(e.id) + '" data-world="' + esc(e.world || "") + '" tabindex="0">' +
-        '<div class="sig"><span class="code">' + pos + esc(e.sig || "–") + '</span><span>' + esc(e.category || "Ohne Abteilung") + "</span></div>" +
+        '<div class="sig"><span class="code">' + pos + esc(e.sig || "–") + '</span><span>' + catSig(e.category) + "</span></div>" +
         (e.titleHe ? '<div class="cardhe">' + esc(e.titleHe) + "</div>" : "") +
         "<h3>" + (e.page ? '<a href="' + srcOf(e.page) + '">' + title + "</a>" : "<span>" + title + "</span>") + "</h3>" +
         (meta.length ? '<div class="mline">' + meta.join("") + "</div>" : "") +
@@ -1059,7 +3227,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
     var cats = categories();
     catsEl.innerHTML = ['<li><button data-cat="*" aria-current="' + (state.cat === "*" && !state.pl) + '"><span>Alle Niggunim</span><span class="n">' + entries.length + "</span></button></li>"]
       .concat(cats.map(function (c) {
-        return '<li><button data-cat="' + esc(c.name) + '" aria-current="' + (state.cat === c.name) + '"><span>' + esc(c.name) + '</span><span class="n">' + c.n + "</span></button></li>";
+        return '<li><button data-cat="' + esc(c.name) + '" aria-current="' + (state.cat === c.name) + '">' + catHTML(c.name) + '<span class="n">' + c.n + "</span></button></li>";
       })).join("");
 
     var wcount = {};
@@ -1084,7 +3252,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
 
     $("#count").textContent = list.length + (list.length === 1 ? " Karte" : " Karten") +
       (state.q ? " zu „" + state.q + "“" : "") +
-      (state.cat !== "*" ? " in " + state.cat : "") +
+      (state.cat !== "*" ? " in " + catText(state.cat) : "") +
       (state.world !== "*" ? " · " + (state.world === "-" ? "ohne Welt" : state.world) : "");
 
     var plHead = "";
@@ -1131,7 +3299,7 @@ footer .he{font-family:var(--he-font);font-size:.95rem;color:var(--copper-lt);le
         groups[k].push(e);
       });
       results.innerHTML = order.map(function (c) {
-        return '<section class="group" id="' + slugCat(c) + '"><h2>' + esc(c) + " · " + groups[c].length + "</h2>" +
+        return '<section class="group" id="' + slugCat(c) + '"><h2>' + (state.sort === "cat" ? catHTML(c) : esc(c)) + " · " + groups[c].length + "</h2>" +
           '<div class="grid">' + groups[c].map(cardHTML).join("") + "</div></section>";
       }).join("");
     } else {

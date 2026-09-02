@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>נְסָכִים · חׇכְמָה · מַקָּאם רָאסְט · Sukkot II-2 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#070A07;--deep:#0B0F0B;--layer:#101510;--card:#0D120D;
+  --parchment:#eef2e2;--parch-dim:#bcc8ac;
+  --ivory:#f0f4e6;--ivory-dim:#a4b094;
+  --silver:#c4ccc4;--silver-dim:#78827a;
+  --text:#a2a89e;
+  /* CHAG SUKKOT — Lulav-Gruen */
+  --chag:#5C8A3E;--chag-lt:#8CBE6A;--chag-dim:#3A5A28;
+  --chag-bg:rgba(92,138,62,.08);--chag-bdr:rgba(92,138,62,.30);--chag-glow:rgba(140,190,106,.20);
+  /* SEKTIONS-NUANCE II — Nesachim und Mayim */
+  --may:#3E8A72;--may-lt:#5EAA92;--may-bg:rgba(62,138,114,.08);--may-bdr:rgba(62,138,114,.30);--may-glow:rgba(94,170,146,.20);
+  /* MAQAM-AKZENT — Weinrot, das in Gruen laeuft */
+  --acc:#B05464;--acc-lt:#DBA1AA;--acc-bg:rgba(176,84,100,.10);--acc-bdr:rgba(176,84,100,.30);
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(176,84,100,.10) 0%,transparent 48%),radial-gradient(ellipse at 82% 26%,rgba(92,138,62,.09) 0%,transparent 42%),radial-gradient(ellipse at 12% 70%,rgba(62,138,114,.10) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(140,60,72,.10) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(11,15,11,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 11%,rgba(219,161,170,.26) 0%,transparent 100%),radial-gradient(1px 1px at 47% 6%,rgba(92,138,62,.32) 0%,transparent 100%),radial-gradient(1px 1px at 81% 17%,rgba(188,200,172,.24) 0%,transparent 100%),radial-gradient(1px 1px at 26% 43%,rgba(176,84,100,.22) 0%,transparent 100%),radial-gradient(1px 1px at 67% 57%,rgba(62,138,114,.24) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 13% 76%,rgba(219,161,170,.22) 0%,transparent 100%),radial-gradient(1px 1px at 90% 79%,rgba(92,138,62,.22) 0%,transparent 100%),radial-gradient(1px 1px at 36% 89%,rgba(188,200,172,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,10,7,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(92,138,62,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(92,138,62,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(92,138,62,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--may-lt);}
+.nav-sec a:hover{border-bottom-color:var(--may);}
+.wrap{max-width:1080px;margin:0 auto;padding:60px 44px 130px;position:relative;z-index:1;}
+.chag-tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.24em;text-transform:uppercase;color:var(--chag-lt);border:1px solid var(--chag-bdr);background:var(--chag-bg);border-radius:14px;padding:5px 16px;margin-bottom:20px;}
+.page-header{text-align:center;margin-bottom:44px;padding-bottom:48px;border-bottom:1px solid rgba(92,138,62,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;opacity:.82;}
+.song-crest{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--may-bdr);background:var(--may-bg);border-radius:10px;padding:10px 22px;margin-bottom:20px;}
+.crest-num{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--may-lt);}
+.crest-sep{color:var(--silver-dim);opacity:.5;}
+.crest-sef{font-family:'Frank Ruhl Libre',serif;font-size:1.15em;color:var(--acc-lt);direction:rtl;}
+.crest-av{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;color:var(--parchment);direction:rtl;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.4em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.04em;text-shadow:0 0 70px rgba(176,84,100,.30),0 0 130px rgba(92,138,62,.16);margin-bottom:8px;line-height:1.18;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.06em;color:var(--silver-dim);margin-bottom:22px;}
+.epigraph{max-width:760px;margin:0 auto 26px;padding:18px 24px;border-top:1px solid rgba(92,138,62,.22);border-bottom:1px solid rgba(92,138,62,.22);}
+.epigraph-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--parchment);line-height:1.9;}
+.epigraph-src{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);letter-spacing:.10em;margin-top:8px;}
+.sec-graphic{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0;}
+.sec-chip{font-family:'Cormorant Garamond',serif;font-size:.78em;padding:5px 14px;border-radius:12px;border:1px solid rgba(120,130,122,.28);color:var(--silver-dim);background:rgba(255,255,255,.02);}
+.sec-chip.on{border-color:var(--may-bdr);color:var(--may-lt);background:var(--may-bg);font-weight:600;}
+.sefirot-ladder{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 24px;direction:rtl;}
+.sef-step{font-family:'Frank Ruhl Libre',serif;font-size:.82em;padding:4px 11px;border-radius:10px;border:1px solid rgba(120,130,122,.24);color:var(--silver-dim);}
+.sef-step.on{border-color:var(--acc-bdr);color:var(--acc-lt);background:var(--acc-bg);font-weight:700;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.chag-chain{font-family:'Frank Ruhl Libre',serif;font-size:.92em;direction:rtl;color:var(--parch-dim);margin-top:24px;letter-spacing:.03em;line-height:1.9;}
+.gen-header{background:linear-gradient(135deg,rgba(92,138,62,.10),rgba(7,10,7,.9));border:1px solid var(--chag-bdr);border-radius:10px;padding:24px 28px;margin:34px 0;}
+.gh-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--chag-lt);direction:rtl;margin-bottom:8px;}
+.gh-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;color:var(--silver);line-height:1.7;margin-bottom:12px;}
+.gh-src{font-size:.84em;color:var(--text);line-height:1.75;margin-bottom:14px;}
+.gh-verse{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;direction:rtl;color:var(--parchment);line-height:1.85;padding:12px 16px;background:rgba(0,0,0,.28);border-left:3px solid var(--chag);border-radius:4px;margin-bottom:12px;}
+.gh-pair{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--chag-lt);letter-spacing:.05em;}
+.meta-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:30px 0;}
+.meta-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.bpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;}
+.bpm-cell{text-align:center;padding:14px 8px;border:1px solid var(--acc-bdr);background:var(--acc-bg);border-radius:8px;}
+.bpm-val{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--acc-lt);}
+.bpm-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;color:var(--silver-dim);letter-spacing:.10em;margin-top:4px;}
+.kw-row{font-size:.88em;color:var(--text);line-height:1.8;margin-bottom:6px;}
+.kw-row b{color:var(--ivory-dim);font-weight:600;}
+.suno-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:rgba(196,204,196,.58);margin-top:12px;line-height:1.7;}
+.sec-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 34px;}
+.sec-nav a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;text-decoration:none;color:var(--may-lt);border:1px solid var(--may-bdr);background:var(--may-bg);border-radius:12px;padding:6px 16px;transition:background .2s;}
+.sec-nav a:hover{background:rgba(255,255,255,.05);}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:34px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.clean-note{font-size:.90em;color:var(--text);line-height:1.8;padding:12px 16px;background:rgba(0,0,0,.24);border-radius:6px;margin-bottom:16px;}
+.clean-note strong{color:var(--ivory-dim);}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;}
+.add-cell{font-size:.85em;color:var(--text);padding:10px 14px;background:rgba(0,0,0,.22);border-radius:6px;border:1px solid rgba(255,255,255,.06);line-height:1.65;}
+.add-cell b{color:var(--acc-lt);font-weight:600;}
+.vocal-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:rgba(196,204,196,.60);line-height:1.75;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);}
+.song-section{margin:38px 0;}
+.section-block{margin-bottom:30px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--may-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:var(--may-bg);border:1px solid var(--may-bdr);border-radius:6px 6px 0 0;border-bottom:none;}
+.instr-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:var(--may-bg);border:1px solid var(--may-bdr);border-top:none;border-bottom:none;letter-spacing:.03em;line-height:1.6;}
+.strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid var(--may-bdr);border-top:none;}
+.refrain-box{background:var(--acc-bg);border-color:var(--acc-bdr);}
+.climax-box{background:rgba(0,0,0,.30);}
+.coda-box{background:rgba(0,0,0,.26);}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,130,122,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.coda-whisper .lyrics-he .line{opacity:.86;}
+.piyut-ref{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.78em;color:rgba(196,204,196,.56);padding:9px 18px;background:rgba(0,0,0,.30);border:1px solid var(--may-bdr);border-top:none;border-radius:0 0 6px 6px;line-height:1.6;}
+.tikkun-box{background:linear-gradient(135deg,var(--acc-bg),rgba(7,10,7,.88));border:2px solid var(--acc-bdr);border-radius:10px;padding:24px 26px;margin:0;border-top:none;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver);margin-bottom:12px;}
+.tikkun-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--acc-lt);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:var(--may-bg);color:var(--may-lt);border:1px solid var(--may-bdr);}
+.berachah-box{padding:16px 20px;background:rgba(0,0,0,.34);border:1px solid var(--chag-bdr);border-left:3px solid var(--chag);border-radius:6px;margin:26px 0;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;color:var(--chag-lt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.04em;color:var(--parchment);direction:rtl;line-height:1.9;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;color:var(--silver-dim);margin-top:8px;line-height:1.65;}
+.perf-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.10);border-radius:10px;padding:22px 26px;margin:34px 0;}
+.perf-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.perf-field{margin-bottom:14px;}
+.perf-field:last-child{margin-bottom:0;}
+.perf-lbl{font-family:'Cormorant Garamond',serif;font-size:.70em;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-lt);opacity:.85;margin-bottom:5px;}
+.perf-txt{font-size:.90em;color:var(--text);line-height:1.78;}
+.perf-txt strong{color:var(--ivory-dim);}
+.ornament{text-align:center;color:var(--chag);font-size:.7em;letter-spacing:.7em;margin:44px 0 0;opacity:.55;}
+.footer{margin-top:34px;padding:38px 0;border-top:1px solid rgba(92,138,62,.16);text-align:center;color:var(--silver-dim);}
+.footer-chag{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--chag-lt);margin-bottom:14px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;color:var(--parch-dim);margin-bottom:18px;letter-spacing:.04em;line-height:1.9;}
+.footer-de{font-size:.88em;line-height:1.85;max-width:860px;margin:0 auto 16px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;color:var(--chag-lt);direction:rtl;margin-top:18px;letter-spacing:.12em;text-shadow:0 0 28px var(--chag-glow);}
+.sources-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:34px 0 0;}
+.src-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.src-item{font-size:.88em;color:var(--text);line-height:1.75;margin-bottom:9px;padding-left:14px;border-left:1px solid rgba(255,255,255,.08);}
+.src-item:last-child{margin-bottom:0;}
+.src-item b{color:var(--ivory-dim);font-weight:600;}
+.src-flag{font-family:'Cormorant Garamond',serif;font-size:.66em;letter-spacing:.13em;text-transform:uppercase;padding:2px 8px;border-radius:8px;margin-right:7px;}
+@media(max-width:720px){
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(92,138,62,.10);}
+  .page-he{font-size:1.7em;}
+  .bpm-grid{grid-template-columns:repeat(2,1fr);}
+  .add-grid{grid-template-columns:1fr;}
+  .strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,130,122,.14);padding-top:14px;margin-top:10px;}
+  .song-crest{flex-direction:column;gap:6px;}
+  .wrap{padding:44px 20px 90px;}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">נְסָכִים</div>
+    <div class="nav-logo-sub">Sukkot · II-2 · Chochma · Rast · 64 BPM</div>
+  </div>
+  <div class="nav-sec"><a href="#chag">הֶחָג</a></div>
+  <div class="nav-sec"><a href="#meta">נְתוּנֵי בִּצּוּעַ</a></div>
+  <div class="nav-sec"><a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#shir">הַשִּׁיר</a></div>
+  <div class="nav-sec"><a href="#mekorot">אִמּוּת מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<!-- ══ [3] SPEZIFISCHER HEADER ══ -->
+<div class="page-header">
+  <div class="chag-tag">סֻכּוֹת · Sukkot · Karte II-2 von 13</div>
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · שַׁעַר הַנְּסָכִים וְהַמַּיִם</div>
+  <div class="song-crest">
+    <span class="crest-num">ז</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-sef">חׇכְמָה</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-av">נֶסֶךְ הַיַּיִן</span>
+  </div>
+  <div class="page-he">נְסָכִים — נֶסֶךְ הַיַּיִן עַל הַמִּזְבֵּחַ</div>
+  <div class="page-de">Chochma — Der Wein, der in den Schittin verschwindet · ½ Hin zum Par, ⅓ zum Ayil, ¼ zum Keves</div>
+
+  <div class="epigraph">
+    <div class="epigraph-he">וְיַיִן לַנֶּסֶךְ רְבִיעִית הַהִין תַּעֲשֶׂה עַל־הָעֹלָה אוֹ לַזָּבַח לַכֶּבֶשׂ הָאֶחָד</div>
+    <div class="epigraph-src">בַּמִּדְבָּר ט״ו:ה׳ · Bamidbar 15:5</div>
+  </div>
+
+  <div class="sec-graphic">
+    <span class="sec-chip">I · שַׁעַר הַתְּמִידִים וְהַמּוּסָפִים</span>
+    <span class="sec-chip on">II · שַׁעַר הַנְּסָכִים וְהַמַּיִם</span>
+    <span class="sec-chip">III · שַׁעַר הַמִּצְווֹת וְהַשִּׂמְחָה</span>
+  </div>
+
+  <div class="sefirot-ladder">
+    <span class="sef-step">כֶּתֶר</span><span class="sef-step on">חׇכְמָה</span><span class="sef-step">בִּינָה</span>
+    <span class="sef-step">חֶסֶד</span><span class="sef-step">גְּבוּרָה</span><span class="sef-step">תִּפְאֶרֶת</span>
+    <span class="sef-step">נֵצַח</span><span class="sef-step">הוֹד</span>
+    <span class="sef-step">יְסוֹד</span><span class="sef-step">מַלְכוּת</span>
+  </div>
+
+  <p class="page-desc">
+    <strong>Der einzige Korban, von dem nichts übrig bleibt.</strong> Der Nesech brennt nicht, er
+    liegt nicht auf dem Feuer, er hinterlässt keine Asche. Der Kohen stieg die Rampe hinauf, wandte
+    sich nach links zur südwestlichen Ecke, goss in die östliche der beiden silbernen Schalen — und
+    der Wein lief durch die Öffnung auf die Altarfläche und von dort in die <em>Schittin</em>, die
+    Kanäle unter dem Mizbeach. Ein halbes Hin zum Par, ein Drittel zum Ayil, ein Viertel zum Keves.
+    Danach war nichts mehr zu sehen.
+    <br><br>
+    Dieses Lied ist in <strong>Text-Modus B</strong> gebaut: der Piyut wurde für diese Karte neu
+    geschrieben, in sieben Abschnitten nach Teil C der Vorlage. Seine Achse ist das Paar
+    <em>קׇרְבָּן ↔ בְּרָכָה</em> — ein Korban, das nicht gesehen wird, und eine Berachah, die nicht
+    verloren geht. Denn auch die Berachah ist ein Atemzug, der vergeht; gezählt wird sie trotzdem
+    ganz. In der Berachah-Box steht deshalb <em>Boré Peri HaGefen</em>, ein belegter Text des
+    sephardischen Siddur — <strong>keine für den Nesech konstruierte Formel</strong>.
+    <br><br>
+    <strong>Zur Abgrenzung:</strong> Die Nesachim erscheinen auch als Rosch Haschana II-3. Nach
+    Sonderfall E setzt dieses Lied die dortige Argumentation voraus und wiederholt sie nicht. Und
+    das <em>Wasser</em> gehört zu Karte II-3: hier läuft nur der Wein. Der Kontrast wird angelegt,
+    nicht ausgeführt — die Coda gibt ihn weiter. Chochma löst nicht auf.
+  </p>
+
+  <div class="chag-chain">
+    יְסוֹד · הוֹד · חֶסֶד · תִּפְאֶרֶת · גְּבוּרָה · בִּינָה · חׇכְמָה · כֶּתֶר · נֵצַח · תִּפְאֶרֶת · חֶסֶד · מַלְכוּת · כֶּתֶר
+  </div>
+</div>
+
+<!-- ══ [4] GENERELLER HEADER — in allen dreizehn Sukkot-Liedern wortgleich ══ -->
+<div class="gen-header" id="chag">
+  <div class="gh-he">סֻכּוֹת — זְמַן שִׂמְחָתֵנוּ · חַג הָאָסִיף</div>
+  <div class="gh-de">Sukkot — Zeman Simchatenu · Avodat Beit HaMikdash · Fokus: Musafim ·
+  Nesachim · Nisuch HaMayim · Aravah · Lulav · Schemini Atzeret · Hakhel</div>
+  <div class="gh-src">Quellen: Vayikra 23:33–43 · Bamidbar 29:12–38 · Devarim 16:13–17, 31:10–13 ·
+  Mischna Sukkah 3–5 · Sotah 7:8 · Talmud Sukkah 43b–56a · Ta'anit 2b–3a · Rambam Temidin
+  uMussafin 10 · Schofar Sukkah weLulav 6–8 · Chagigah 1–3 · Raschasch Nahar Schalom · Ramchal ·
+  Or HaChaim · Ben Isch Chai · Kaf HaChaim</div>
+  <div class="gh-verse">וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה — יְשַׁעְיָהוּ י״ב:ג׳</div>
+  <div class="gh-pair">הַמִּקְדָּשׁ הַשְּׁלִישִׁי / Dritter Tempel</div>
+</div>
+
+<!-- ══ [5] TEMPO & SCHLAGWÖRTER ══ -->
+<div class="meta-box" id="meta">
+  <div class="meta-title">נְתוּנֵי בִּצּוּעַ — Tempo &amp; Schlagwörter</div>
+  <div class="bpm-grid">
+    <div class="bpm-cell"><div class="bpm-val">64</div><div class="bpm-lbl">BPM</div></div>
+    <div class="bpm-cell"><div class="bpm-val">רָאסְט</div><div class="bpm-lbl">Maqam</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4/4</div><div class="bpm-lbl">frei</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4:30</div><div class="bpm-lbl">Dauer ca.</div></div>
+  </div>
+  <div class="kw-row"><b>Musik &amp; Klang:</b> Solo-Oud · Rast · eine einzige durchlaufende Linie ·
+  keine Wiederholungsfigur · gleichmäßig fließend, rubato · klar, ohne Gewicht · kein Zielton</div>
+  <div class="kw-row"><b>Inhalt &amp; Thema:</b> was ausgegossen wird und verschwindet · die drei
+  Maße · die beiden Sefalim an der Südwestecke · die Schittin bis zur Tehom · der Becher, der
+  heute an dieser Stelle steht</div>
+  <div class="kw-row"><b>עִבְרִית:</b> נֶסֶךְ · שִׁיתִין · סְפָלִים · חׇכְמָה · כַּמִּשְׁפָּט</div>
+</div>
+
+<!-- ══ [6] SEKTIONS-NAV ══ -->
+<div class="sec-nav">
+  <a href="#chag">הֶחָג</a>
+  <a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a>
+  <a href="#shir">הַשִּׁיר</a>
+  <a href="#mekorot">אִמּוּת מְקוֹרוֹת</a>
+</div>
+
+<!-- ══ [7] QUELLENPRÜFUNG ══ -->
+<div class="crit-box" id="bdika">
+  <div class="crit-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung dieser Karte</div>
+  <div class="crit-title-de">Nur die Punkte, die Karte II-2 betreffen. Jede Stelle einzeln geprüft; was nicht verifizierbar war, ist als solches ausgewiesen. Zwei Angaben des Fahrplans mussten korrigiert werden.</div>
+
+  <div class="clean-note">
+    <strong>Sephardische Reinheit:</strong> Alle Autoritäten dieses Liedes sind sephardisch —
+    Rambam, Ramak, Or HaChaim, Ben Isch Chai, Kaf HaChaim. Raschi wird nicht als Eigenquelle
+    zitiert; wo eine Auslegung nötig war, steht die tannaitische oder amoräische Quelle dahinter
+    (R. Jose und R. Elazar bar Zadok, Sukkah 49a). Tetragramm durchgängig als אֲדֹנָי.
+    Maschiach ben David.
+  </div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Korrigiert</span><strong>רַמְבַּ״ם מַעֲשֵׂה הַקָּרְבָּנוֹת ב׳:א׳ nennt die Sefalim nicht.</strong>
+  Der Fahrplan schreibt, Rambam beschreibe in Hilchot Ma'asseh HaKorbanot 2:1 das Gießen in eine
+  der beiden Sefalim. Das steht dort <em>nicht</em>. Rambam schreibt an dieser Stelle:
+  <em>מַגְבִּיהַּ יָדוֹ וְיוֹצֵק עַל הַיְסוֹד וְהוּא יוֹרֵד לַשִּׁיתִין</em> — er hebt die Hand und
+  gießt auf den Jesod, und es läuft in die Schittin. Die Sefalim sind der Einwand des Ra'awad
+  <em>zur Stelle</em>, und sie stehen bei Rambam selbst in Hilchot Temidin u'Mussafin Kap. 10, wo
+  es um die Libationen des Chag geht. Das Lied trennt beides: Strophe I nennt die Sefalim nach
+  Mischna Sukkah 4:9 und Rambam TuM 10, Strophe II den Weg in die Schittin nach MHK 2:1.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Welche Öffnung war die weitere?</strong>
+  Der Fahrplan sagt nur, die Öffnungen seien verschieden weit gewesen. Die Zuordnung ist aber
+  überliefert und gehört ins Lied: Rambam, Hilchot Temidin u'Mussafin Kap. 10 —
+  <em>וְשֶׁל מַיִם הָיָה נֶקֶב שֶׁלּוֹ דַּק מִשֶּׁל יַיִן, כְּדֵי שֶׁיִּכְלֶה הַמַּיִם עִם
+  הַיַּיִן כְּאֶחָד</em>. Die Wasseröffnung war die feinere, weil das Wasser dünner läuft; der Wein
+  bekam die weitere. Ebenso Bartenura zu Sukkah 4:9. Strophe I nennt es so.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Die drei Maße.</strong>
+  Bamidbar 15:5 — ein Viertel Hin zum Keves; 15:7 — ein Drittel zum Ayil; 15:10 — ein halbes Hin
+  zum Par. Alle drei einzeln nachgelesen, alle drei stimmen. Die Petichah nennt sie in dieser
+  Reihenfolge (Par, Ayil, Keves), also absteigend nach Größe des Tieres, nicht in
+  Vers-Reihenfolge — das ist eine Anordnung des Liedes, kein Zitat.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Mischna Sukkah 4:9 — die beiden Sefalim.</strong>
+  Zwei silberne Schalen; R. Jehudah sagt, sie seien aus Kalk gewesen und nur vom Wein geschwärzt.
+  Durchbohrt wie zwei feine Nasen, eine dicker und eine dünner, damit beide zugleich leerlaufen.
+  Die westliche für das Wasser, die östliche für den Wein. Wer verwechselte, hatte dennoch erfüllt.
+  Zur Nummerierung: dieselbe Mischna trägt im Mischna-Kommentar des Rambam die Zahl 4:8 —
+  beide Nummern, ein Text (Prüfpunkt 4 des Fahrplans).</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Ergänzt</span><strong>סֻכָּה מ״ט ע״א — die Schittin und die siebzig Jahre.</strong>
+  Im Bestand der Karte stand nur Sukkah 48b–49a pauschal. Nachgelesen und aufgenommen: R. Jose
+  lehrt, die Schittin seien ausgehöhlt und reichten hinab bis zur Tehom; R. Jochanan, sie seien
+  von den sechs Schöpfungstagen her. Und R. Elazar bar Zadok berichtet von der kleinen Öffnung
+  zwischen Rampe und Mizbeach, zu der einmal in siebzig Jahren junge Kohanim hinabstiegen,
+  geronnenen Wein auflasen und ihn in Heiligkeit verbrannten. Das trägt Strophe II —
+  <strong>diese Siebzig sind Jahre, nicht die siebzig Parim</strong> (Karte I-4).</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Ergänzt</span><strong>רַמְבַּ״ם מַעֲשֵׂה הַקָּרְבָּנוֹת פ״ז — die Südwestecke und das Wenden nach links.</strong>
+  Nicht im Bestand der Karte, für Strophe I ergänzt: drei Avodot wurden an der südwestlichen Ecke
+  oberhalb vollzogen — Nisuch HaMayim, Nisuch HaJajin und, bei Andrang, die Olat HaOf. Wer
+  hinaufsteigt, wendet sich nach links, damit er zuerst an diese Ecke gelangt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>Punkt 12 · בְּרָכוֹת שֶׁל הַכֹּהֲנִים עַל כָּל קָרְבָּן.</strong>
+  Für die einzelnen Korbanot ist keine eigene Kohanim-Berachah überliefert. Tora, Mischna
+  (Tamid 5:1 · Yoma 7:1) und Rambam kennen Berachot des Tempeldienstes, aber keine Formel „über
+  das Ausgießen des Nesech". <strong>Dieses Lied erfindet deshalb keine Berachah</strong>, sondern
+  setzt in die Berachah-Box <em>Boré Peri HaGefen</em> — den Text, an dem der Wein heute
+  liturgisch steht.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>רַשַׁ״שׁ — „נְהַר שָׁלוֹם, דְּרוּשׁ הַנְּסָכִים".</strong>
+  Nahar Schalom ist als Werk gesichert: Kawanot und Jichudim auf die Ordnung der Gebete und
+  Mitzwot, dazu die Responsen an die Weisen von Tunis. Ein eigens so betitelter <em>Drusch
+  HaNesachim</em> ließ sich darin nicht nachweisen. Dieselbe Lage besteht bei den übrigen
+  Drusch-Titeln der Sukkot- und Rosch-Haschana-Fahrpläne. Die Zuordnung Nesech ↔ Or Pnimi bleibt
+  im Bestand der Karte, wird aber <em>nicht</em> als Beleg im Liedtext verwendet.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>רמ״ק — „פַּרְדֵּס רִמּוֹנִים, שַׁעַר הַצִּנּוֹרוֹת".</strong>
+  Pardes Rimonim ist in zweiunddreißig Scha'arim geteilt, nach den zweiunddreißig Netivot Chochmah
+  des Sefer Jezirah. Ein Scha'ar dieses Namens findet sich in den Verzeichnissen nicht. Nach
+  Projekt-Regel wird Ramak deshalb ohne Scha'ar-Angabe geführt und im Liedtext nicht als Beleg
+  verwendet — dieselbe Handhabung wie beim Scha'ar-16-Fall des Rosch-Haschana-Fahrplans.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>בֶּן אִישׁ חַי — שָׁנָה רִאשׁוֹנָה, הַאֲזִינוּ.</strong>
+  Die Parascha-Zuordnung stimmt: Ha'azinu trägt im Ben Isch Chai die Hilchot Sukkah und Arba'at
+  HaMinim, einschließlich der Ordnung des ersten Abends — HaGefen, Kiddusch, Leschew BaSukkah,
+  Schehechejanu. Der Fahrplan zitiert die Stelle richtig; die Formulierung über die „volle
+  Aussprache der Berachah" ist eine Zusammenfassung, kein Zitat, und steht deshalb nicht im
+  Liedtext.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt, nicht im Liedtext</span><strong>Punkt 13 · אִסּוּר תְּמוּרָה.</strong>
+  Vayikra 27:10 und Rambam, Hilchot Temurah 1:1. Gehört in die Halacha-Spalten der Musaf- und
+  Chatat-Karten; hier nur zur Vollständigkeit geführt.</div>
+
+  <div class="add-grid">
+    <div class="add-cell"><b>Ergänzt:</b> Sukkah 49a — R. Jose zu den Schittin, R. Elazar bar
+    Zadok zu den siebzig Jahren.</div>
+    <div class="add-cell"><b>Ergänzt:</b> Rambam, Hilchot Ma'asseh HaKorbanot Kap. 7 — die drei
+    Avodot der Südwestecke.</div>
+    <div class="add-cell"><b>Korrigiert:</b> MHK 2:1 sagt <em>Jesod</em>, nicht Sefalim; die
+    Sefalim stehen in TuM 10 und bei Ra'awad z.St.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> Nisuch HaMayim, Simchat Beit HaScho'evah —
+    Karte II-3. Die siebzig Parim — Karte I-4.</div>
+  </div>
+
+  <div class="vocal-note">
+    <strong>Zur Vokalisierung:</strong> Voller Niqqud in allen Strophen. Die offenen Kamatz-Enden
+    (<em>שָׁנָה · בִּקְדֻשָּׁה · בְּרָכָה</em>) tragen die gehaltenen Töne und sind in der
+    Vokalführung genannt. Achtung auf das Paar <em>כֶּבֶשׁ</em> (Rampe, mit Schin) und
+    <em>כֶּבֶשׂ</em> (Lamm, mit Sin) — beide kommen im Lied vor und werden verschieden gesprochen.
+    Das Verbatim-Zitat <em>וְיַיִן לַנֶּסֶךְ רְבִיעִית הַהִין</em> (Bamidbar 15:5) und
+    <em>וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</em> (Hoschea 14:3) stehen zeichengenau. Die Wendung
+    <em>וּמִנְחָתָם וְנִסְכֵּיהֶם … כַּמִּשְׁפָּט</em> ist in der Brücke gekürzt zitiert; die
+    Kürzung ist dort ausdrücklich vermerkt.
+  </div>
+</div>
+
+<!-- ══ [8] DER LIEDTEXT ══ -->
+<div class="song-section" id="shir">
+
+<div class="section-block">
+  <div class="section-label">I · פְּתִיחָה — Intro</div>
+  <div class="instr-note">[Solo oud, Maqam Rast, moderate flowing pace, rubato. One single line from
+  the first note — do not state a motif that could return later. Whispered, close to the microphone.
+  The three measures are counted, not proclaimed; the last line is almost not sung.]</div>
+  <div class="coda-box coda-whisper">
+    <div class="lyrics-he">
+      <span class="line">חֲצִי הַהִין לַפָּר, שְׁלִישִׁית הַהִין לָאַיִל,</span>
+      <span class="line">וּרְבִיעִית הַהִין לַכֶּבֶשׂ הָאֶחָד,</span>
+      <span class="line">וְאַחַר כָּךְ — אֵין רוֹאִים כְּלוּם.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ein halbes Hin zum Stier, ein Drittel Hin zum Widder,</span>
+      <span class="line">und ein Viertel Hin zum einen Lamm,</span>
+      <span class="line">und danach — sieht man nichts mehr.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 15:10 (Par, halbes Hin) · 15:7 (Ayil, ein Drittel) · 15:5 (Keves,
+  ein Viertel). Die Reihenfolge im Lied ist absteigend nach der Größe des Tieres und folgt nicht
+  der Vers-Reihenfolge; die Zahlen selbst sind einzeln geprüft.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">II · בֵּית א — Strophe I</div>
+  <div class="instr-note">[Oud continues the same line, no repetition figure. Four halachic steps,
+  each one tone higher than the last but without crescendo. The fourth line is the technical detail
+  and must sound like a technical detail — no reverence in the voice.]</div>
+  <div class="strophe-a">
+    <div class="lyrics-he">
+      <span class="line">עָלָה בַּכֶּבֶשׁ וּפָנָה לִשְׂמֹאלוֹ אֶל הַקֶּרֶן,</span>
+      <span class="line">וּשְׁנֵי סְפָלִים שֶׁל כֶּסֶף עָמְדוּ שָׁם,</span>
+      <span class="line">הַמִּזְרָחִי לַיַּיִן וְהַמַּעֲרָבִי לַמַּיִם,</span>
+      <span class="line">וְנֶקֶב הַיַּיִן רָחָב, כִּי הַיַּיִן עָבֶה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Er stieg die Rampe hinauf und wandte sich nach links zur Ecke,</span>
+      <span class="line">und zwei silberne Schalen standen dort,</span>
+      <span class="line">die östliche für den Wein und die westliche für das Wasser,</span>
+      <span class="line">und die Öffnung des Weines war weiter, denn der Wein ist dick.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Mischna Sukkah 4:9 (bei Rambam 4:8) · Rambam, Hilchot Temidin u'Mussafin
+  Kap. 10 · Rambam, Hilchot Ma'asseh HaKorbanot Kap. 7. Das Wenden nach links, damit man zuerst an
+  die südwestliche Ecke gelangt, steht in MHK 7. Die Weite der Öffnung nach TuM 10:
+  die Wasseröffnung war die feinere, damit beide zugleich leerlaufen.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">III · בֵּית ב — Strophe II</div>
+  <div class="instr-note">[The oud drops a register and thins out. Lines one and two go downward —
+  this is the descent. Lines three and four are a single held breath, spoken more than sung; the
+  seventy years are said flatly, as a number, without wonder.]</div>
+  <div class="strophe-b">
+    <div class="lyrics-he">
+      <span class="line">וְיָרַד אֶל הַשִּׁיתִין וְלֹא נִשְׁאַר מִמֶּנּוּ דָּבָר,</span>
+      <span class="line">וְהַשִּׁיתִין מְחֻלָּלִין וְיוֹרְדִין עַד הַתְּהוֹם,</span>
+      <span class="line">וְאַחַת לְשִׁבְעִים שָׁנָה יָרְדוּ פִּרְחֵי כְהֻנָּה</span>
+      <span class="line">וְלִקְּטוּ יַיִן קָרוּשׁ וּשְׂרָפוּהוּ בִּקְדֻשָּׁה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und er lief hinab in die Schittin, und nichts blieb von ihm,</span>
+      <span class="line">und die Schittin sind ausgehöhlt und reichen bis zur Tehom,</span>
+      <span class="line">und einmal in siebzig Jahren stiegen junge Kohanim hinab</span>
+      <span class="line">und lasen geronnenen Wein auf und verbrannten ihn in Heiligkeit.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Rambam, Hilchot Ma'asseh HaKorbanot 2:1 (der Weg in die Schittin) · Talmud
+  Sukkah 49a: R. Jose — die Schittin sind ausgehöhlt und reichen bis zur Tehom; R. Elazar bar
+  Zadok — einmal in siebzig Jahren stiegen die Perachei Kehunah zur kleinen Öffnung hinab und
+  verbrannten den geronnenen Wein in Heiligkeit. Zur Klarstellung: <em>diese Siebzig sind Jahre</em>,
+  nicht die siebzig Parim des Chag — die gehören zu Karte I-4.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">IV · פִּזְמוֹן — Refrain ×3</div>
+  <div class="instr-note">[Sung three times. Rast opens here for the only time, but the volume does
+  not. Each repetition is one step slower than the last, never louder. The oud plays through, no
+  pause between the repetitions — the line must not close.]</div>
+  <div class="refrain-box">
+    <div class="lyrics-he">
+      <span class="line">וְיַיִן לַנֶּסֶךְ רְבִיעִית הַהִין —</span>
+      <span class="line">קׇרְבָּן שֶׁאֵינוֹ נִרְאֶה, וּבְרָכָה שֶׁאֵינָהּ נֶאֱבֶדֶת.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und Wein zur Libation, ein Viertel Hin —</span>
+      <span class="line">ein Korban, das nicht gesehen wird, und eine Berachah, die nicht verloren geht.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 15:5, erster Halbvers, zeichengenau und ohne Kürzung. Die zweite
+  Zeile ist die Achse dieses Liedes: <em>קׇרְבָּן ↔ בְּרָכָה</em>. Sie ist neu formuliert und kein
+  Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן</div>
+  <div class="instr-note">[The oud stops on the question and returns on the last line only.
+  Tikkun-Typ: LESUNG. The question is asked once. The answer is a practical instruction and is
+  delivered as one.]</div>
+  <div class="tikkun-box">
+    <div class="tikkun-title-he">מָה נַעֲשֶׂה עַכְשָׁו — קְרִיאַת הַמִּדּוֹת בְּסֵדֶר קָרְבָּנוֹת</div>
+    <div class="tikkun-title-de">Die eine ausführbare Handlung: im morgendlichen Seder Korbanot die Mengenangaben <em>mitlesen</em> statt sie zu überspringen</div>
+    <div class="tikkun-body">
+      Der Tikkun-Typ dieser Karte ist <strong>Lesung</strong>. Es gibt heute keinen Sefel und keine
+      Schittin; was bleibt, ist der Text, in dem die Maße stehen. Nach Menachot 110a und Hoschea
+      14:3 — <em>וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</em> — tritt das Lesen an die Stelle des
+      Darbringens. Sonderfall D.
+      <br><br>
+      <strong>Die Versuchung dieser Karte ist das Überspringen.</strong> Die Mengenangaben lesen
+      sich wie Buchhaltung, und wer den Seder Korbanot zügig sagt, überfliegt sie. Aber gerade an
+      diesem Korban gibt es nichts anderes als das Maß: kein Fleisch, keine Asche, kein Rest. Wer
+      die Maße überspringt, hat vom Nesech überhaupt nichts gelesen. Also: die wiederkehrende
+      Formel <em>וּמִנְחָתָם וְנִסְכֵּיהֶם … כַּמִּשְׁפָּט</em> und die Grundmengen aus Bamidbar
+      15:5–10 ausdrücklich mitsprechen.
+      <br><br>
+      Dazu, sephardisch, beim Kiddusch in der Sukkah vor <em>Boré Peri HaGefen</em> einen Atemzug
+      innehalten und die Kawanah fassen: dieser Becher steht an der Stelle des Nesech, der in die
+      Schittin lief. Und den Becher nicht absetzen, bevor die Berachah beendet ist (Ben Isch Chai,
+      Schanah Rischonah, Ha'azinu, zur Ordnung des Kiddusch in der Sukkah).
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">נֶסֶךְ</span>
+        <span class="mitzva-tag">שִׁיתִין</span>
+        <span class="mitzva-tag">סְפָלִים</span>
+        <span class="mitzva-tag">חׇכְמָה</span>
+        <span class="mitzva-tag">כַּמִּשְׁפָּט</span>
+      </div>
+    </div>
+  </div>
+  <div class="bridge-box">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְאֵין סֵפֶל וְאֵין שִׁיתִין?</span>
+      <span class="line">נִקְרָא אֶת וּמִנְחָתָם וְנִסְכֵּיהֶם כַּמִּשְׁפָּט,</span>
+      <span class="line">וְלֹא נְדַלֵּג עַל הַמִּדּוֹת מִפְּנֵי שֶׁאֵין לָהֶן זֵכֶר,</span>
+      <span class="line">וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, wo keine Schale ist und keine Schittin?</span>
+      <span class="line">Wir lesen „und ihre Minchah und ihre Nesachim, nach der Vorschrift",</span>
+      <span class="line">und überspringen die Maße nicht, weil von ihnen nichts geblieben ist,</span>
+      <span class="line">und wir bezahlen Stiere mit unseren Lippen.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Talmud Menachot 110a · Hoschea 14:3, zeichengenau. Zeile zwei zitiert
+  Bamidbar 29:18 <strong>gekürzt</strong>: der volle Wortlaut lautet
+  <em>וּמִנְחָתָם וְנִסְכֵּיהֶם לַפָּרִים לָאֵילִם וְלַכְּבָשִׂים בְּמִסְפָּרָם כַּמִּשְׁפָּט</em>
+  — die Aufzählung der drei Tierarten ist fürs Metrum ausgelassen.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VI · שִׂיא — Klimax</div>
+  <div class="instr-note">[First person enters here for the only time. Raise the clarity, not the
+  volume. The oud plays single notes between the lines, never under them. On the third line the
+  voice stays on one pitch — the cup is being held, not lifted.]</div>
+  <div class="climax-box">
+    <div class="lyrics-he">
+      <span class="line">אֲנִי הַמְבַקֵּשׁ שֶׁיִּשָּׁאֵר סִימָן מִמַּה שֶּׁנָּתַתִּי,</span>
+      <span class="line">וְהַיַּיִן לֹא הִשְׁאִיר סִימָן וְנִתְקַבֵּל,</span>
+      <span class="line">עַל כֵּן אֶשָּׂא אֶת הַכּוֹס וְלֹא אֲנִיחֶנָּה,</span>
+      <span class="line">וְאֵין לִי אֶלָּא כּוֹס וּבְרָכָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ich bin es, der ein Zeichen will von dem, was er gegeben hat,</span>
+      <span class="line">und der Wein hinterließ kein Zeichen und wurde angenommen,</span>
+      <span class="line">darum hebe ich den Becher und setze ihn nicht ab,</span>
+      <span class="line">und ich habe nichts als einen Becher und eine Berachah.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Der Wechsel in die erste Person kehrt das Subjekt um: nicht der Nesech
+  braucht ein Zeichen, sondern der Gebende. Zeile drei nimmt die Tikkun-Handlung des Fahrplans
+  wörtlich auf — den Becher nicht absetzen, bevor die Berachah beendet ist. Die Schlusszeile ist
+  die knappste Form der Achse <em>קׇרְבָּן ↔ בְּרָכָה</em>.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VII · קוֹדָה — Outro</div>
+  <div class="instr-note">[Four words, then silence. Do not resolve — Rast has no cadence here. The
+  oud does not play under the last word and does not answer it. At least four seconds of silence
+  after.]</div>
+  <div class="coda-box">
+    <div class="lyrics-he">
+      <span class="line">וּבַסֵּפֶל הַשֵּׁנִי — מַיִם.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und in der zweiten Schale — Wasser.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Mischna Sukkah 4:9: <em>מַעֲרָבִי שֶׁל מַיִם, מִזְרָחִי שֶׁל יַיִן</em>.
+  Die Coda übergibt an Karte II-3 (Nisuch HaMayim, Keter, Saba) und führt den Kontrast nicht aus.
+  Sie löst nicht auf: geschlossen wird der Chag erst von Karte III-4 (Hakhel).</div>
+</div>
+
+<div class="berachah-box">
+  <div class="berachah-tag">בִּרְכַּת הַיַּיִן · Berachat HaJajin (heute statt Nesech)</div>
+  <div class="berachah-he">בָּרוּךְ אַתָּה אֲדֹנָי אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, בּוֹרֵא פְּרִי הַגָּפֶן.</div>
+  <div class="berachah-de">Belegter liturgischer Text des sephardischen Siddur — keine für dieses
+  Korban erfundene Berachah (siehe Quellenprüfung, Punkt 12). Sie ist der Ort, an dem der Wein heute
+  liturgisch steht: das einzige Wort, das er noch bekommt.</div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="perf-box">
+  <div class="perf-title">הֶעָרוֹת לַבִּצּוּעַ — Aufführungshinweise</div>
+  <div class="perf-field">
+    <div class="perf-lbl">Tempo &amp; Dynamik</div>
+    <div class="perf-txt">64 BPM, 4/4 frei — ein gleichmäßiger Fluss, aber kein Puls, auf den man
+    zählen könnte. Die schwierigste Regel dieser Karte ist die Linienführung: <strong>keine
+    Wiederholungsfigur, nirgends</strong>. Was ausgegossen wird, kommt nicht zurück, und deshalb
+    darf auch kein motivischer Baustein zurückkommen. Der Refrain wird dreimal gesungen, aber jedes
+    Mal etwas langsamer und nie lauter. Kein Aufbau, kein Zielpunkt.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Maqam</div>
+    <div class="perf-txt">Rast, mittlere Lage, klar und ohne Gewicht. Rast trägt in dieser Ordnung
+    Chochma und Tiferet gleichermaßen; der Unterschied liegt in der Lage und in der Artikulation,
+    nicht im Modus — hier leicht und durchlaufend, bei Karte I-4 breit und tragend. Kein
+    Maqam-Wechsel, auch nicht in der Klimax: die Sefirah entscheidet. Die Position ist abgesichert
+    — die vorangehende Karte steht in Bayat, die folgende in Saba, Rast steht nicht neben Rast.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Vokalführung</div>
+    <div class="perf-txt">Die offenen Kamatz-Enden tragen die gehaltenen Töne: <em>שָׁנָה</em> und
+    <em>בִּקְדֻשָּׁה</em> (Strophe II), <em>בְּרָכָה</em> (Refrain und Klimax). Die drei Maße der
+    Petichah werden gesprochen, nicht gesungen — jedes Maß ein Ton, keine Melisma. Auf
+    <em>כֶּבֶשׁ</em> (Rampe, Schin) und <em>כֶּבֶשׂ</em> (Lamm, Sin) achten: sie stehen in derselben
+    Aufnahme und dürfen nicht gleich klingen. In der Brücke wird die Frage
+    <em>מָה נַעֲשֶׂה עַכְשָׁו</em> ohne Dringlichkeit gestellt.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Was nicht vorkommt</div>
+    <div class="perf-txt"><strong>Kein Schofar</strong> — das Schofar kommt an Sukkot nicht vor; es
+    gehört zu Rosch Haschana und zur Ne'ilah des Jom Kippur. Keine Perkussion, keine Trommel, kein
+    fester Beat, kein Chor. Kein Nisuch HaMayim und keine Simchat Beit HaScho'evah — Karte II-3.
+    Keine Siebzig-Parim-Reihe und keine Siebzig-Völker-Deutung — Karte I-4; die Siebzig dieses
+    Liedes sind Jahre. Keine Minchah-Mengen — Karte II-1. Und kein Klagen über die Zerstörung:
+    das Lied zählt auf, was geblieben ist.</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ══ [9] ORNAMENT + FOOTER ══ -->
+<div class="ornament">✦ ✡ ✦</div>
+
+<div class="footer">
+  <div class="footer-chag">נְסָכִים — נֶסֶךְ הַיַּיִן עַל הַמִּזְבֵּחַ</div>
+  <div class="footer-chain">חׇכְמָה · רָאסְט · 64 BPM · ca. 4:30 · II-2 von 13</div>
+  <div class="footer-de">
+    Sefer HaParashot · Chagei Beit HaMikdash · Sukkot · Sektion II — Tor der Libationen und des
+    Wassers. Text-Modus B: der Piyut wurde für diese Karte neu geschrieben und ist ab jetzt fix.
+    Leitstelle <em>וְיַיִן לַנֶּסֶךְ רְבִיעִית הַהִין</em> (Bamidbar 15:5) mit Sukkah 48b–49a.
+    Tikkun-Typ: Lesung — Sonderfall D. Der Schluss löst nicht auf: die Coda übergibt an Karte II-3
+    (Nisuch HaMayim), geschlossen wird der Chag von Karte III-4 (Hakhel). Nussach Zadoq ·
+    sephardische Autorität · Maqam-Tradition Aleppo–Jerusalem–Damaskus–Marokko–Jemen · Tetragramm
+    durchgängig als אֲדֹנָי · Maschiach ben David · Stand August 2026.
+  </div>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+<!-- ══ [10] QUELLENVERIFIKATION ══ -->
+<div class="sources-box" id="mekorot">
+  <div class="src-title">אִמּוּת מְקוֹרוֹת — Quellenverifikation dieses Liedes</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Bamidbar 15:5, 15:7,
+  15:10</b> — Viertel Hin zum Keves, Drittel zum Ayil, halbes Hin zum Par. Alle drei Verse einzeln
+  gelesen. 15:5 verbatim im Refrain und in der Epigraph-Zeile.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Bamidbar 29:18</b> —
+  <em>וּמִנְחָתָם וְנִסְכֵּיהֶם לַפָּרִים לָאֵילִם וְלַכְּבָשִׂים בְּמִסְפָּרָם כַּמִּשְׁפָּט</em>,
+  die wiederkehrende Formel der Chag-Tage. In der Brücke gekürzt, dort ausgewiesen.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Mischna Sukkah 4:9
+  (bei Rambam 4:8)</b> — die beiden Sefalim, ihre Öffnungen, östlich Wein, westlich Wasser, und
+  dass Verwechseln die Pflicht nicht aufhebt. Trägt Strophe I und die Coda.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Korrigiert</span><b>Rambam, Hilchot Ma'asseh
+  HaKorbanot 2:1</b> — sagt <em>מַגְבִּיהַּ יָדוֹ וְיוֹצֵק עַל הַיְסוֹד וְהוּא יוֹרֵד
+  לַשִּׁיתִין</em>, nicht „in die Sefalim". Die Sefalim sind der Einwand des Ra'awad zur Stelle und
+  stehen bei Rambam in Temidin u'Mussafin Kap. 10. Der Fahrplan schrieb die Sefalim MHK 2:1 zu;
+  das ist hier berichtigt. MHK 2:1 trägt jetzt nur Strophe II (der Weg in die Schittin).</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Präzisiert</span><b>Rambam, Hilchot Temidin
+  u'Mussafin Kap. 10</b> — nennt ausdrücklich, dass die Wasseröffnung feiner war als die des
+  Weines, damit beide zugleich leerlaufen, und dass an der südwestlichen Ecke oberhalb der
+  Altarmitte gegossen wurde und alles in die Schittin lief. Trägt Strophe I.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Talmud Sukkah 49a</b> — R.
+  Jose: die Schittin sind ausgehöhlt und reichen bis zur Tehom. R. Elazar bar Zadok: die kleine
+  Öffnung zwischen Rampe und Mizbeach, zu der einmal in siebzig Jahren die Perachei Kehunah
+  hinabstiegen und den geronnenen Wein in Heiligkeit verbrannten. Trägt Strophe II. Nicht im
+  Bestand der Karte; ergänzt und einzeln geprüft.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Rambam, Hilchot Ma'asseh
+  HaKorbanot Kap. 7</b> — drei Avodot an der südwestlichen Ecke oberhalb; wer hinaufsteigt, wendet
+  sich nach links, um zuerst dorthin zu gelangen. Trägt Zeile eins der Strophe I.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Talmud Menachot 110a ·
+  Hoschea 14:3</b> — die beiden Säulen des Ersatz-Tikkun. Hoschea 14:3 zeichengenau in der Brücke.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt</span><b>Ben Isch Chai, Schanah
+  Rischonah, Ha'azinu</b> — Hilchot Sukkah und Arba'at HaMinim, mit der Ordnung des ersten Abends.
+  Parascha-Zuordnung geprüft und richtig. Im Tikkun-Text als Beleg für die Ordnung des Kiddusch
+  verwendet, nicht für eine darüber hinausgehende Aussage.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verifizierbar</span><b>Raschasch, Nahar
+  Schalom — „Drusch HaNesachim"</b>. Nahar Schalom ist als Werk gesichert (Kawanot und Jichudim auf
+  die Ordnung der Gebete und Mitzwot, dazu die Responsen an die Weisen von Tunis); ein eigens so
+  betitelter Drusch nicht. Im Bestand der Karte belassen, nicht als Beleg im Liedtext verwendet.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verifizierbar</span><b>Ramak, Pardes
+  Rimonim — „Scha'ar HaTzinorot"</b>. Das Werk hat zweiunddreißig Scha'arim; ein so betitelter ist
+  in den Verzeichnissen nicht auffindbar. Nach Projekt-Regel ohne Scha'ar-Angabe geführt und im
+  Liedtext nicht verwendet.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Wortlaut nicht gegengelesen</span><b>Or
+  HaChaim auf Bamidbar 15:5 · Kaf HaChaim, Orach Chaim 664</b>. Als Werk und Stelle plausibel; der
+  genaue Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Kaf HaChaim mit Siman
+  ohne Se'if — nach Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt, nicht im Liedtext</span><b>Vayikra
+  27:10 · Rambam, Hilchot Temurah 1:1</b> — Temurah-Verbot (Prüfpunkt 13). Gehört in die
+  Halacha-Spalten der Musaf- und Chatat-Karten; hier nur zur Vollständigkeit geführt.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verwendet</span><b>Eigene
+  Kohanim-Berachot über einzelne Korbanot</b> (Prüfpunkt 12). Nicht überliefert und deshalb nicht
+  konstruiert; in der Berachah-Box steht stattdessen <em>Boré Peri HaGefen</em>, ein belegter Text
+  des sephardischen Siddur.</div>
+</div>
+
+</div>
+
+
+</body></html>

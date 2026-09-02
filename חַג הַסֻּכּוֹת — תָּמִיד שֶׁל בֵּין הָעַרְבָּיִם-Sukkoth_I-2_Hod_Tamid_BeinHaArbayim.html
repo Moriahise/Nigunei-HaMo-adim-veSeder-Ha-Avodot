@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם · הוֹד · מַקָּאם נָהָוַנד · Sukkot I-2 · Einzellied</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#070A07;--deep:#0B0F0B;--layer:#101510;--card:#0D120D;
+  --parchment:#eef2e2;--parch-dim:#bcc8ac;
+  --ivory:#f0f4e6;--ivory-dim:#a4b094;
+  --silver:#c4ccc4;--silver-dim:#78827a;
+  --text:#a2a89e;
+  /* CHAG SUKKOT — Lulav-Gruen */
+  --chag:#5C8A3E;--chag-lt:#8CBE6A;--chag-dim:#3A5A28;
+  --chag-bg:rgba(92,138,62,.08);--chag-bdr:rgba(92,138,62,.30);--chag-glow:rgba(140,190,106,.20);
+  /* SEKTIONS-NUANCE I — Musafim */
+  --mus:#6E8C56;--mus-lt:#98B47C;--mus-bg:rgba(110,140,86,.08);--mus-bdr:rgba(110,140,86,.28);--mus-glow:rgba(152,180,124,.18);
+  /* MAQAM-AKZENT */
+  --acc:#6080A0;--acc-lt:#96AECA;--acc-bg:rgba(96,128,160,.11);--acc-bdr:rgba(96,128,160,.30);
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 12%,rgba(110,140,86,.10) 0%,transparent 48%),radial-gradient(ellipse at 82% 26%,rgba(92,138,62,.09) 0%,transparent 42%),radial-gradient(ellipse at 12% 70%,rgba(96,128,160,.09) 0%,transparent 45%),radial-gradient(ellipse at 88% 82%,rgba(58,90,40,.10) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(11,15,11,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 11%,rgba(140,190,106,.30) 0%,transparent 100%),radial-gradient(1px 1px at 47% 6%,rgba(92,138,62,.32) 0%,transparent 100%),radial-gradient(1px 1px at 81% 17%,rgba(188,200,172,.24) 0%,transparent 100%),radial-gradient(1px 1px at 26% 43%,rgba(140,190,106,.22) 0%,transparent 100%),radial-gradient(1px 1px at 67% 57%,rgba(92,138,62,.24) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 13% 76%,rgba(140,190,106,.26) 0%,transparent 100%),radial-gradient(1px 1px at 90% 79%,rgba(92,138,62,.22) 0%,transparent 100%),radial-gradient(1px 1px at 36% 89%,rgba(188,200,172,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,10,7,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(92,138,62,.26);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(92,138,62,.22);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(92,138,62,.10);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--mus-lt);}
+.nav-sec a:hover{border-bottom-color:var(--mus);}
+.wrap{max-width:1080px;margin:0 auto;padding:60px 44px 130px;position:relative;z-index:1;}
+.chag-tag{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72em;letter-spacing:.24em;text-transform:uppercase;color:var(--chag-lt);border:1px solid var(--chag-bdr);background:var(--chag-bg);border-radius:14px;padding:5px 16px;margin-bottom:20px;}
+.page-header{text-align:center;margin-bottom:44px;padding-bottom:48px;border-bottom:1px solid rgba(92,138,62,.20);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:18px;opacity:.82;}
+.song-crest{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--mus-bdr);background:var(--mus-bg);border-radius:10px;padding:10px 22px;margin-bottom:20px;}
+.crest-num{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--mus-lt);}
+.crest-sep{color:var(--silver-dim);opacity:.5;}
+.crest-sef{font-family:'Frank Ruhl Libre',serif;font-size:1.15em;color:var(--acc-lt);direction:rtl;}
+.crest-av{font-family:'Frank Ruhl Libre',serif;font-size:1.05em;color:var(--parchment);direction:rtl;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.4em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.04em;text-shadow:0 0 70px rgba(92,138,62,.32),0 0 130px rgba(140,190,106,.16);margin-bottom:8px;line-height:1.18;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.06em;color:var(--silver-dim);margin-bottom:22px;}
+.epigraph{max-width:760px;margin:0 auto 26px;padding:18px 24px;border-top:1px solid rgba(92,138,62,.22);border-bottom:1px solid rgba(92,138,62,.22);}
+.epigraph-he{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--parchment);line-height:1.9;}
+.epigraph-src{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);letter-spacing:.10em;margin-top:8px;}
+.sec-graphic{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0;}
+.sec-chip{font-family:'Cormorant Garamond',serif;font-size:.78em;padding:5px 14px;border-radius:12px;border:1px solid rgba(120,130,122,.28);color:var(--silver-dim);background:rgba(255,255,255,.02);}
+.sec-chip.on{border-color:var(--mus-bdr);color:var(--mus-lt);background:var(--mus-bg);font-weight:600;}
+.sefirot-ladder{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:18px 0 24px;direction:rtl;}
+.sef-step{font-family:'Frank Ruhl Libre',serif;font-size:.82em;padding:4px 11px;border-radius:10px;border:1px solid rgba(120,130,122,.24);color:var(--silver-dim);}
+.sef-step.on{border-color:var(--acc-bdr);color:var(--acc-lt);background:var(--acc-bg);font-weight:700;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.chag-chain{font-family:'Frank Ruhl Libre',serif;font-size:.92em;direction:rtl;color:var(--parch-dim);margin-top:24px;letter-spacing:.03em;line-height:1.9;}
+.gen-header{background:linear-gradient(135deg,rgba(92,138,62,.10),rgba(7,10,7,.9));border:1px solid var(--chag-bdr);border-radius:10px;padding:24px 28px;margin:34px 0;}
+.gh-he{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--chag-lt);direction:rtl;margin-bottom:8px;}
+.gh-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;color:var(--silver);line-height:1.7;margin-bottom:12px;}
+.gh-src{font-size:.84em;color:var(--text);line-height:1.75;margin-bottom:14px;}
+.gh-verse{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;direction:rtl;color:var(--parchment);line-height:1.85;padding:12px 16px;background:rgba(0,0,0,.28);border-left:3px solid var(--chag);border-radius:4px;margin-bottom:12px;}
+.gh-pair{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--chag-lt);letter-spacing:.05em;}
+.meta-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:30px 0;}
+.meta-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.bpm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;}
+.bpm-cell{text-align:center;padding:14px 8px;border:1px solid var(--acc-bdr);background:var(--acc-bg);border-radius:8px;}
+.bpm-val{font-family:'Frank Ruhl Libre',serif;font-size:1.28em;font-weight:700;color:var(--acc-lt);}
+.bpm-lbl{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;color:var(--silver-dim);letter-spacing:.10em;margin-top:4px;}
+.kw-row{font-size:.88em;color:var(--text);line-height:1.8;margin-bottom:6px;}
+.kw-row b{color:var(--ivory-dim);font-weight:600;}
+.suno-hint{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:rgba(196,204,196,.58);margin-top:12px;line-height:1.7;}
+.sec-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 34px;}
+.sec-nav a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;text-decoration:none;color:var(--mus-lt);border:1px solid var(--mus-bdr);background:var(--mus-bg);border-radius:12px;padding:6px 16px;transition:background .2s;}
+.sec-nav a:hover{background:rgba(255,255,255,.05);}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:34px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.clean-note{font-size:.90em;color:var(--text);line-height:1.8;padding:12px 16px;background:rgba(0,0,0,.24);border-radius:6px;margin-bottom:16px;}
+.clean-note strong{color:var(--ivory-dim);}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;}
+.add-cell{font-size:.85em;color:var(--text);padding:10px 14px;background:rgba(0,0,0,.22);border-radius:6px;border:1px solid rgba(255,255,255,.06);line-height:1.65;}
+.add-cell b{color:var(--acc-lt);font-weight:600;}
+.vocal-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:rgba(196,204,196,.60);line-height:1.75;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);}
+.song-section{margin:38px 0;}
+.section-block{margin-bottom:30px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--mus-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:var(--mus-bg);border:1px solid var(--mus-bdr);border-radius:6px 6px 0 0;border-bottom:none;}
+.instr-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:var(--mus-bg);border:1px solid var(--mus-bdr);border-top:none;border-bottom:none;letter-spacing:.03em;line-height:1.6;}
+.strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.20);border:1px solid var(--mus-bdr);border-top:none;}
+.refrain-box{background:var(--acc-bg);border-color:var(--acc-bdr);}
+.climax-box{background:rgba(0,0,0,.30);}
+.coda-box{background:rgba(0,0,0,.26);}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,130,122,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.coda-whisper .lyrics-he .line{opacity:.86;}
+.piyut-ref{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.78em;color:rgba(196,204,196,.56);padding:9px 18px;background:rgba(0,0,0,.30);border:1px solid var(--mus-bdr);border-top:none;border-radius:0 0 6px 6px;line-height:1.6;}
+.tikkun-box{background:linear-gradient(135deg,var(--acc-bg),rgba(7,10,7,.88));border:2px solid var(--acc-bdr);border-radius:10px;padding:24px 26px;margin:0;border-top:none;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.06em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver);margin-bottom:12px;}
+.tikkun-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--acc-lt);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:var(--mus-bg);color:var(--mus-lt);border:1px solid var(--mus-bdr);}
+.berachah-box{padding:16px 20px;background:rgba(0,0,0,.34);border:1px solid var(--chag-bdr);border-left:3px solid var(--chag);border-radius:6px;margin:26px 0;}
+.berachah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;color:var(--chag-lt);letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;opacity:.85;}
+.berachah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.04em;color:var(--parchment);direction:rtl;line-height:1.9;}
+.berachah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.82em;color:var(--silver-dim);margin-top:8px;line-height:1.65;}
+.perf-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.10);border-radius:10px;padding:22px 26px;margin:34px 0;}
+.perf-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.perf-field{margin-bottom:14px;}
+.perf-field:last-child{margin-bottom:0;}
+.perf-lbl{font-family:'Cormorant Garamond',serif;font-size:.70em;letter-spacing:.16em;text-transform:uppercase;color:var(--acc-lt);opacity:.85;margin-bottom:5px;}
+.perf-txt{font-size:.90em;color:var(--text);line-height:1.78;}
+.perf-txt strong{color:var(--ivory-dim);}
+.ornament{text-align:center;color:var(--chag);font-size:.7em;letter-spacing:.7em;margin:44px 0 0;opacity:.55;}
+.footer{margin-top:34px;padding:38px 0;border-top:1px solid rgba(92,138,62,.16);text-align:center;color:var(--silver-dim);}
+.footer-chag{font-family:'Frank Ruhl Libre',serif;font-size:1.24em;direction:rtl;color:var(--chag-lt);margin-bottom:14px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.94em;direction:rtl;color:var(--parch-dim);margin-bottom:18px;letter-spacing:.04em;line-height:1.9;}
+.footer-de{font-size:.88em;line-height:1.85;max-width:860px;margin:0 auto 16px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;color:var(--chag-lt);direction:rtl;margin-top:18px;letter-spacing:.12em;text-shadow:0 0 28px var(--chag-glow);}
+.sources-box{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:22px 26px;margin:34px 0 0;}
+.src-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--acc-lt);direction:rtl;margin-bottom:14px;}
+.src-item{font-size:.88em;color:var(--text);line-height:1.75;margin-bottom:9px;padding-left:14px;border-left:1px solid rgba(255,255,255,.08);}
+.src-item:last-child{margin-bottom:0;}
+.src-item b{color:var(--ivory-dim);font-weight:600;}
+.src-flag{font-family:'Cormorant Garamond',serif;font-size:.66em;letter-spacing:.13em;text-transform:uppercase;padding:2px 8px;border-radius:8px;margin-right:7px;}
+@media(max-width:720px){
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(92,138,62,.10);}
+  .page-he{font-size:1.7em;}
+  .bpm-grid{grid-template-columns:repeat(2,1fr);}
+  .add-grid{grid-template-columns:1fr;}
+  .strophe-a,.strophe-b,.refrain-box,.bridge-box,.climax-box,.coda-box{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,130,122,.14);padding-top:14px;margin-top:10px;}
+  .song-crest{flex-direction:column;gap:6px;}
+  .wrap{padding:44px 20px 90px;}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם</div>
+    <div class="nav-logo-sub">Sukkot · I-2 · Hod · Nahawand · 58 BPM</div>
+  </div>
+  <div class="nav-sec"><a href="#chag">הֶחָג</a></div>
+  <div class="nav-sec"><a href="#meta">נְתוּנֵי בִּצּוּעַ</a></div>
+  <div class="nav-sec"><a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#shir">הַשִּׁיר</a></div>
+  <div class="nav-sec"><a href="#mekorot">אִמּוּת מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<!-- ══ [3] SPEZIFISCHER HEADER ══ -->
+<div class="page-header">
+  <div class="chag-tag">סֻכּוֹת · Sukkot · Karte I-2 von 13</div>
+  <div class="eyebrow">סֵפֶר הַפָּרָשׁוֹת · חַגֵּי בֵּית הַמִּקְדָּשׁ · שַׁעַר הַתְּמִידִים וְהַמּוּסָפִים</div>
+  <div class="song-crest">
+    <span class="crest-num">ב</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-sef">הוֹד</span>
+    <span class="crest-sep">·</span>
+    <span class="crest-av">תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם</span>
+  </div>
+  <div class="page-he">תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם</div>
+  <div class="page-de">Hod — Die gesammelte Pracht, hinter der an Sukkot die Simchat Beit HaSchoevah beginnt</div>
+
+  <div class="epigraph">
+    <div class="epigraph-he">וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּיִם</div>
+    <div class="epigraph-src">בַּמִּדְבָּר כ״ח:ד׳ · Bamidbar 28:4</div>
+  </div>
+
+  <div class="sec-graphic">
+    <span class="sec-chip on">I · שַׁעַר הַתְּמִידִים וְהַמּוּסָפִים</span>
+    <span class="sec-chip">II · שַׁעַר הַנְּסָכִים וְהַמַּיִם</span>
+    <span class="sec-chip">III · שַׁעַר הַמִּצְווֹת וְהַשִּׂמְחָה</span>
+  </div>
+
+  <div class="sefirot-ladder">
+    <span class="sef-step">כֶּתֶר</span><span class="sef-step">חׇכְמָה</span><span class="sef-step">בִּינָה</span>
+    <span class="sef-step">חֶסֶד</span><span class="sef-step">גְּבוּרָה</span><span class="sef-step">תִּפְאֶרֶת</span>
+    <span class="sef-step">נֵצַח</span><span class="sef-step on">הוֹד</span>
+    <span class="sef-step">יְסוֹד</span><span class="sef-step">מַלְכוּת</span>
+  </div>
+
+  <p class="page-desc">
+    <strong>Das zweite Lamm schließt auch den Festtag — und erst danach beginnt die Nacht.</strong>
+    Sobald der Tamid Bein HaArbayim vollendet war, stiegen sie hinab zur Ezrat Naschim: Leuchter,
+    Chalil, die Lewi'im auf den fünfzehn Stufen mit den fünfzehn Schir HaMa'alot. Die Mischna sagt,
+    wer die Simchat Beit HaSchoevah nicht gesehen hat, habe in seinen Tagen keine Freude gesehen.
+    Das Nachmittagstamid ist die Schwelle dorthin.
+    <br><br>
+    Die Reihenfolge ist die Lehre dieser Karte: <em>erst Hod, dann die Freude</em>. Hod ist die
+    Sefirah der <em>Hoda'ah</em> — nicht die Freude erzeugt den Dank, sondern der Dank öffnet die
+    Freude. Die Achse <em>קׇרְבָּן ↔ בְּרָכָה</em> läuft entsprechend: ein Korban, das den Tag
+    siegelt, und <em>Modim</em>, die Berachah des Dankes, die heute an seiner Stelle steht.
+    <br><br>
+    <strong>Diese Karte darf auflösen.</strong> Hod ist in der Grundvorlage ausdrücklich als
+    begründete Ausnahme genannt: Dank ist keine offene Frage. Der Schluss kadenziert weich — anders
+    als bei Karte I-1, die den Saba-Rahmen offen lässt.&nbsp;</p>
+
+  <div class="chag-chain">
+    יְסוֹד · הוֹד · חֶסֶד · תִּפְאֶרֶת · גְּבוּרָה · בִּינָה · חׇכְמָה · כֶּתֶר · נֵצַח · תִּפְאֶרֶת · חֶסֶד · מַלְכוּת · כֶּתֶר
+  </div>
+</div>
+
+<!-- ══ [4] GENERELLER HEADER — in allen dreizehn Sukkot-Liedern wortgleich ══ -->
+<div class="gen-header" id="chag">
+  <div class="gh-he">סֻכּוֹת — זְמַן שִׂמְחָתֵנוּ · חַג הָאָסִיף</div>
+  <div class="gh-de">Sukkot — Zeman Simchatenu · Avodat Beit HaMikdash · Fokus: Musafim ·
+  Nesachim · Nisuch HaMayim · Aravah · Lulav · Schemini Atzeret · Hakhel</div>
+  <div class="gh-src">Quellen: Vayikra 23:33–43 · Bamidbar 29:12–38 · Devarim 16:13–17, 31:10–13 ·
+  Mischna Sukkah 3–5 · Sotah 7:8 · Talmud Sukkah 43b–56a · Ta'anit 2b–3a · Rambam Temidin
+  uMussafin 10 · Schofar Sukkah weLulav 6–8 · Chagigah 1–3 · Raschasch Nahar Schalom · Ramchal ·
+  Or HaChaim · Ben Isch Chai · Kaf HaChaim</div>
+  <div class="gh-verse">וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה — יְשַׁעְיָהוּ י״ב:ג׳</div>
+  <div class="gh-pair">הַמִּקְדָּשׁ הַשְּׁלִישִׁי / Dritter Tempel</div>
+</div>
+
+<!-- ══ [5] TEMPO & SCHLAGWÖRTER ══ -->
+<div class="meta-box" id="meta">
+  <div class="meta-title">נְתוּנֵי בִּצּוּעַ — Tempo &amp; Schlagwörter</div>
+  <div class="bpm-grid">
+    <div class="bpm-cell"><div class="bpm-val">58</div><div class="bpm-lbl">BPM</div></div>
+    <div class="bpm-cell"><div class="bpm-val">נָהָוַנד</div><div class="bpm-lbl">Maqam</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4/4</div><div class="bpm-lbl">frei</div></div>
+    <div class="bpm-cell"><div class="bpm-val">4:30</div><div class="bpm-lbl">Dauer ca.</div></div>
+  </div>
+  <div class="kw-row"><b>Musik &amp; Klang:</b> Solo-Oud · Nahawand · moll-gefärbte Wärme · fließend,
+  rubato · <b>darf weich auflösen</b> · kein Aufschwung, kein Vorgriff auf die Nacht</div>
+  <div class="kw-row"><b>Inhalt &amp; Thema:</b> Das zweite Lamm siegelt den Tag · erst Hod, dann
+  Simchah · die achte Stunde und eine halbe · fünfzehn Stufen, fünfzehn Schir HaMa'alot · Dank
+  öffnet Freude</div>
+  <div class="kw-row"><b>עִבְרִית:</b> בֵּין הָעַרְבָּיִם · הוֹד · שִׂמְחַת בֵּית הַשּׁוֹאֵבָה · חָלִיל · שִׁיר הַמַּעֲלוֹת</div>
+</div>
+
+<!-- ══ [6] SEKTIONS-NAV ══ -->
+<div class="sec-nav">
+  <a href="#chag">הֶחָג</a>
+  <a href="#bdika">בְּדִיקַת הַמְּקוֹרוֹת</a>
+  <a href="#shir">הַשִּׁיר</a>
+  <a href="#mekorot">אִמּוּת מְקוֹרוֹת</a>
+</div>
+
+<!-- ══ [7] QUELLENPRÜFUNG ══ -->
+<div class="crit-box" id="bdika">
+  <div class="crit-title">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung dieser Karte</div>
+  <div class="crit-title-de">Nur die Punkte, die Karte I-2 betreffen. Jede Stelle einzeln geprüft; was nicht verifizierbar war, ist als solches ausgewiesen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht verifizierbar</span><strong>Punkt 12 · בְּרָכוֹת שֶׁל הַכֹּהֲנִים עַל כָּל קָרְבָּן.</strong>
+  Für die einzelnen Korbanot ist keine eigene Kohanim-Berachah überliefert. Tora, Mischna
+  (Tamid 5:1 · Yoma 7:1) und Rambam kennen Berachot des Tempeldienstes, aber keine Formel „über das
+  Darbringen des Par". <strong>Dieses Lied erfindet deshalb keine Berachah</strong>, sondern setzt
+  in die Berachah-Box <em>Modim</em>, die Berachah der Hoda'ah — belegter Text der Amidah und
+  sachlich passend, weil Hod die Sefirah dieser Karte ist.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Punkt 13 · אִסּוּר תְּמוּרָה.</strong>
+  Vayikra 27:10 und Rambam, Hilchot Temurah 1:1. Gehört in die Halacha-Spalten der Musaf- und
+  Chatat-Karten; im Liedtext dieser Karte kommt er nicht vor.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Die Zeitangabe des Nachmittagstamid.</strong>
+  Rambam, Hilchot Temidin u'Mussafin 1:2–3, bestimmt die achte Stunde und eine halbe als Regelzeit;
+  an Feiertagen wird sie der Musaf-Ordnung angepasst, aber <strong>nie nach
+  Sonnenuntergang</strong>. Der Piyut gibt beides wieder — Regelzeit, Anpassung und Grenze — und
+  zieht daraus die Zeile <em>was „zwischen den Abenden" heißt, ist keine Nacht</em>. Diese Folgerung
+  ist eine Formulierung des Liedes, kein Zitat.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Mischna Sukkah 5:1–4 — die Simchat Beit HaSchoevah.</strong>
+  Der große Aufbau in der Ezrat Naschim, die goldenen Leuchter, die Lewi'im auf den fünfzehn Stufen
+  entsprechend den fünfzehn Schir HaMa'alot (Tehillim 120–134), und der Satz aus 5:1: wer die
+  Simchat Beit HaSchoevah nicht gesehen hat, hat in seinen Tagen keine Freude gesehen. Alle
+  Zahlangaben des Liedes stimmen. <strong>Abgrenzung:</strong> die Nacht selbst ist keine eigene
+  Karte des Fahrplans und wird deshalb nur angedeutet, nicht ausgeführt — Sonderfall 2 dieser
+  Karte.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Der Verweis auf Mischna Sukkah 5:5 im Source-Badge.</strong>
+  Der Badge dieser Karte nennt 5:5; die im Lied verwendeten Angaben zur Ordnung des Abends stammen
+  aus 5:1–4. Mischna Sukkah 5:5 behandelt die Zahl der Schofar-Stöße im Mikdasch — sie gehört
+  <em>nicht</em> zu Sukkot als Handlung und wird hier nicht verwendet. Der Badge bleibt unverändert
+  stehen; die Abweichung wird hier benannt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Präzisiert</span><strong>Der Blickwinkel gegenüber Rosch Haschana I-2.</strong>
+  Dieselbe Avodah trägt dort den Tagesschluss als Krönungs-Siegel. Nach Sonderfall E setzt dieses
+  Lied das voraus und wiederholt es nicht: kein Königtum, kein Siegel-Motiv. Das Thema hier ist die
+  <em>Schwelle in die Nacht des Festes</em>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Bestätigt</span><strong>Hod darf auflösen.</strong>
+  Die Grundvorlage nennt Hod ausdrücklich als begründete Ausnahme neben den Chesed-Karten:
+  <em>Dank ist keine offene Frage</em>. Der Original-Kurzprompt bestätigt es mit
+  <em>allowed to resolve softly</em>. Die Coda kadenziert deshalb — weich, ohne Schlusspunkt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Nicht unabhängig verifiziert</span><strong>Raschasch — „Sidur HaRaschasch, Kawanot Minchah".</strong>
+  Der Sidur HaRaschasch ist als Werk gesichert; die konkrete Zuordnung des Tamid Bein HaArbayim zu
+  Hod im Rahmen der Minchah-Kawanot konnte nicht gegen den Primärtext geprüft werden. Sie bleibt im
+  Bestand der Karte und trägt die Praxis-Spalte, wird aber nicht als Beleg im Liedtext
+  verwendet.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Wortlaut nicht gegengelesen</span><strong>Ramchal, Derech Hashem Teil 4 · Ben Isch Chai, Schanah Rischonah, Ha'azinu · Rambam Hilchot Schofar Sukkah weLulav 8:12–15 · Talmud Sukkah 51b–53a.</strong>
+  Alle als Werk und Stelle plausibel und im geprüften Bestand der Karte enthalten; der genaue
+  Wortlaut wurde in dieser Sitzung nicht gegen den Primärtext gelesen. Ben Isch Chai ist ohne
+  Paragraphenzahl geführt — nach Projekt-Regel.</div>
+
+  <div class="add-grid">
+    <div class="add-cell"><b>Ergänzt:</b> Tehillim 120–134 als Beleg für die fünfzehn Schir
+    HaMa'alot, entsprechend den fünfzehn Stufen.</div>
+    <div class="add-cell"><b>Ergänzt:</b> Menachot 110a und Hoschea 14:3 als Grundlage des
+    Lesungs-Tikkun (Sonderfall D).</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> Mischna Sukkah 5:5 — Schofar-Stöße; gehört nicht
+    zu Sukkot als Handlung.</div>
+    <div class="add-cell"><b>Nicht verwendet:</b> die Nacht der Fackeln als eigener Abschnitt —
+    nur Andeutung in der Coda.</div>
+  </div>
+
+  <div class="vocal-note">
+    <strong>Zur Vokalisierung:</strong> Voller Niqqud in allen Strophen. Kamatz-Katan-Risiko
+    gemieden; die offenen Kamatz-Enden (<em>הַחַמָּה · הַשִּׂמְחָה · הַהוֹדָאָה ·
+    בְּרָכָה</em>) tragen die gehaltenen Töne und sind in der Vokalführung genannt. Das
+    Verbatim-Zitat <em>וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּיִם</em> (Bamidbar 28:4)
+    steht zeichengenau im Epigraph und in der Strophe I. <strong>Im Refrain ist es um das Wort
+    תַּעֲשֶׂה gekürzt</strong>, damit die Zeile singbar bleibt; die Kürzung ist in der piyut-ref-Box
+    des Refrains ausdrücklich vermerkt.
+  </div>
+</div>
+
+<!-- ══ [8] DER LIEDTEXT ══ -->
+<div class="song-section" id="shir">
+
+<div class="section-block">
+  <div class="section-label">I · פְּתִיחָה — Intro</div>
+  <div class="instr-note">[Solo oud, Maqam Nahawand, moderate flowing pace, rubato. Warm minor
+  colouring from the first note, low register. Whispered — the singer is naming what is left of the
+  day, not looking forward to the night.]</div>
+  <div class="coda-box coda-whisper">
+    <div class="lyrics-he">
+      <span class="line">נָטָה הַיּוֹם, וְהַצֵּל אָרֹךְ עַל הַסֻּכּוֹת,</span>
+      <span class="line">וְנִגְמְרוּ הַפָּרִים שֶׁל הַיּוֹם הַזֶּה,</span>
+      <span class="line">וְנִשְׁאַר עוֹד כֶּבֶשׂ אֶחָד.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Der Tag neigte sich, und der Schatten ist lang auf den Hütten,</span>
+      <span class="line">und die Stiere dieses Tages sind zu Ende,</span>
+      <span class="line">und ein einziges Lamm ist noch übrig.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Die Petichah zählt auf und erklärt nichts. Sie setzt Karte I-1 voraus: dort
+  stand das Lamm <em>vor</em> den Stieren, hier steht es <em>nach</em> ihnen. Der lange Schatten ist
+  Tageszeit, kein Bild.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">II · בֵּית א — Strophe I</div>
+  <div class="instr-note">[Even plucking, no rubato inside the strophe — this is halachah, told
+  plainly. Line four is a definition and must not be sung as a point; keep it in the same register
+  as the three before it.]</div>
+  <div class="strophe-a">
+    <div class="lyrics-he">
+      <span class="line">בַּשָּׁעָה הַשְּׁמִינִית וּמֶחֱצָה שְׁחָטוּהוּ,</span>
+      <span class="line">וּבְיוֹם טוֹב לְפִי סֵדֶר הַמּוּסָפִים,</span>
+      <span class="line">וּלְעוֹלָם לֹא אַחַר שְׁקִיעַת הַחַמָּה,</span>
+      <span class="line">כִּי מַה שֶּׁנִּקְרָא בֵּין הָעַרְבַּיִם — אֵינֶנּוּ לַיְלָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">In der achten Stunde und einer halben schlachteten sie es,</span>
+      <span class="line">und am Feiertag nach der Ordnung der Musafim,</span>
+      <span class="line">und niemals nach dem Untergang der Sonne,</span>
+      <span class="line">denn was „zwischen den Abenden" heißt — ist keine Nacht.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Bamidbar 28:4, 8 · Rambam, Hilchot Temidin u'Mussafin 1:2–3: die achte
+  Stunde mit halber Stunde als Regelzeit, an Feiertagen der Musaf-Ordnung angepasst, nie nach
+  Sonnenuntergang. Verbatim aus 28:4: <em>וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין
+  הָעַרְבָּיִם</em> — vollständig im Epigraph. Zeile 4 ist eine Folgerung des Liedes, kein
+  Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">III · בֵּית ב — Strophe II</div>
+  <div class="instr-note">[Here the oud may widen a little — but only to the width of the courtyard,
+  not to the brightness of the night. Lines one to three describe; line four takes it all back in
+  two words. Slight ritenuto before the last line, then plain.]</div>
+  <div class="strophe-b">
+    <div class="lyrics-he">
+      <span class="line">וְכֵיוָן שֶׁכָּלָה הַתָּמִיד, יָרְדוּ לְעֶזְרַת נָשִׁים,</span>
+      <span class="line">וְהִדְלִיקוּ מְנוֹרוֹת שֶׁל זָהָב, וְהָאוֹר מִלֵּא אֶת הֶחָצֵר,</span>
+      <span class="line">וְהַלְוִיִּם עַל חֲמֵשׁ עֶשְׂרֵה מַעֲלוֹת בַּחֲלִילִים,</span>
+      <span class="line">אֲבָל תְּחִלָּה — כֶּבֶשׂ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und sobald der Tamid vollendet war, stiegen sie hinab zur Ezrat Naschim,</span>
+      <span class="line">und zündeten goldene Leuchter an, und das Licht füllte den Hof,</span>
+      <span class="line">und die Lewi'im auf fünfzehn Stufen mit Flöten,</span>
+      <span class="line">aber zuerst — ein Lamm.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Mischna Sukkah 5:1–4 · Talmud Sukkah 51b–53a: der Aufbau in der Ezrat
+  Naschim, die goldenen Leuchter, die Lewi'im auf den fünfzehn Stufen entsprechend den fünfzehn
+  Schir HaMa'alot (Tehillim 120–134). Die Zahl fünfzehn ist geprüft. Die Nacht selbst wird hier nur
+  benannt, nicht ausgeführt — sie ist keine eigene Karte des Fahrplans.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">IV · פִּזְמוֹן — Refrain ×3</div>
+  <div class="instr-note">[Three times, same register, same volume. The oud holds a single warm tone
+  underneath. Let the second half fall slightly each time — Hod does not rise. No ornament on
+  "hoda'ah".]</div>
+  <div class="refrain-box">
+    <div class="lyrics-he">
+      <span class="line">וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי בֵּין הָעַרְבָּיִם —</span>
+      <span class="line">קׇרְבָּן חוֹתֵם אֶת הַיּוֹם, וּבְרָכָה שֶׁל הוֹדָאָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und das zweite Lamm gegen Abend —</span>
+      <span class="line">ein Korban, das den Tag siegelt, und eine Berachah des Dankes.</span>
+    </div>
+  </div>
+  <div class="piyut-ref"><strong>Abweichung ausdrücklich vermerkt:</strong> Bamidbar 28:4 lautet
+  vollständig <em>וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּיִם</em>. Im Refrain ist das
+  Wort <em>תַּעֲשֶׂה</em> fürs Metrum ausgelassen; das Vollzitat steht zeichengenau im Epigraph. Die zweite Zeile ist die Achse des Liedes und kein Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">V · גֶּשֶׁר — Brücke · מַעֲשֵׂה הַתִּקּוּן</div>
+  <div class="instr-note">[The oud thins to almost nothing. The question is asked once, without
+  urgency. The last line of the bridge is the only place where the night may be heard coming — and
+  it is heard as something that comes after, not instead.]</div>
+  <div class="tikkun-box">
+    <div class="tikkun-title-he">מָה נַעֲשֶׂה עַכְשָׁו — מִנְחָה בְּלִי חִפָּזוֹן, וּשְׁנֵי פְּסוּקִים אַחֲרֶיהָ</div>
+    <div class="tikkun-title-de">Die eine ausführbare Handlung: an jedem Nachmittag des Chag Minchah beten und unmittelbar danach — noch vor dem Abendessen — Bamidbar 28:4 und 28:8 laut lesen</div>
+    <div class="tikkun-body">
+      Der Tikkun-Typ dieser Karte ist <strong>Lesung</strong>. Nach Menachot 110a und Hoschea 14:3 —
+      <em>וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ</em> — tritt das Lesen an die Stelle des Darbringens.
+      <br><br>
+      <strong>Die Kawanah dabei:</strong> dass der Tag nicht ohne Abschluss in die Nacht übergeht.
+      Genau das war die Funktion des zweiten Lammes — es siegelte den Tag, und erst danach begann,
+      was in der Ezrat Naschim begann.
+      <br><br>
+      <strong>Und die Anwendung für heute:</strong> Wer an einem Abend des Chag eine Simchat Beit
+      HaSchoevah besucht, spricht vorher diese zwei Pesukim. So bekommt die Freude ihren Anker. Ben
+      Isch Chai (Schanah Rischonah, Ha'azinu) gibt die Haltung dazu: Minchah an Chol HaMoed mit dem
+      Lulav in Reichweite und ohne Eile beten. Nicht die Freude erzeugt den Dank — der Dank öffnet
+      die Freude.
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">בֵּין הָעַרְבָּיִם</span>
+        <span class="mitzva-tag">הוֹד</span>
+        <span class="mitzva-tag">שִׂמְחַת בֵּית הַשּׁוֹאֵבָה</span>
+        <span class="mitzva-tag">חָלִיל</span>
+        <span class="mitzva-tag">שִׁיר הַמַּעֲלוֹת</span>
+      </div>
+    </div>
+  </div>
+  <div class="bridge-box">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְהַיּוֹם נוֹטֶה וְאֵין קׇרְבָּן?</span>
+      <span class="line">נִתְפַּלֵּל מִנְחָה בְּלִי חִפָּזוֹן,</span>
+      <span class="line">וְנִקְרָא מִיָּד אַחֲרֶיהָ אֶת שְׁנֵי הַפְּסוּקִים,</span>
+      <span class="line">וְרַק אַחַר כָּךְ נֵלֵךְ אֶל הָאוֹר וְאֶל הֶחָלִיל.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, wo der Tag sich neigt und kein Korban ist?</span>
+      <span class="line">Wir beten Minchah ohne Eile,</span>
+      <span class="line">und lesen unmittelbar danach die zwei Verse,</span>
+      <span class="line">und erst danach gehen wir zum Licht und zur Flöte.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Talmud Menachot 110a · Hoschea 14:3 · Ben Isch Chai, Schanah Rischonah,
+  Ha'azinu. Sonderfall D der Vorlage: diese Karte besteht heute nur als Lesung. Die letzte Zeile
+  deutet die Nacht an, ohne sie auszuführen — Sonderfall 2 dieser Karte.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VI · שִׂיא — Klimax</div>
+  <div class="instr-note">[First person, once. The turn happens in line three and four: the order is
+  the other way round. Sing it as a discovery, not as a rebuke. Oud silent under lines one and two,
+  returning for the last two.]</div>
+  <div class="climax-box">
+    <div class="lyrics-he">
+      <span class="line">אֲנִי הַמְמַהֵר אֶל הַשִּׂמְחָה וְשׁוֹכֵחַ לְהוֹדוֹת,</span>
+      <span class="line">וַאֲנִי הַלּוֹמֵד שֶׁהַסֵּדֶר הָפוּךְ מִמַּה שֶּׁחָשַׁבְתִּי:</span>
+      <span class="line">לֹא הַשִּׂמְחָה מוֹלִידָה אֶת הַהוֹדָאָה,</span>
+      <span class="line">אֶלָּא הַהוֹדָאָה פּוֹתַחַת אֶת הַשִּׂמְחָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ich bin es, der zur Freude eilt und zu danken vergisst,</span>
+      <span class="line">und ich bin es, der lernt, dass die Ordnung umgekehrt ist, als ich dachte:</span>
+      <span class="line">nicht die Freude erzeugt den Dank,</span>
+      <span class="line">sondern der Dank öffnet die Freude.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Der Wechsel in die erste Person kehrt das Subjekt um. Die Aussage folgt der
+  Praxis-Spalte der Karte: an Sukkot ist die Reihenfolge lehrreich — erst Hod, dann die Freude.
+  Ramchal (Derech Hashem Teil 4) beschreibt die Mo'adim als wiederkehrende Kanäle; die Formulierung
+  hier ist die des Liedes, kein Zitat.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">VII · קוֹדָה — Outro</div>
+  <div class="instr-note">[Five words, then silence. <b>This card is allowed to resolve</b> — Hod is
+  the named exception: thanks is not an open question. Let the oud come to rest softly under the
+  last word, no hard final chord, no fade-out trick. Then silence.]</div>
+  <div class="coda-box">
+    <div class="lyrics-he">
+      <span class="line">וְהָאוֹר עוֹלֶה מִבֵּית הַשּׁוֹאֵבָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und das Licht steigt auf vom Beit HaSchoevah.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">Mischna Sukkah 5:2–3. Die Coda übergibt an die Nacht des Festes, ohne sie
+  auszuführen — die Simchat Beit HaSchoevah ist keine eigene Karte des Fahrplans. Anders als Karte
+  I-1 löst diese Karte auf: <em>allowed to resolve softly</em>.</div>
+</div>
+
+<div class="berachah-box">
+  <div class="berachah-tag">בִּרְכַּת הוֹדָאָה · Berachat Hodaah (heute statt Tamid HaArbayim)</div>
+  <div class="berachah-he">מוֹדִים אֲנַחְנוּ לָךְ שָׁאַתָּה הוּא אֲדֹנָי אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ לְעוֹלָם וָעֶד, צוּר חַיֵּינוּ מָגֵן יִשְׁעֵנוּ אַתָּה הוּא לְדוֹר וָדוֹר, נוֹדֶה לְךָ וּנְסַפֵּר תְּהִלָּתֶךָ.</div>
+  <div class="berachah-de">Belegter liturgischer Text der Amidah — keine für dieses Korban erfundene
+  Berachah (siehe Quellenprüfung, Punkt 12). Sie ist die Berachah der <em>Hoda'ah</em> und damit
+  sachlich die Berachah dieser Sefirah; in der Amidah folgt sie unmittelbar auf <em>Retzeh</em>, die
+  Berachah der Karte I-1.</div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="perf-box">
+  <div class="perf-title">הֶעָרוֹת לַבִּצּוּעַ — Aufführungshinweise</div>
+  <div class="perf-field">
+    <div class="perf-lbl">Tempo &amp; Dynamik</div>
+    <div class="perf-txt">58 BPM, 4/4 frei, fließend mit Rubato. Durchgehend warm und
+    zurückgenommen. <strong>Kein Aufschwung und kein Vorgriff</strong>: die Nacht der Fackeln steht
+    bevor, aber sie beginnt nicht in diesem Lied. Der Refrain wird dreimal in derselben Lautstärke
+    gesungen und fällt in der zweiten Hälfte jedes Mal leicht ab. Das einzige Auflösen des Stücks
+    steht in der Coda.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Maqam</div>
+    <div class="perf-txt">Nahawand, moll-gefärbt, innig, geborgen — es hält Freude und
+    Zurückhaltung in derselben Linie zusammen und <strong>darf auflösen</strong>. In der
+    Yerushalmi-Aleppo-Praxis trägt Nahawand die Minchah-Stücke. Kein Maqam-Wechsel; die Sefirah
+    entscheidet den Modus. Zur Abgrenzung: dieselbe Sefirah und derselbe Maqam tragen im
+    Jom-Kippur-Fahrplan die Ne'ilah-Karte, die <em>nicht</em> auflöst — hier ist es umgekehrt.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Vokalführung</div>
+    <div class="perf-txt">Die offenen Kamatz-Enden tragen die gehaltenen Töne:
+    <em>הַחַמָּה</em> (Strophe I), <em>הַשִּׂמְחָה</em> und <em>הַהוֹדָאָה</em> (Klimax),
+    <em>בְּרָכָה</em> (Refrain). Die beiden kürzesten Zeilen des Stücks —
+    <em>אֲבָל תְּחִלָּה — כֶּבֶשׂ</em> und die Coda — werden fast gesprochen. Auf
+    <em>הוֹדָאָה</em> keine Verzierung: Dank steigt in diesem Lied nicht auf, er ruht.</div>
+  </div>
+  <div class="perf-field">
+    <div class="perf-lbl">Was nicht vorkommt</div>
+    <div class="perf-txt"><strong>Kein Schofar</strong> — das Schofar kommt an Sukkot nicht vor; es
+    gehört zu Rosch Haschana und zur Ne'ilah des Jom Kippur. Auch Mischna Sukkah 5:5, die die
+    Schofar-Stöße im Mikdasch zählt, wird in diesem Lied nicht verwendet. Keine Perkussion, keine
+    Trommel, kein fester Beat, kein Chor — auch nicht dort, wo von Flöten und Leuchtern die Rede
+    ist. Kein Simchat Tora. Kein Krönungs-Motiv (gehört zu Rosch Haschana I-2). Und kein Klagen
+    über die Zerstörung.</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ══ [9] ORNAMENT + FOOTER ══ -->
+<div class="ornament">✦ ✡ ✦</div>
+
+<div class="footer">
+  <div class="footer-chag">תָּמִיד שֶׁל בֵּין הָעַרְבָּיִם</div>
+  <div class="footer-chain">הוֹד · נָהָוַנד · 58 BPM · ca. 4:30 · I-2 von 13</div>
+  <div class="footer-de">
+    Sefer HaParashot · Chagei Beit HaMikdash · Sukkot · Sektion I — Tor der täglichen Säulen und der
+    Musafim. Text-Modus B: der Piyut wurde für diese Karte neu geschrieben und ist ab jetzt fix.
+    Leitstelle <em>וְאֵת הַכֶּבֶשׂ הַשֵּׁנִי תַּעֲשֶׂה בֵּין הָעַרְבָּיִם</em> (Bamidbar 28:4).
+    Tikkun-Typ: Lesung — Sonderfall D. <strong>Diese Karte löst auf</strong>: Hod ist die begründete
+    Ausnahme der Grundvorlage — Dank ist keine offene Frage. Nussach Zadoq · sephardische Autorität ·
+    Maqam-Tradition Aleppo–Jerusalem–Damaskus–Marokko–Jemen · Tetragramm durchgängig als אֲדֹנָי ·
+    Maschiach ben David · Stand August 2026.
+  </div>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+<!-- ══ [10] QUELLENVERIFIKATION ══ -->
+<div class="sources-box" id="mekorot">
+  <div class="src-title">אִמּוּת מְקוֹרוֹת — Quellenverifikation dieses Liedes</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Bamidbar 28:4, 8</b> —
+  das zweite Lamm gegen Abend. Verbatim im Epigraph und in Strophe I; im Refrain um
+  <em>תַּעֲשֶׂה</em> gekürzt, dort ausdrücklich vermerkt.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Schemot 29:39, 41</b> —
+  die Parallelstelle. Im Bestand der Karte, im Liedtext nicht eigens zitiert.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Rambam, Hilchot Temidin
+  u'Mussafin 1:2–3</b> — achte Stunde und halbe als Regelzeit, an Feiertagen der Musaf-Ordnung
+  angepasst, nie nach Sonnenuntergang. Trägt Strophe I vollständig.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Doppelt geprüft</span><b>Mischna Sukkah 5:1–4 ·
+  Talmud Sukkah 51b–53a</b> — Simchat Beit HaSchoevah, goldene Leuchter, fünfzehn Stufen, fünfzehn
+  Schir HaMa'alot, und der Satz aus 5:1. Trägt Strophe II und die Coda.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Tehillim 120–134</b> — die
+  fünfzehn Schir HaMa'alot, entsprechend den fünfzehn Stufen. Die Zahl ist geprüft.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Ergänzt</span><b>Talmud Menachot 110a ·
+  Hoschea 14:3</b> — die beiden Säulen des Ersatz-Tikkun (Sonderfall D). Im Bestand der Karte nicht
+  eigens genannt, für die Brücke ergänzt.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht unabhängig verifiziert</span><b>Raschasch,
+  Sidur HaRaschasch — Kawanot Minchah</b>. Der Sidur ist als Werk gesichert; die konkrete Zuordnung
+  des Tamid Bein HaArbayim zu Hod konnte nicht gegen den Primärtext geprüft werden. Im Bestand der
+  Karte belassen, nicht als Beleg im Liedtext verwendet.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Wortlaut nicht gegengelesen</span><b>Ramchal,
+  Derech Hashem Teil 4 · Ben Isch Chai, Schanah Rischonah, Ha'azinu · Rambam, Hilchot Schofar Sukkah
+  weLulav 8:12–15</b>. Alle als Werk und Stelle plausibel; der genaue Wortlaut wurde in dieser
+  Sitzung nicht gegen den Primärtext gelesen. Ben Isch Chai ohne Paragraphenzahl — nach
+  Projekt-Regel.</div>
+
+  <div class="src-item"><span class="src-flag f-corr">Korrigiert</span><b>Mischna Sukkah 5:5</b> —
+  im Source-Badge dieser Karte genannt, behandelt aber die Zahl der Schofar-Stöße im Mikdasch. Für
+  die Ordnung des Abends sind 5:1–4 einschlägig; 5:5 wird <em>nicht verwendet</em>. Der Badge bleibt
+  unverändert, die Abweichung ist in der Quellenprüfung benannt.</div>
+
+  <div class="src-item"><span class="src-flag f-ok">Bestätigt, nicht im Liedtext</span><b>Vayikra
+  27:10 · Rambam, Hilchot Temurah 1:1</b> — Temurah-Verbot (Prüfpunkt 13). Gehört in die
+  Halacha-Spalten der Musaf- und Chatat-Karten.</div>
+
+  <div class="src-item"><span class="src-flag f-warn">Nicht verwendet</span><b>Eigene
+  Kohanim-Berachot über einzelne Korbanot</b> (Prüfpunkt 12). Nicht überliefert und deshalb nicht
+  konstruiert; in der Berachah-Box steht stattdessen <em>Modim</em>, ein belegter Text des
+  sephardischen Siddur.</div>
+</div>
+
+</div>
+
+
+</body></html>
