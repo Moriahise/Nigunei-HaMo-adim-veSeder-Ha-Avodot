@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הַמַּעֲמָדוֹת וְשִׁוְיוֹן הַמִּשְׁמָרוֹת בָּרְגָלִים · חֶסֶד · מַקָּאם עַגָ׳ם · Mishmarot HaMikdash · Karte 04 / 24</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#07090B;--deep:#0C0E11;--layer:#111418;--card:#0F1216;
+  --parchment:#efe9db;--parch-dim:#c2baa6;
+  --ivory:#f2ecdd;--ivory-dim:#a49c88;
+  --silver:#c4c8cc;--silver-dim:#787d85;
+  --text:#a5a29a;
+  /* TOR I — Bronze / Stein / Lapis */
+  --chag:#D0BE96;--chag-lt:#E8DCBC;--chag-dim:#8c7f62;
+  --chag-bg:rgba(208,190,150,.06);--chag-bdr:rgba(208,190,150,.26);--chag-glow:rgba(208,190,150,.16);
+  /* SEFIRAH-NUANCE */
+  --bok:#A78462;--bok-lt:#CBA880;--bok-bg:rgba(167,132,98,.07);--bok-bdr:rgba(167,132,98,.28);--bok-glow:rgba(167,132,98,.18);
+  /* MAQAM-AKZENT */
+  --acc:#8FA7B5;--acc-lt:#B4C6D0;
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 16% 10%,rgba(208,190,150,.10) 0%,transparent 48%),radial-gradient(ellipse at 84% 26%,rgba(167,132,98,.07) 0%,transparent 42%),radial-gradient(ellipse at 10% 70%,rgba(143,167,181,.08) 0%,transparent 45%),radial-gradient(ellipse at 90% 84%,rgba(110,134,180,.06) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(12,14,17,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 12%,rgba(208,190,150,.28) 0%,transparent 100%),radial-gradient(1px 1px at 46% 6%,rgba(167,132,98,.30) 0%,transparent 100%),radial-gradient(1px 1px at 80% 18%,rgba(208,190,150,.24) 0%,transparent 100%),radial-gradient(1px 1px at 27% 44%,rgba(194,186,166,.22) 0%,transparent 100%),radial-gradient(1px 1px at 66% 60%,rgba(167,132,98,.20) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 14% 76%,rgba(208,190,150,.26) 0%,transparent 100%),radial-gradient(1px 1px at 91% 80%,rgba(167,132,98,.22) 0%,transparent 100%),radial-gradient(1px 1px at 37% 90%,rgba(194,186,166,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,9,11,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(208,190,150,.20);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(208,190,150,.16);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(208,190,150,.08);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--bok-lt);}
+.nav-sec a:hover,.nav-sec a:focus-visible{border-bottom-color:var(--bok);outline:none;}
+.wrap{max-width:1080px;margin:0 auto;padding:68px 44px 140px;position:relative;z-index:1;}
+.page-header{text-align:center;margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(208,190,150,.16);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag-dim);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:22px;opacity:.75;}
+.sefer-letter{font-family:'Frank Ruhl Libre',serif;font-size:1.35em;color:var(--chag);font-weight:900;display:inline-block;margin-bottom:8px;text-shadow:0 0 30px var(--chag-glow);letter-spacing:.04em;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.5em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.05em;text-shadow:0 0 80px rgba(208,190,150,.24),0 0 140px rgba(208,190,150,.10);margin-bottom:8px;line-height:1.18;}
+.page-sub-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;color:var(--chag-lt);direction:rtl;letter-spacing:.08em;margin-bottom:10px;opacity:.78;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1em;color:var(--silver-dim);margin-bottom:24px;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.meta-box{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:30px 0 0;}
+.meta-item{font-family:'Cormorant Garamond',serif;font-size:.80em;padding:6px 14px;border-radius:12px;background:rgba(208,190,150,.07);color:var(--chag-lt);border:1px solid rgba(208,190,150,.20);letter-spacing:.05em;}
+.meta-item.warn{background:rgba(200,32,32,.10);color:#ff9a8a;border-color:rgba(200,32,32,.28);}
+.sec-div{display:flex;align-items:center;gap:26px;margin:76px 0 44px;padding:22px 30px;border-radius:8px;position:relative;overflow:hidden;color:var(--bok-lt);background:var(--bok-bg);border:1px solid var(--bok-bdr);}
+.sec-div::before{content:'';position:absolute;inset:0;opacity:.10;z-index:0;background:radial-gradient(ellipse at 20% 50%,currentColor 0%,transparent 60%);}
+.sec-num{font-family:'Frank Ruhl Libre',serif;font-size:3.2em;font-weight:900;opacity:.18;flex-shrink:0;z-index:1;}
+.sec-info{flex:1;display:flex;flex-direction:column;gap:6px;z-index:1;}
+.sec-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:700;direction:rtl;letter-spacing:.06em;}
+.sec-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;opacity:.70;line-height:1.5;}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:38px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-item em{color:var(--bok-lt);font-style:italic;}
+.crit-he{font-family:'Frank Ruhl Libre',serif;direction:rtl;color:var(--parchment);font-size:.98em;display:block;margin:8px 0;line-height:1.8;}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;white-space:nowrap;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.song-card{background:var(--layer);border-radius:10px;margin-bottom:40px;overflow:hidden;border:1px solid var(--bok-bdr);transition:border-color .3s,box-shadow .3s;}
+.song-card:hover{border-color:var(--bok);box-shadow:0 8px 32px rgba(0,0,0,.34),0 0 48px var(--bok-glow);}
+.card-top{display:flex;align-items:center;gap:20px;padding:18px 26px;background:rgba(0,0,0,.24);border-bottom:1px solid rgba(255,255,255,.06);}
+.card-num{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;font-weight:700;direction:rtl;display:flex;align-items:center;gap:10px;color:var(--parchment);}
+.card-sefira{font-size:2em;opacity:.30;font-weight:900;}
+.card-titles{flex:1;display:flex;flex-direction:column;gap:4px;}
+.card-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;font-weight:700;direction:rtl;letter-spacing:.04em;color:var(--bok-lt);}
+.card-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);}
+.card-priority{flex-shrink:0;}
+.priority-badge{font-size:.70em;padding:5px 12px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-weight:600;background:rgba(208,190,150,.14);color:var(--chag-lt);border:1px solid rgba(208,190,150,.30);}
+.card-body{display:grid;grid-template-columns:1.15fr 1.15fr .8fr;gap:0;border-bottom:1px solid rgba(255,255,255,.05);}
+.col{padding:24px 22px;border-right:1px solid rgba(255,255,255,.05);}
+.col:last-child{border-right:none;}
+.col-head{font-family:'Frank Ruhl Libre',serif;font-size:.82em;font-weight:700;color:var(--parch-dim);letter-spacing:.06em;margin-bottom:12px;text-transform:uppercase;}
+.col-text{font-size:.93em;line-height:1.75;color:var(--text);}
+.col-text strong{color:var(--ivory-dim);font-weight:600;}
+.col-text em{color:var(--silver);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:rgba(167,132,98,.09);color:var(--bok-lt);border:1px solid rgba(167,132,98,.22);}
+.maqam-tag{font-family:'Cormorant Garamond',serif;font-size:.84em;padding:6px 14px;border-radius:12px;background:rgba(143,167,181,.11);color:var(--acc-lt);border:1px solid rgba(143,167,181,.30);display:inline-block;margin-top:10px;}
+.source-row{display:flex;gap:14px;padding:16px 26px;background:rgba(0,0,0,.20);align-items:flex-start;}
+.source-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:2px;color:var(--bok);}
+.source-row > div{flex:1;display:flex;flex-direction:column;gap:6px;}
+.source-he{font-family:'Frank Ruhl Libre',serif;font-size:.88em;direction:rtl;color:var(--parchment);line-height:1.6;}
+.source-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:var(--silver-dim);line-height:1.55;}
+.verse-box{padding:16px 26px;display:flex;gap:14px;align-items:flex-start;background:rgba(167,132,98,.045);border-top:1px solid rgba(167,132,98,.10);}
+.verse-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:4px;color:var(--bok);}
+.verse-he{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;direction:rtl;line-height:1.75;flex:1;color:var(--bok-lt);}
+.info-box{background:rgba(167,132,98,.05);border:1px solid rgba(167,132,98,.22);border-left:4px solid var(--bok);border-radius:8px;padding:22px 26px;margin:32px 0;}
+.info-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:6px;}
+.info-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-bottom:12px;}
+.info-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.info-body strong{color:var(--ivory-dim);}
+.info-body em{color:var(--bok-lt);font-style:italic;}
+.section-block{margin-bottom:34px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--bok-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:rgba(167,132,98,.08);border:1px solid rgba(167,132,98,.20);border-radius:6px 6px 0 0;border-bottom:none;}
+.section-label-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:rgba(167,132,98,.08);border:1px solid rgba(167,132,98,.20);border-top:none;border-bottom:none;letter-spacing:.04em;}
+.perf-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.83em;color:rgba(196,200,204,.56);line-height:1.7;padding:12px 18px;background:rgba(0,0,0,.28);border-left:1px solid rgba(167,132,98,.20);border-right:1px solid rgba(167,132,98,.20);}
+.lyrics-block{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.22);border:1px solid rgba(167,132,98,.20);border-top:none;border-bottom:none;}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,125,133,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.piyut-ref{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;background:rgba(208,190,150,.045);border:1px solid rgba(167,132,98,.20);border-top:1px solid rgba(208,190,150,.14);border-radius:0 0 6px 6px;}
+.piyut-ref-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:3px;color:var(--chag-lt);}
+.piyut-ref-body{flex:1;font-size:.86em;line-height:1.75;color:var(--text);}
+.piyut-ref-body strong{color:var(--ivory-dim);}
+.piyut-ref-body em{color:var(--chag-lt);font-style:italic;}
+.chazarah-box{background:rgba(208,190,150,.055);border:1px solid rgba(208,190,150,.24);border-radius:8px;padding:18px 22px;margin:30px 0;}
+.chazarah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.20em;text-transform:uppercase;color:var(--chag-lt);margin-bottom:10px;opacity:.85;}
+.chazarah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;direction:rtl;color:var(--ivory);line-height:1.95;text-shadow:0 0 30px var(--chag-glow);}
+.chazarah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-top:8px;line-height:1.7;}
+.tikkun-box{background:linear-gradient(135deg,rgba(167,132,98,.09),rgba(7,9,11,.88));border:2px solid rgba(167,132,98,.30);border-radius:10px;padding:26px 28px;margin:38px 0;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver);margin-bottom:10px;}
+.tikkun-src{font-family:'Frank Ruhl Libre',serif;font-size:.80em;direction:rtl;color:var(--parch-dim);margin-bottom:16px;line-height:1.7;}
+.tikkun-body{font-size:.95em;color:var(--text);line-height:1.88;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--bok-lt);font-style:italic;}
+.suno-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:24px 28px;margin:38px 0;}
+.suno-title{font-family:'Cormorant Garamond',serif;font-size:.74em;letter-spacing:.20em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:14px;}
+.suno-field{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;color:var(--chag-lt);margin:18px 0 8px;opacity:.80;}
+.suno-body{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:rgba(196,200,204,.62);line-height:1.75;}
+.suno-lyr{font-family:'Cormorant Garamond',serif;font-size:.84em;color:rgba(196,200,204,.55);line-height:1.85;white-space:pre-wrap;}
+.closing-box{background:linear-gradient(135deg,rgba(208,190,150,.10),rgba(167,132,98,.07),rgba(7,9,11,.92));border:3px solid rgba(208,190,150,.30);padding:40px;margin-top:70px;margin-bottom:40px;text-align:center;border-radius:14px;}
+.closing-he{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--ivory);direction:rtl;margin-bottom:18px;text-shadow:0 0 40px var(--chag-glow);line-height:1.6;}
+.closing-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02em;color:var(--silver);margin-bottom:22px;line-height:1.85;}
+.closing-stats{font-family:'Frank Ruhl Libre',serif;font-size:.92em;color:var(--text);direction:rtl;line-height:2.2;text-align:right;max-width:820px;margin:0 auto;}
+.closing-stats strong{color:var(--chag-lt);}
+.footer{margin-top:80px;padding:44px 0;border-top:1px solid rgba(208,190,150,.14);text-align:center;color:var(--silver-dim);}
+.footer-he{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;direction:rtl;color:var(--chag-lt);margin-bottom:20px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--parch-dim);margin-bottom:24px;letter-spacing:.04em;line-height:1.9;}
+.footer p{font-size:.90em;line-height:1.9;max-width:920px;margin:0 auto 18px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;color:var(--chag-lt);direction:rtl;margin-top:24px;letter-spacing:.14em;text-shadow:0 0 30px var(--chag-glow);}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none !important;}}
+@media(max-width:760px){
+  .card-body{grid-template-columns:1fr;}
+  .col{border-right:none;border-bottom:1px solid rgba(255,255,255,.05);}
+  .col:last-child{border-bottom:none;}
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(208,190,150,.08);}
+  .page-he{font-size:1.7em;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,125,133,.14);padding-top:14px;margin-top:10px;}
+  .closing-he{font-size:1.2em;}
+  .wrap{padding:48px 22px 100px;}
+  .sec-div{gap:14px;padding:18px 20px;}
+  .sec-title-he{font-size:1.2em;}
+}</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">מִשְׁמְרוֹת הַמִּקְדָּשׁ · ד׳</div>
+    <div class="nav-logo-sub">Kohanim &amp; Leviim · Organisation · Karte 04 / 24</div>
+  </div>
+  <div class="nav-sec"><a href="#bikoret">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#karte">כַּרְטִיס ד׳</a></div>
+  <div class="nav-sec"><a href="#piyut">הַפִּיּוּט</a></div>
+  <div class="nav-sec"><a href="#tikkun">מַעֲשֵׂה הַתִּקּוּן</a></div>
+  <div class="nav-sec"><a href="#hearot">הוֹרָאוֹת בִּיצוּעַ</a></div>
+  <div class="nav-sec"><a href="#mekorot">מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<div class="page-header">
+  <div class="eyebrow">מִשְׁמְרוֹת הַמִּקְדָּשׁ · שַׁעַר הַמִּשְׁמָרוֹת · תּוֹר א׳ · כַּרְטִיס 04 / 24</div>
+  <div class="sefer-letter">ד</div>
+  <div class="page-he">הַמַּעֲמָדוֹת וְשִׁוְיוֹן הַמִּשְׁמָרוֹת בָּרְגָלִים</div>
+  <div class="page-sub-he">חֶסֶד · מַקָּאם עַגָ׳ם · מַעֲמָד · רֶגֶל · כֹּהֲנִים · לְוִיִּם · יִשְׂרָאֵל</div>
+  <div class="page-de">Chesed — Ma'amad und Regalim · Schnittstelle zwischen Dienstkörper und ganz Israel</div>
+  <p class="page-desc">
+    <strong>חֵלֶק כְּחֵלֶק יֹאכֵלוּ — Anteil für Anteil sollen sie essen.</strong> Diese Karte
+    schließt das Tor der Mischmarot und öffnet es zugleich nach außen. Karte 01 hat die Woche
+    gebaut, Karte 02 den Tag, Karte 03 die zweite Berufsgruppe. Hier kommt die Frage dazu, die alle
+    drei erst rechtfertigt: <em>wie kann das Opfer eines Menschen dargebracht werden, wenn er nicht
+    dabeisteht?</em> Die Antwort der Mischna ist organisatorisch, nicht fromm: zu jeder Wache gehört
+    ein <em>Ma'amad</em> aus Kohanim, Leviim und Jisraelim.
+    <br><br>
+    <strong>Zwei Betriebsarten.</strong> Im Normalbetrieb gilt die Wochenrotation. An den drei
+    Regalim gilt ein zweiter Modus: jeder Kohen, der kommt und dienen will, dient und teilt mit —
+    niemand sagt ihm, er solle warten, bis seine Wache dran ist. Das ist die
+    <em>Surge Capacity</em> des Fahrplans.
+    <br><br>
+    <strong>Und ihre Grenze.</strong> Die Gleichheit gilt nach Rambam <em>nur</em> für die
+    Festopfer und für die Verteilung von Lechem HaPanim und Schtei HaLechem. Nedarim, Nedawot und
+    Temidin bleiben auch am Fest bei der Wache, deren Zeit festgelegt ist. Der Vers, der die
+    Gleichheit trägt, trägt in derselben Zeile ihre Schranke — <em>לְבַד מִמְכָּרָיו עַל הָאָבוֹת</em>.
+    Der Pizmon dieses Liedes singt deshalb beides.
+  </p>
+  <div class="meta-box">
+    <span class="meta-item">סְפִירָה · חֶסֶד</span>
+    <span class="meta-item">מַקָּאם עַגָ׳ם</span>
+    <span class="meta-item">~68 BPM · Probenreferenz Assiya</span>
+    <span class="meta-item">Solo-Nylongitarre + Solostimme</span>
+    <span class="meta-item">Priorität: Schnittstelle</span>
+    <span class="meta-item">Tikkun-Handlung: genau eine</span>
+    <span class="meta-item warn">Nay: NEIN</span>
+    <span class="meta-item warn">Kein Raum — Ma'amad nicht im Mikdasch</span>
+    <span class="meta-item warn">Gleichheit nur für Festopfer und Brotverteilung</span>
+  </div>
+</div>
+
+<!-- ══ QUELLENPRÜFUNG — VOR DEM LIED ══ -->
+<div class="sec-div" id="bikoret">
+  <span class="sec-num">א</span>
+  <div class="sec-info">
+    <span class="sec-title-he">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung vor dem Lied</span>
+    <span class="sec-sub">Beide Leitstellen bestätigt · das Verbatim-Zitat präzisiert: es ist ein Tora-Vers und bei Rambam der Beleg für die Einschränkung, nicht für die Gleichheit</span>
+  </div>
+</div>
+
+<div class="crit-box">
+  <div class="crit-title">כׇּל מָקוֹר נִבְדַּק לְחוּד</div>
+  <div class="crit-title-de">Leitquelle: Mischna Ta'anit 4:2 · Rambam, Hilchot Klei HaMikdash 4:4–6. Beide bestätigt. Eine wichtige Präzisierung betrifft das Verbatim-Zitat selbst.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bestätigt</span><strong>Mischna Ta'anit 4:2 — Wortlaut und Stellenangabe.</strong>
+  Die Mischna lautet der Sache nach:
+  <span class="crit-he">אֵלּוּ הֵן מַעֲמָדוֹת — לְפִי שֶׁנֶּאֱמַר „צַו אֶת בְּנֵי יִשְׂרָאֵל … אֶת קָרְבָּנִי לַחְמִי", וְכִי הֵיאַךְ קׇרְבָּנוֹ שֶׁל אָדָם קָרֵב וְהוּא אֵינוֹ עוֹמֵד עַל גַּבָּיו? הִתְקִינוּ נְבִיאִים הָרִאשׁוֹנִים עֶשְׂרִים וְאַרְבַּע מִשְׁמָרוֹת. עַל כָּל מִשְׁמָר וּמִשְׁמָר הָיָה מַעֲמָד בִּירוּשָׁלַיִם שֶׁל כֹּהֲנִים, שֶׁל לְוִיִּם וְשֶׁל יִשְׂרְאֵלִים. הִגִּיעַ זְמַן הַמִּשְׁמָר לַעֲלוֹת — כֹּהֲנִים וּלְוִיִּם עוֹלִים לִירוּשָׁלַיִם, וְיִשְׂרָאֵל שֶׁבְּאוֹתוֹ מִשְׁמָר מִתְכַּנְּסִין לְעָרֵיהֶן וְקוֹרְאִין בְּמַעֲשֵׂה בְרֵאשִׁית.</span>
+  Der Schriftbeleg ist Bamidbar 28:2. Dieselbe Mischna wird in Ta'anit 27a im Bavli und in
+  Jeruschalmi Ta'anit 4:2 zitiert; die Stellenangabe <em>4:2</em> ist damit dreifach abgesichert.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bestätigt</span><strong>Rambam, Hilchot Klei HaMikdash 4:4–6 — als geschlossener Block.</strong>
+  <em>4:4</em> — die Mizwa: <span class="crit-he">וּמִצְוַת עֲשֵׂה לִהְיוֹת כָּל הַמִּשְׁמָרוֹת שָׁוִים בָּרְגָלִים, וְכָל שֶׁיָּבֹא מִן הַכֹּהֲנִים בָּרֶגֶל וְרָצָה לַעֲבֹד — עוֹבֵד וְחוֹלֵק עִמָּהֶם, וְאֵין אוֹמְרִין לוֹ „לֵךְ עַד שֶׁיַּגִּיעַ מִשְׁמָרְךָ".</span>
+  <em>4:5</em> — die Einschränkung, präzise wie im Fahrplan angekündigt: die Gleichheit gilt bei den
+  Festopfern und bei der Verteilung von Lechem HaPanim und Schtei HaLechem, <strong>aber Nedarim,
+  Nedawot und Temidin bringt auch am Fest nur die Wache dar, deren Zeit festgelegt ist</strong>.
+  <em>4:6</em> — eine feine, oft übersehene Trennung: die <em>Arbeit</em> am Lechem HaPanim bleibt
+  bei der festgelegten Wache, die Arbeit an den Schtei HaLechem steht allen Wachen offen. Verteilung
+  und Arbeit sind also nicht dasselbe. Die Karte hatte recht: der Rambam-Wortlaut zur Einschränkung
+  liegt vor und ist eindeutig.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">präzisiert — das Verbatim-Zitat ist ein Tora-Vers und belegt bei Rambam die Grenze</span><strong>חֵלֶק כְּחֵלֶק יֹאכֵלוּ = Dewarim 18:8.</strong>
+  Die Fahrplankarte führt den Satz ohne Herkunft. Er ist ein Schriftvers und lautet vollständig
+  <em>חֵלֶק כְּחֵלֶק יֹאכֵלוּ לְבַד מִמְכָּרָיו עַל הָאָבוֹת</em>. Entscheidend für dieses Lied:
+  Rambam zitiert ihn in 4:5 <strong>als Beleg für die Einschränkung</strong>, nicht für die
+  Gleichheit — und legt selbst aus: <em>Anteil für Anteil essen sie bei den Gemeinschaftsopfern,
+  und es gibt kein „Anteil für Anteil" bei den übrigen Dingen, die die Väter bereits untereinander
+  aufgeteilt und jeder Wache für ihre Woche festgelegt haben.</em> Wer nur die drei Wörter singt,
+  hört das Gegenteil dessen, was Rambam mit ihnen beweist. Der Pizmon führt den Halbvers deshalb
+  zeichengenau, setzt aber Rambams eigene Auslegung unmittelbar dahinter. Der Beleg der
+  <em>Gleichheit</em> ist bei Rambam ein anderer Vers: Dewarim 18:6.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Zweitbeleg geprüft</span><strong>Mischna Sukkah, Perek 5 (Bavli Sukkah 55b).</strong>
+  <em>An drei Zeiten im Jahr waren alle Mischmarot gleich bei den Emurim der Feste und bei der
+  Verteilung des Lechem HaPanim … die Wache, deren Zeit festgelegt ist, bringt Temidin, Nedarim,
+  Nedawot und die übrigen Gemeinschaftsopfer dar.</em> Damit steht die Regel <strong>samt ihrer
+  Grenze schon in der Mischna</strong> und nicht erst bei Rambam. Die Mischna-Nummer wird hier
+  bewusst <strong>nicht</strong> angegeben — der gedruckte Perek und das Bavli-Blatt sind der
+  sichere Anker; eine Einzelnummer wäre geraten. Gegengelesen über Mo'ed Katan 17b, das dieselbe
+  Mischna zitiert.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Zahlenprüfung</span><strong>24 und 3 — beide belegt, beide nicht behauptet.</strong>
+  <strong>24:</strong> die Mischna sagt <em>הִתְקִינוּ נְבִיאִים הָרִאשׁוֹנִים עֶשְׂרִים וְאַרְבַּע
+  מִשְׁמָרוֹת</em> und <em>עַל כָּל מִשְׁמָר וּמִשְׁמָר הָיָה מַעֲמָד</em>. Die Zahl steht also
+  ausdrücklich bei den <em>Mischmarot</em>; dass es ebenso viele Ma'amadot gab, folgt aus
+  „zu jeder einzelnen Wache" und wird im Lied genau so gesungen — als Zuordnung, nicht als
+  gezählte Liste. <strong>3:</strong> die Regalim sind als <em>בְּשָׁלֹשׁ רְגָלִים</em> belegt
+  (Mischna Sukkah, Perek 5 · Sifre zu Dewarim 18 · Rambam <em>בָּרְגָלִים</em>). Beide Zahlen
+  stehen als Wort, nicht als Ziffer. <strong>Nicht behauptet</strong> wird eine Kopfzahl der
+  Ma'amad-Leute; die im Jeruschalmi überlieferte Angabe zu einem Ma'amad-Umfang bleibt außen vor,
+  weil sie im Bavli-Bestand dieser Karte keine Entsprechung hat.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Rollengrenze geprüft</span><strong>Ma'amad ≠ Mischmar.</strong>
+  Der <em>Mischmar</em> ist die diensthabende Wache der Kohanim — sie <em>arbeitet</em>. Der
+  <em>Ma'amad</em> ist die Repräsentationsschicht aus Kohanim, Leviim und Jisraelim — sie
+  <em>steht dabei</em>. Die Mischna baut die Unterscheidung in ihre eigene Begründung ein:
+  <em>עוֹמֵד עַל גַּבָּיו</em>. Der Piyut zeigt sie an dieser Wendung und nicht als Definition:
+  <em>זֶה עוֹבֵד וְזֶה עוֹמֵד עַל גַּבָּיו</em>. Ebenfalls getrennt: die Gleichheit am Regel
+  betrifft <strong>Kohanim</strong> — Rambam leitet das in 4:6 eigens ab, weil es im Mikdasch
+  keine Gaben gibt, die von anderen gegessen würden.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Raumprüfung</span><strong>Kein Raum — und die Ma'amad-Leute sind ausdrücklich nicht alle im Mikdasch.</strong>
+  Die Mischna sagt es selbst: Kohanim und Leviim steigen nach Jeruschalajim hinauf, die Jisraelim
+  jener Wache <em>versammeln sich in ihren Städten</em> und lesen im Werk der Schöpfung. Der Piyut
+  beginnt deshalb bewusst außerhalb — mit einem Mann in seiner Stadt. Kein Kammername, keine
+  Lischkah, kein Grundriss.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Korbanot-Abgrenzung</span><strong>Lechem HaPanim und Schtei HaLechem nur als Verteilungsgegenstand.</strong>
+  Es kommt kein Backvorgang, keine Anordnung auf dem Tisch, kein Zeitfenster und keine
+  Opfermechanik vor. <em>נְדָרִים וּנְדָבוֹת וּתְמִידִין</em> werden ausschließlich als
+  <em>Zuständigkeitsangabe</em> genannt — wer sie darbringt, nicht wie. Die Korban-Mechanik liegt
+  im separaten Korbanot-Projekt und wird nicht dupliziert.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bewusste Auslassung, hier benannt</span><strong>Was nicht ins Lied gehört, obwohl es in denselben Quellen steht.</strong>
+  Die Aggada <em>אִלְמָלֵא מַעֲמָדוֹת לֹא נִתְקַיְּמוּ שָׁמַיִם וָאָרֶץ</em> (Ta'anit 27b; die
+  Zuschreibung schwankt zwischen R. Ami und R. Assi) ist geprüft und <strong>bewusst nicht
+  vertont</strong> — sie ist eine theologische Aussage über die Welt, diese Karte aber eine
+  Organisationskarte, und die Zuschreibung ist nicht eindeutig. Ebenfalls ausgelassen: die
+  Fastenordnung der Ma'amad-Leute (Ta'anit 4:3 und 2:6–7, teils Karte 02) und die Ma'amad-Kalender
+  in Ta'anit 4:5.</div>
+</div>
+
+<!-- ══ FAHRPLAN-RÜCKBEZUG ══ -->
+<div class="sec-div" id="karte">
+  <span class="sec-num">ב</span>
+  <div class="sec-info">
+    <span class="sec-title-he">שַׁעַר הַמִּשְׁמָרוֹת — Tor I · der geprüfte Bestand der Fahrplankarte</span>
+    <span class="sec-sub">Tor I · Mischmarot — Wochenrotation, Batei Av und Repräsentation · vierte und letzte Karte des Tores · Keter · Chochmah · Bina · Chesed</span>
+  </div>
+</div>
+
+<div class="song-card">
+  <div class="card-top">
+    <div class="card-num"><span class="card-sefira">ד</span>חֶסֶד</div>
+    <div class="card-titles">
+      <span class="card-title-he">הַמַּעֲמָדוֹת וְשִׁוְיוֹן הַמִּשְׁמָרוֹת בָּרְגָלִים</span>
+      <span class="card-title-de">Ma'amad und Regalim · Schnittstelle zwischen Dienstkörper und ganz Israel</span>
+    </div>
+    <div class="card-priority"><span class="priority-badge">Schnittstelle</span></div>
+  </div>
+  <div class="card-body">
+    <div class="col">
+      <div class="col-head">Halacha &amp; Quellenkern</div>
+      <p class="col-text">Mischna Ta'anit verbindet jede Mischmarah mit einem entsprechenden
+      <em>Ma'amad</em> aus Kohanim, Leviten und Israeliten, der die Gemeinde beim öffentlichen
+      Dienst repräsentiert. Wenn die Woche der Wache kommt, steigen Kohanim und Leviten nach
+      Jeruschalajim hinauf; die Israeliten des Ma'amad haben ihre eigene Ordnung.
+      <br><br>Zusätzlich gilt an den drei Regalim eine Sonderregel: die priesterlichen Wachen
+      erhalten für die <strong>festbezogenen</strong> Dienste grundsätzlich gleichen Zugang, während
+      reguläre, bereits durch die Wochenrotation festgelegte Aufgaben nicht einfach aufgehoben
+      werden. Rambam nennt die Grenze namentlich: <em>Nedarim, Nedawot und Temidin</em> bleiben auch
+      am Fest bei der Wache, deren Zeit festgelegt ist. Damit besitzt die Organisation sowohl
+      Normalbetrieb als auch einen Feiertagsmodus.</p>
+    </div>
+    <div class="col">
+      <div class="col-head">Organisation &amp; heutiger Tikkun</div>
+      <p class="col-text">Diese Karte verhindert zwei Extreme: der Tempel ist weder ein
+      abgeschlossener Berufsapparat ohne Israel, noch löst ein Fest sämtliche Dienstpläne auf. Der
+      <em>Ma'amad</em> bildet die Repräsentationsschnittstelle; die Regalim bilden den
+      Ausnahmebetrieb mit vergrößertem Personalzugang — im Fahrplan als
+      <strong>„Surge Capacity"</strong> beschrieben, aber immer mit der halachischen Einschränkung,
+      welche Aufgaben tatsächlich gemeinsam werden.
+      <br><br>Für die Projektarchitektur schließt diese Karte Tor I ab: Woche (01) → Tag (02) →
+      zweite Berufsgruppe (03) → Anbindung ganz Israels und Ausnahmebetrieb (04).
+      <br><br><strong>Tikkun-Handlung — genau eine:</strong> Lies Mischna Ta'anit 4:2 und notiere die
+      drei Gruppen Kohanim · Leviim · Jisraelim nebeneinander.</p>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">מַעֲמָד</span><span class="mitzva-tag">רֶגֶל</span>
+        <span class="mitzva-tag">כֹּהֲנִים</span><span class="mitzva-tag">לְוִיִּם</span>
+        <span class="mitzva-tag">יִשְׂרָאֵל</span>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">סְפִירָה · מַקָּאם · תֶּמְפּוֹ</div>
+      <p class="col-text"><strong>חֶסֶד · עַגָ׳ם</strong><br>
+      Chesed ist die Bewegung nach außen — das Hinausreichen über den eigenen Zuständigkeitsbereich.
+      Genau das tut diese Karte zweimal: der Ma'amad reicht bis in die Städte hinaus, und das Fest
+      öffnet den Dienst für jeden Kohen, der kommt. Ajam trägt das offen, warm und großzügig; es ist
+      der hellste Modus dieses Tores.
+      <br><br><strong>Die Sefirah bestimmt den Maqam.</strong> Chesed → <em>Ajam</em> — nicht Rast.
+      Die inhaltliche Farbe entsteht ausschließlich über Register, Artikulation, Dichte und Dynamik.
+      Für diese Karte heißt das: offen und ruhig, aber nicht weich — die Großzügigkeit dieser Karte
+      hat eine sehr scharfe Grenze, und die Grenze wird ebenso gesungen wie die Öffnung.</p>
+      <span class="maqam-tag">Ajam · ~68 BPM Probenreferenz · die offene Hand, die trotzdem zählt</span>
+    </div>
+  </div>
+  <div class="source-row">
+    <span class="source-tag">מָקוֹר</span>
+    <div>
+      <span class="source-he">מִשְׁנָה תַּעֲנִית ד׳:ב׳ · תַּעֲנִית כ״ז ע״א · יְרוּשַׁלְמִי תַּעֲנִית ד׳:ב׳ · רמב״ם הלכות כְּלֵי הַמִּקְדָּשׁ ד׳:ד׳–ו׳ · דְּבָרִים י״ח:ו׳–ח׳ · בְּמִדְבָּר כ״ח:ב׳ · מִשְׁנָה סֻכָּה פֶּרֶק ה׳ · סֻכָּה נ״ה ע״ב · מוֹעֵד קָטָן י״ז ע״ב</span>
+      <span class="source-de">Mischna Ta'anit 4:2 · Bavli Ta'anit 27a · Jeruschalmi Ta'anit 4:2 · Rambam, Hilchot Klei HaMikdash 4:4–6 · Dewarim 18:6–8 · Bamidbar 28:2 · Mischna Sukkah, Perek 5 · Bavli Sukkah 55b · Bavli Mo'ed Katan 17b</span>
+    </div>
+  </div>
+  <div class="verse-box">
+    <span class="verse-tag">כָּתוּב</span>
+    <span class="verse-he">דְּבָרִים י״ח:ח׳ — „חֵלֶק כְּחֵלֶק יֹאכֵלוּ, לְבַד מִמְכָּרָיו עַל הָאָבוֹת"<br><span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:#787d85;direction:ltr;display:block;margin-top:6px;">Anteil für Anteil sollen sie essen — abgesehen von dem, was die Väter untereinander vereinbart haben. Bei Rambam (Klei HaMikdash 4:5) ist dieser Vers der Beleg für die <em>Einschränkung</em>. Siehe Quellenprüfung.</span></span>
+  </div>
+</div>
+
+<!-- ══ DER PIYUT ══ -->
+<div class="sec-div" id="piyut">
+  <span class="sec-num">ג</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הַפִּיּוּט — שִׁבְעָה חֲלָקִים</span>
+    <span class="sec-sub">Original-Piyut · Petichah · Beit Alef · Beit Bet · Pizmon (3×) · Gescher · Si · Coda · Maqam Ajam · Probenreferenz ~68 BPM · deutsche Übersetzung zeilenparallel</span>
+  </div>
+</div>
+
+<div class="chazarah-box">
+  <div class="chazarah-tag">פִּזְמוֹן · Der tragende Satz — dreimal, unverändert</div>
+  <div class="chazarah-he">חֵלֶק כְּחֵלֶק יֹאכֵלוּ — בְּקָרְבְּנוֹת הַצִּבּוּר,<br>וּבִשְׁאָר הַדְּבָרִים כָּל מִשְׁמָר בְּשַׁבַּתּוֹ.</div>
+  <div class="chazarah-de">Anteil für Anteil sollen sie essen — bei den Gemeinschaftsopfern, / und bei den übrigen Dingen jede Wache in ihrer Woche.
+  <br><br>Zeile 1 beginnt mit dem <em>Verbatim-Zitat</em> der Karte, zeichengenau und ungekürzt;
+  was nach dem Gedankenstrich folgt, ist Rambams eigene Auslegung desselben Verses in
+  Klei HaMikdash 4:5 und steht dort fast wortgleich. Der Pizmon trägt damit die Öffnung
+  <strong>und</strong> ihre Grenze in einem Atemzug — das ist der Grund, warum diese Karte trotz
+  Chesed nicht schwärmerisch klingt. Dreimal gesungen: nach Beit Alef, nach Beit Bet und nach dem
+  Si. Zäsur vor dem Gedankenstrich, zweite Zeile eine Spur ruhiger, kein Melisma auf
+  <em>בְּשַׁבַּתּוֹ</em>.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">א · פְּתִיחָה — Petichah · einer steht weit weg und ist trotzdem eingetragen</div>
+  <div class="section-label-de">[OPENING — Maqam Ajam, solo nylon-string guitar, solo male voice, middle register, open and unhurried, unmeasured — a man standing in his own town, far from the gate, whose name is nevertheless on this week's list; he opens a book and reads the account of creation]</div>
+  <div class="perf-note">Gitarre allein zwei Takte, dann Stimme, mittlere Lage, <em>mp</em>. Ajam ist
+  hier offen, aber nicht feierlich: die Petichah ist eine Beobachtung, kein Trost. Zeile 1 ohne
+  Nachdruck auf <em>רָחוֹק</em>. Zeile 2 trägt den einzigen Widerspruch der Strophe und wird
+  trotzdem ruhig gesungen. Zeile 3 im Sprechduktus, auf <em>בְרֵאשִׁית</em> ein offener Halteton,
+  dann Stille.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">אִישׁ עוֹמֵד בְּעִירוֹ, רָחוֹק מִן הַשַּׁעַר,</span>
+      <span class="line">וּשְׁמוֹ כָּתוּב בַּמַּעֲמָד שֶׁל הַשָּׁבוּעַ הַזֶּה,</span>
+      <span class="line">וְהוּא פּוֹתֵחַ סֵפֶר וְקוֹרֵא בְּמַעֲשֵׂה בְרֵאשִׁית.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Ein Mann steht in seiner Stadt, weit weg vom Tor,</span>
+      <span class="line">und sein Name steht im Ma'amad dieser Woche,</span>
+      <span class="line">und er schlägt ein Buch auf und liest im Werk der Schöpfung.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original, aber jedes Element belegt.</strong> Mischna
+    Ta'anit 4:2: die Jisraelim jener Wache, die nicht hinaufsteigen,
+    <em>מִתְכַּנְּסִין לְעָרֵיהֶן וְקוֹרְאִין בְּמַעֲשֵׂה בְרֵאשִׁית</em>. Daher die Stadt, das
+    Buch und die Schöpfungslesung. Das Bild folgt dem Vorschlag der Fahrplankarte (jemand steht weit
+    weg und ist trotzdem eingetragen).
+    <br><strong>Raumregel eingehalten:</strong> die Petichah spielt ausdrücklich
+    <em>außerhalb</em> des Mikdasch und nennt keinen Raum — <em>הַשַּׁעַר</em> steht hier als
+    Entfernungsangabe, nicht als Bauteil. Die Petichah <strong>erklärt nichts</strong>: weder
+    <em>Ma'amad</em> noch <em>Mischmar</em> werden definiert, beides beginnt erst in Abschnitt II.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ב · בֵּית א — Beit Alef · was organisatorisch tatsächlich geschieht</div>
+  <div class="section-label-de">[VERSE I — Mishnah Ta'anit 4:2 — how can a man's offering be brought while he is not standing over it? therefore the early prophets established twenty-four watches, and over each watch a ma'amad of priests, Levites and Israelites, mf, plainly narrated]</div>
+  <div class="perf-note">Vier Zeilen im Grundpuls, <em>mf</em>, ohne Rubato. Zeile 1 ist eine echte
+  Frage und wird als Frage phrasiert — steigende Wendung auf <em>גַּבָּיו</em>, dann kurze Pause;
+  sie ist die Begründung des ganzen Systems und wird trotzdem sachlich genommen. Zeile 3 zählt drei
+  Gruppen auf: je ein Anschlag, gleiches Gewicht, keine Steigerung zur dritten hin. Zeile 4 ist die
+  Rollengrenze und wird <strong>ohne Emphase</strong> gesungen. Danach unmittelbar der Pizmon.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וְכִי הֵיאַךְ קֹרְבָּנוֹ שֶׁל אָדָם קָרֵב וְהוּא אֵינוֹ עוֹמֵד עַל גַּבָּיו?</span>
+      <span class="line">עַל כֵּן הִתְקִינוּ נְבִיאִים הָרִאשׁוֹנִים עֶשְׂרִים וְאַרְבַּע מִשְׁמָרוֹת,</span>
+      <span class="line">וְעַל כָּל מִשְׁמָר וּמִשְׁמָר מַעֲמָד שֶׁל כֹּהֲנִים וּלְוִיִּם וְיִשְׂרְאֵלִים,</span>
+      <span class="line">וְהַמַּעֲמָד אֵינֶנּוּ הַמִּשְׁמָר — זֶה עוֹבֵד וְזֶה עוֹמֵד עַל גַּבָּיו.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und wie kann das Opfer eines Menschen dargebracht werden, wenn er nicht dabeisteht?</span>
+      <span class="line">Darum setzten die früheren Propheten vierundzwanzig Wachen ein,</span>
+      <span class="line">und über jede einzelne Wache einen Ma'amad aus Kohanim und Leviim und Jisraelim,</span>
+      <span class="line">und der Ma'amad ist nicht die Wache — der eine arbeitet, der andere steht dabei.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Zeilen 1–3: Mischna Ta'anit 4:2 — nahezu wörtlich.</strong>
+    Anpassungen, jede genannt: <em>וְכִי הֵיאַךְ … קָרֵב</em> → <em>וְכִי אֵיךְ קָרֵב</em>
+    (Silbenglättung, kein Sinnwechsel) · <em>הָיָה מַעֲמָד בִּירוּשָׁלַיִם</em> in Zeile 3 auf
+    <em>מַעֲמָד</em> gekürzt, weil die Ortsangabe erst im Gescher gebraucht wird und die
+    Raumregel dieser Karte keinen Ort im Mikdasch zulässt · die Aufzählung
+    <em>שֶׁל כֹּהֲנִים, שֶׁל לְוִיִּם וְשֶׁל יִשְׂרְאֵלִים</em> ist zu einer Atemgruppe
+    zusammengezogen. Der Schriftbeleg der Mischna (Bamidbar 28:2) wird <strong>nicht</strong>
+    zitiert, weil er im Zusammenhang mit dem Tetragramm steht und die Karte ihn nicht braucht.
+    <br><strong>Zeile 4 ist original</strong> und trägt die Rollengrenze — gebaut aus der Wendung
+    der Mischna selbst (<em>עוֹמֵד עַל גַּבָּיו</em>), damit sie zeigt statt zu dozieren.
+    <br><strong>Zur Zahl:</strong> <em>עֶשְׂרִים וְאַרְבַּע</em> steht in der Mischna bei den
+    <em>Mischmarot</em>; das Lied singt sie deshalb dort und nicht bei den Ma'amadot. Dass es
+    ebenso viele Ma'amadot gab, sagt Zeile 3 als Zuordnung (<em>über jede einzelne Wache</em>) und
+    nicht als zweite Zählung.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ג · בֵּית ב — Beit Bet · der Feiertagsmodus und seine Grenze</div>
+  <div class="section-label-de">[VERSE II — Rambam, Klei HaMikdash 4:4–5 — at the three pilgrimage festivals all the watches are equal; whoever comes and wishes to serve, serves and shares, and no one tells him to wait for his own week — but vows, freewill offerings and the daily offerings stay with the watch whose time is fixed, mf, the last line dry and hard]</div>
+  <div class="perf-note">Zeilen 1–3 sind die weiteste Öffnung des ganzen Tores und dürfen
+  <em>etwas</em> voller klingen — aber <strong>nicht lauter</strong>. Zeile 3 gibt eine wörtliche
+  Rede wieder und wird fast gesprochen. <strong>Zeile 4 ist der Bruch:</strong> Tempo hält, Dynamik
+  fällt auf <em>mp</em>, die Konsonanten werden hart. Die drei Begriffe bekommen je einen Anschlag,
+  ohne Legato — hier zählt der Text auf, was <em>nicht</em> gleich wird. Danach der Pizmon zum
+  zweiten Mal, <em>mf</em>, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">בְּשָׁלֹשׁ רְגָלִים כָּל הַמִּשְׁמָרוֹת שָׁוִים,</span>
+      <span class="line">וְכָל כֹּהֵן שֶׁבָּא וְרָצָה לַעֲבֹד — עוֹבֵד וְחוֹלֵק עִמָּהֶם,</span>
+      <span class="line">וְאֵין אוֹמְרִים לוֹ: לֵךְ עַד שֶׁיַּגִּיעַ מִשְׁמָרְךָ.</span>
+      <span class="line">אֲבָל נְדָרִים וּנְדָבוֹת וּתְמִידִין — לַמִּשְׁמָר שֶׁזְּמַנּוֹ קָבוּעַ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">An den drei Regalim sind alle Wachen gleich,</span>
+      <span class="line">und jeder Kohen, der kommt und dienen will — dient und teilt mit ihnen,</span>
+      <span class="line">und man sagt ihm nicht: geh, bis deine Wache an der Reihe ist.</span>
+      <span class="line">Aber Nedarim und Nedawot und Temidin — der Wache, deren Zeit festgelegt ist.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Zeilen 1–3: Rambam, Klei HaMikdash 4:4 — nahezu wörtlich</strong>
+    (<em>וְכָל שֶׁיָּבֹא מִן הַכֹּהֲנִים בָּרֶגֶל וְרָצָה לַעֲבֹד עוֹבֵד וְחוֹלֵק עִמָּהֶם,
+    וְאֵין אוֹמְרִין לוֹ לֵךְ עַד שֶׁיַּגִּיעַ מִשְׁמָרְךָ</em>). <em>כָּל שֶׁיָּבֹא מִן
+    הַכֹּהֲנִים בָּרֶגֶל</em> ist zu <em>כָּל כֹּהֵן שֶׁבָּא</em> gekürzt, weil Zeile 1 das Fest
+    bereits nennt. <strong>Zeile 4: Klei HaMikdash 4:5</strong>, ebenfalls nahezu wörtlich
+    (<em>אֲבָל נְדָרִים וּנְדָבוֹת וּתְמִידִין אֵין מַקְרִיבִין אוֹתָן אֶלָּא מִשְׁמָר שֶׁזְּמַנּוֹ
+    קָבוּעַ וַאֲפִלּוּ בָּרֶגֶל</em>); das Verb ist ausgespart, weil die Zeile eine
+    Zuständigkeitsangabe ist und keine Opferhandlung beschreiben soll — <em>Korbanot-Abgrenzung</em>.
+    <br><strong>Zur Zahl drei:</strong> als Wort ausgeschrieben und durch Mischna Sukkah, Perek 5
+    (<em>בִּשְׁלֹשָׁה פְּרָקִים בַּשָּׁנָה</em>) sowie Rambams <em>בָּרְגָלִים</em> gedeckt.
+    <br><strong>Bewusst nicht gesungen:</strong> die Feinheit aus 4:6 — Verteilung des Lechem
+    HaPanim für alle, <em>Arbeit</em> am Lechem HaPanim nur für die festgelegte Wache, Arbeit an den
+    Schtei HaLechem für alle. Sie steht in der Quellenprüfung; im Lied wäre sie eine vierte Ebene
+    und hätte die Strophe überladen.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ד · פִּזְמוֹן — Pizmon · dreimal, unverändert</div>
+  <div class="section-label-de">[REFRAIN ×3 — Deuteronomy 18:8 with Rambam's own reading — portion like portion they shall eat, in the public offerings; and in the rest, each watch in its own week, mf, same each time, no build]</div>
+  <div class="perf-note">Der Pizmon steht nach Beit Alef, nach Beit Bet und nach dem Si — dreimal,
+  jedes Mal identisch, <em>mf</em>. Deutliche Zäsur vor dem Gedankenstrich: die drei Zitatwörter
+  stehen frei, dann kommt die Auslegung. Zweite Zeile eine Spur ruhiger und deutlich artikuliert —
+  sie ist die Schranke, und wer sie verschleift, singt eine Karte, die es nicht gibt. Kein Melisma,
+  keine Steigerung von Mal zu Mal.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">חֵלֶק כְּחֵלֶק יֹאכֵלוּ — בְּקֹרְבְּנוֹת הָרֶגֶל,</span>
+      <span class="line">וּבִשְׁאָר הַדְּבָרִים כָּל מִשְׁמָר בְּשָׁבוּעוֹ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Anteil für Anteil sollen sie essen — bei den Gemeinschaftsopfern,</span>
+      <span class="line">und bei den übrigen Dingen jede Wache in ihrer Woche.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Zeile 1, erste drei Wörter: Verbatim-Zitat der Karte,
+    zeichengenau</strong> — <em>חֵלֶק כְּחֵלֶק יֹאכֵלוּ</em>, Dewarim 18:8. Kein Wort geändert,
+    keines ergänzt, keines weggelassen. Was nach dem Gedankenstrich folgt, ist
+    <strong>keine Erweiterung des Verses</strong>, sondern Rambams Auslegung in Klei HaMikdash 4:5:
+    <em>כְּלוֹמַר, חֵלֶק כְּחֵלֶק יֹאכֵלוּ בְּקָרְבְּנוֹת הַצִּבּוּר, וְאֵין חֵלֶק כְּחֵלֶק
+    בִּשְׁאָר הַדְּבָרִים שֶׁכְּבָר חִלְּקוּ אוֹתָם הָאָבוֹת וּקְבָעוּם כָּל מִשְׁמָר וּמִשְׁמָר
+    בְּשַׁבַּתּוֹ</em>. Zeile 2 zieht diesen Nachsatz zusammen und behält seine Schlusswendung
+    wörtlich.
+    <br><strong>Warum der Pizmon so gebaut ist:</strong> der Halbvers allein sagt gesungen das
+    Gegenteil dessen, was Rambam mit ihm beweist — bei ihm ist <em>לְבַד מִמְכָּרָיו עַל הָאָבוֹת</em>
+    der Beleg für die <em>Einschränkung</em>. Der Pizmon trägt deshalb beides. Siehe Quellenprüfung.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ה · גֶּשֶׁר — Gescher · מָה נַעֲשֶׂה עַכְשָׁו</div>
+  <div class="section-label-de">[VERSE III — the bridge — read one mishnah in tractate Ta'anit and write the three groups side by side: priests, Levites, Israelites — and leave none of them out, mp, slower]</div>
+  <div class="perf-note">Tempo eine Spur zurück, <em>mp</em>. Zeile 1 ist eine echte Frage —
+  steigende Wendung auf <em>רֶגֶל</em>, dann Pause. Zeile 3 sachlich. <strong>Zeile 4 ist der
+  einzige Ort dieses Liedes, an dem drei Wörter allein stehen dürfen</strong>: je ein Anschlag,
+  gleiches Gewicht, deutlich getrennt, keine Verzierung auf dem dritten. Der Nachsatz danach knapp
+  und leise.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְאֵין מַעֲמָד וְאֵין רֶגֶל?</span>
+      <span class="line">נִקְרָא מִשְׁנָה אַחַת בְּמַסֶּכֶת תַּעֲנִית,</span>
+      <span class="line">וְנִכְתֹּב שְׁלֹשָׁה טוּרִים זֶה בְּצַד זֶה:</span>
+      <span class="line">כֹּהֲנִים · לְוִיִּם · יִשְׂרְאֵלִים — וְלֹא נַחְסִיר אֶחָד.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, da es keinen Ma'amad gibt und kein Fest?</span>
+      <span class="line">Wir lesen eine einzige Mischna im Traktat Ta'anit,</span>
+      <span class="line">und wir schreiben drei Spalten nebeneinander:</span>
+      <span class="line">Kohanim · Leviim · Jisraelim — und wir lassen keine aus.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Genau eine Tikkun-Handlung, wörtlich aus der
+    Fahrplankarte:</strong> Mischna Ta'anit 4:2 lesen und die drei Gruppen Kohanim · Leviim ·
+    Jisraelim nebeneinander notieren. Es ist eine <strong>Lern- und Ordnungshandlung</strong>, keine
+    simulierte Tempel-Avodah: es wird gelesen und geschrieben, nichts nachgestellt.
+    <br><em>נִקְרָא מִשְׁנָה אַחַת</em> ist bewusst so formuliert — eine Mischna, nicht ein
+    Kapitel; die Handlung ist klein und abgeschlossen. Die Reihenfolge der drei Gruppen folgt der
+    Mischna und wird nicht umgestellt. <strong>Keine Zahl im Gesang außer der ausgeschriebenen
+    Drei</strong>, die hier die Spalten zählt und nicht die Personen.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ו · שִׂיא — Si · Organisation wird Verantwortung</div>
+  <div class="section-label-de">[VERSE IV — first person, restrained — even if I am far away and do not go up, I am still written in the third column; not because I brought something, but because I stood by, mf, not pathetic]</div>
+  <div class="perf-note">Wechsel in die erste Person, <em>mf</em>, wieder im Grundpuls. Der
+  gefährlichste Abschnitt der Karte: hier könnte Chesed sentimental werden. Er darf es nicht.
+  Zeile 2 sachlich, fast beiläufig — <em>die dritte Spalte</em> ist eine Ortsangabe im Formular,
+  kein Trost. Zeile 3 mit deutlicher Zäsur vor <em>אֶלָּא</em>; kein Nachdruck auf
+  <em>עָמַדְתִּי</em>. Zeile 4 knapp; auf <em>בָּעֲבוֹדָה</em> ein abgesetzter Ton. Danach der
+  Pizmon zum dritten und letzten Mal, <em>mf</em>, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וַאֲנִי, אִם אֲנִי רָחוֹק וְאֵינִי עוֹלֶה,</span>
+      <span class="line">עוֹד אֲנִי כָּתוּב בַּטּוּר הַשְּׁלִישִׁי,</span>
+      <span class="line">וְלֹא מִפְּנֵי שֶׁהֵבֵאתִי דָּבָר, אֶלָּא מִפְּנֵי שֶׁעָמַדְתִּי;</span>
+      <span class="line">וּמִי שֶׁעוֹמֵד — אַחְרַאי גַּם כְּשֶׁיָּדָיו אֵינָן בָּעֲבוֹדָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und ich: auch wenn ich fern bin und nicht hinaufsteige,</span>
+      <span class="line">stehe ich immer noch in der dritten Spalte,</span>
+      <span class="line">und nicht, weil ich etwas gebracht hätte, sondern weil ich dabeistand;</span>
+      <span class="line">und wer dabeisteht — trägt Verantwortung, auch wenn seine Hände nicht im Dienst sind.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original.</strong> Der Abschnitt zieht die Konsequenz aus
+    der Begründung der Mischna: wenn ein Opfer nicht dargebracht werden kann, ohne dass jemand
+    dabeisteht, dann ist <em>Dabeistehen</em> selbst eine Funktion und keine Zuschauerrolle.
+    <em>הַטּוּר הַשְּׁלִישִׁי</em> greift den Gescher auf — die dritte Spalte ist die der
+    Jisraelim, in der Reihenfolge der Mischna.
+    <br><strong>Kein Gottesname</strong>, kein Zukunftsbezug, keine Maschiach-Nennung. Bewusst
+    <em>nicht</em> verwendet: die Aggada aus Ta'anit 27b über den Bestand von Himmel und Erde — sie
+    stünde genau hier, ist aber eine theologische Aussage in einer Organisationskarte und in der
+    Zuschreibung nicht eindeutig (siehe Quellenprüfung).</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ז · קוֹדָה — Coda · Übergabe an Karte 05</div>
+  <div class="section-label-de">[CLOSING — five words, spoken almost, one attack and silence — and now, from the equal, to the head]</div>
+  <div class="perf-note">Fünf Wörter. Gitarre setzt aus; die Zeile steht allein. Kein Ritardando —
+  aber anders als in Karte 01 darf der letzte Ton hier <strong>zur Finalis geführt</strong> werden:
+  Chesed ist eine der auflösenden Sefirot, und diese Karte schließt Tor I ab. Danach mindestens drei
+  Sekunden Stille. Die Coda öffnet Tor II: von der Gleichheit zur Befehlskette.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וְעַכְשָׁו מִן הַשָּׁוֶה — אֶל הָרֹאשׁ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und jetzt: vom Gleichen — zum Haupt.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original, fünf Wörter, reicht an Karte 05
+    weiter</strong> (כֹּהֵן גָּדוֹל וּסְגָן · Gevurah · Maqam Hijaz) und damit zugleich von Tor I
+    nach Tor II. Die Coda <strong>greift dem nicht vor</strong>: sie nennt weder Kohen Gadol noch
+    Segan, sondern nur die Richtung. <em>הָרֹאשׁ</em> steht hier unbestimmt für die Spitze der
+    Kette und behauptet keinen Titel.</div>
+  </div>
+</div>
+
+<!-- ══ TIKKUN ══ -->
+<div class="sec-div" id="tikkun">
+  <span class="sec-num">ד</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מַעֲשֵׂה הַתִּקּוּן — genau eine Handlung</span>
+    <span class="sec-sub">Lern- und Ordnungshandlung · ausführbar, mit Verb und Objekt · keine simulierte Tempel-Avodah</span>
+  </div>
+</div>
+
+<div class="tikkun-box">
+  <div class="tikkun-title-he">קְרִיאַת מִשְׁנָה אַחַת וּכְתִיבַת שְׁלֹשָׁה טוּרִים זֶה בְּצַד זֶה</div>
+  <div class="tikkun-title-de">Lies Mischna Ta'anit 4:2 und notiere die drei Gruppen Kohanim · Leviim · Jisraelim nebeneinander</div>
+  <div class="tikkun-src">מִשְׁנָה תַּעֲנִית ד׳:ב׳ · בְּמִדְבָּר כ״ח:ב׳ · רמב״ם הלכות כְּלֵי הַמִּקְדָּשׁ ד׳:ד׳–ו׳</div>
+  <div class="tikkun-body">
+    <strong>Die Handlung, in drei Schritten:</strong>
+    <br>
+    <strong>1 · Eine Mischna lesen.</strong> Ta'anit 4:2, ganz, von der Frage bis zur
+    Schöpfungslesung. Nicht das Kapitel, nicht den Talmud dazu — <em>eine</em> Mischna. Sie ist kurz
+    genug, um sie zweimal zu lesen, und das ist empfehlenswert.
+    <br>
+    <strong>2 · Drei Spalten schreiben.</strong> Auf ein Blatt drei Spalten nebeneinander:
+    <em>Kohanim</em> · <em>Leviim</em> · <em>Jisraelim</em>. In der Reihenfolge der Mischna, nicht
+    nach Wichtigkeit sortiert. Nebeneinander, nicht untereinander — die Anordnung ist die halbe
+    Lehre: es ist keine Rangfolge, sondern eine gleichzeitige Anwesenheit.
+    <br>
+    <strong>3 · Unter jede Spalte eine Zeile.</strong> Was diese Gruppe im Ma'amad tut. Für die
+    ersten beiden steht es in der Mischna (sie steigen hinauf); für die dritte ebenfalls (die
+    Fernen versammeln sich in ihren Städten und lesen im Werk der Schöpfung). Nichts hinzuerfinden.
+    <br><br>
+    <strong>Warum genau diese Handlung:</strong> Der Piyut behauptet in Beit Alef, dass der Ma'amad
+    nicht der Mischmar ist und dass zu jeder Wache alle drei Gruppen gehören. Das lässt sich nicht
+    durch Nachdenken prüfen, sondern nur, indem man die drei nebeneinander hinschreibt und sieht,
+    dass keine fehlt. Die dritte Spalte ist der Punkt der Übung — sie ist die einzige, die nicht im
+    Mikdasch steht, und sie ist trotzdem eingetragen.
+    <br><br>
+    <strong>Was der Tikkun nicht ist:</strong> keine Nachbildung eines Ma'amad, keine
+    Ma'amad-Ordnung für heute, keine Zuweisung einer Woche an eine Person und keine Wiederaufnahme
+    der Ma'amad-Fasttage. Es ist eine Lernhandlung am Text — und sie bleibt es.
+  </div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="sec-div" id="hearot">
+  <span class="sec-num">ה</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הוֹרָאוֹת בִּיצוּעַ — Aufführungshinweise</span>
+    <span class="sec-sub">Tempo · Maqam · Register · Vokalführung · und was in diesem Lied nicht vorkommt</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">חֶסֶד בְּעַגָ׳ם — יָד פְּתוּחָה שֶׁעוֹדָהּ סוֹפֶרֶת</div>
+  <div class="info-title-de">Chesed in Ajam — die offene Hand, die trotzdem zählt</div>
+  <div class="info-body">
+    <strong>Tempo.</strong> Probenreferenz ~68 BPM, zwischen Karte 02 und Karte 05 — aber
+    <em>rubato</em>: ein deutlicher, ungemessener Puls ohne Taktschlag, weil es kein
+    Schlaginstrument gibt. Die einzige Tempoänderung ist der leichte Rückgang im Gescher.<br><br>
+    <strong>Register.</strong> Mittlere Lage durchgehend, in Beit Bet Zeilen 1–3 eine Spur höher —
+    die einzige Aufhellung des Stücks. In Zeile 4 fällt sie sofort zurück.
+    <br><br>
+    <strong>Vokalführung.</strong> Haltetöne nur auf offenen Vokalen an Phrasenenden:
+    <em>בְרֵאשִׁית</em>, <em>גַּבָּיו</em>, <em>קָבוּעַ</em>, <em>בְּשַׁבַּתּוֹ</em>. Ajam verführt
+    zu Melismen — es gibt keine. Ein einziges Ornament pro Abschnitt ist die Obergrenze, im Pizmon
+    und in der Aufzählung des Gescher gar keines.
+    <br><br>
+    <strong>Dynamik.</strong> <em>mp</em> in der Petichah · <em>mf</em> in Beit Alef und im
+    Pizmon · Beit Bet Zeilen 1–3 <em>mf</em> und etwas voller, Zeile 4 <em>mp</em> und hart ·
+    <em>mp</em> im Gescher · <em>mf</em> im Si · die Coda gesprochen-nah. Es gibt
+    <strong>keine Steigerung</strong> über das Stück hinweg; die Öffnung geschieht im Register, nie
+    in der Lautstärke.<br></div>
+</div>
+
+<!-- ══ QUELLENAPPARAT ══ -->
+<div class="sec-div" id="mekorot">
+  <span class="sec-num">ו</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מְקוֹרוֹת — Quellenapparat</span>
+    <span class="sec-sub">Alle im Lied und in der Seite verwendeten Stellen, in der Reihenfolge ihrer Verbindlichkeit</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">מְקוֹרוֹת הַכַּרְטִיס</div>
+  <div class="info-title-de">Quellen dieser Karte</div>
+  <div class="info-body">
+    <strong>Leitquellen.</strong> Mischna Ta'anit 4:2 — trägt Petichah, Beit Alef und die
+    Tikkun-Handlung · Rambam, Mischneh Torah, Hilchot Klei HaMikdash weHaOwdin bo 4:4–6 — trägt
+    Beit Bet und die Auslegung im Pizmon. Beide Stellenangaben geprüft und bestätigt.
+    <br><br>
+    <strong>Tanach.</strong> Dewarim 18:8 — <em>חֵלֶק כְּחֵלֶק יֹאכֵלוּ</em>, das Verbatim-Zitat der
+    Karte; bei Rambam Beleg für die Einschränkung · Dewarim 18:6 — Beleg für die Gleichheit
+    (<em>Und wenn der Levi aus einem deiner Tore kommt …</em>) · Bamidbar 28:2 — Schriftbeleg der
+    Mischna für die Einsetzung der Ma'amadot. Die Verse 18:6–7 enthalten das Tetragramm und werden
+    deshalb nur als Fundstelle genannt, nicht zitiert.
+    <br><br>
+    <strong>Mischna und Bavli.</strong> Mischna Sukkah, Perek 5 (Bavli Sukkah 55b) — die Regel samt
+    Grenze bereits in der Mischna; die Einzelnummer der Mischna wird bewusst nicht angegeben ·
+    Bavli Mo'ed Katan 17b — zitiert dieselbe Mischna und diente hier als Gegenlesung ·
+    Bavli Ta'anit 27a und Jeruschalmi Ta'anit 4:2 — beide zitieren die Ma'amadot-Mischna und
+    bestätigen die Stellenangabe.
+    <br><br>
+    <strong>Geprüft, aber bewusst nicht verwendet.</strong> Ta'anit 27b, die Aggada über den Bestand
+    von Himmel und Erde — Zuschreibung schwankend, Gattung unpassend für eine Organisationskarte ·
+    die Ma'amad-Angaben des Jeruschalmi zur Größe eines Ma'amad — im Bavli-Bestand dieser Karte ohne
+    Entsprechung, deshalb keine Kopfzahl · Sifre zu Dewarim 18 — stützt <em>בִּשְׁלֹשָׁה רְגָלִים</em>,
+    wurde hier aber nur in Zitatform bei Rambam und in Sefer HaMitzwot gelesen und trägt deshalb
+    keine eigene Aussage.
+    <br><br>
+    <strong>Projektinterne Bezüge.</strong> Karte 01 (Wochenrotation) · Karte 02 (Batei Av,
+    Tagesebene; dort auch die Fastenregeln aus Ta'anit 2:6–7) · Karte 03 (Leviten-Mischmarot) ·
+    Karte 05 (Kohen Gadol und Segan, Beginn von Tor II) · Karte 16 (24 Nachtposten — ein drittes,
+    hier nicht berührtes System).
+    <br><br>
+    <strong>Nicht verwendet und deshalb auch nicht zitiert:</strong> keine kabbalistische Quelle für
+    die historische Organisationsaussage — Sefirah und Maqam sind der Rahmen dieses Zyklus, nicht
+    ein Beleg für Halacha. Es wird keine Rashash-, Ramchal- oder Ben-Isch-Chai-Stelle behauptet, wo
+    keine gelesen wurde.</div></div>
+
+<div class="closing-box">
+  <div class="closing-he">חֵלֶק כְּחֵלֶק יֹאכֵלוּ — וּבִשְׁאָר הַדְּבָרִים כָּל מִשְׁמָר בְּשַׁבַּתּוֹ</div>
+  <div class="closing-de">Karte 04 von vierundzwanzig · Abschluss von Tor I. Der Tempel ist kein
+  geschlossener Berufsapparat — zu jeder Wache gehört ein Ma'amad, und am Fest dient jeder, der
+  kommt. Aber die Öffnung hat eine Grenze, und sie steht in derselben Zeile wie die Öffnung.</div>
+  <div class="closing-stats">
+    <strong>חֶסֶד</strong> · מַקָּאם <strong>עַגָ׳ם</strong> · ‎~68 BPM · אִרְגּוּן, לֹא קׇרְבָּן · תִּקּוּן: <strong>מַעֲשֵׂה לִמּוּד</strong><br>
+    שִׁבְעָה חֲלָקִים · פִּזְמוֹן שָׁלֹשׁ פְּעָמִים · בְּלִי הַגְבָּרָה<br>
+    מַעֲמָד עַל כָּל מִשְׁמָר · כֹּהֲנִים · לְוִיִּם · יִשְׂרְאֵלִים<br>
+    בְּשָׁלֹשׁ רְגָלִים שָׁוִים · נְדָרִים וּנְדָבוֹת וּתְמִידִין — לַקָּבוּעַ<br>
+    גִּיטָרָה יְחִידָה · קוֹל גֶּבֶר יְחִידִי · בְּלִי תֻּפִּים · בְּלִי מַקְהֵלָה
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-he">מִשְׁמְרוֹת הַמִּקְדָּשׁ · כֹּהֲנִים וּלְוִיִּם · שַׁעַר הַמִּשְׁמָרוֹת · כַּרְטִיס ד׳</div>
+  <div class="footer-chain">כֶּתֶר · חָכְמָה · בִּינָה · חֶסֶד — אַרְבַּעַת שַׁעֲרֵי הַמִּשְׁמָרוֹת · סִיּוּם תּוֹר א׳</div>
+  <p>
+    Quellen: Mischna Ta'anit 4:2 · Bavli Ta'anit 27a · Jeruschalmi Ta'anit 4:2 ·
+    Rambam, Mischneh Torah, Hilchot Klei HaMikdash weHaOwdin bo 4:4–6 ·
+    Dewarim 18:6–8 · Bamidbar 28:2 · Mischna Sukkah, Perek 5 · Bavli Sukkah 55b ·
+    Bavli Mo'ed Katan 17b.
+    Verbatim-Zitat zeichengenau; die Herkunft des Verses (Dewarim 18:8) und seine Funktion bei
+    Rambam als Beleg der Einschränkung sind in der Quellenprüfung ausgewiesen. Alle Kürzungen und
+    grammatischen Anpassungen stehen in den piyut-ref-Boxen der betroffenen Abschnitte.
+  </p>
+  <p>
+    Sephardische Quellenhierarchie · Jerusalem / Raschasch-Rahmen als heutiger Tikkun-Rahmen, nicht
+    als historische Dienstordnung · die antike Tempelorganisation folgt Tanach, Mischna, Bavli und
+    Rambam · Sefirah bestimmt den Maqam (Chesed → Ajam, nicht Rast) · genau eine
+    Tikkun-Handlung · Ma'amad und Mischmar getrennt geführt · Gleichheit an den Regalim nur für
+    Festopfer und Brotverteilung · Korban-Mechanik nicht dupliziert · Stand August 2026.
+  </p>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+</div>
+
+
+</body></html>

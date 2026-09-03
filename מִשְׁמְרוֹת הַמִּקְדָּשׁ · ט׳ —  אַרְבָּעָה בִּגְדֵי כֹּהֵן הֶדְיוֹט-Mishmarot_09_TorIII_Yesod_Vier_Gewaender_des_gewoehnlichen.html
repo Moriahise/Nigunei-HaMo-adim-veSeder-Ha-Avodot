@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>אַרְבָּעָה בִּגְדֵי כֹּהֵן הֶדְיוֹט · יְסוֹד · מַקָּאם סַבָּא · Mishmarot HaMikdash · Karte 09 / 24</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#07090B;--deep:#0C0E11;--layer:#111418;--card:#0F1216;
+  --parchment:#efe9db;--parch-dim:#c2baa6;
+  --ivory:#f2ecdd;--ivory-dim:#a49c88;
+  --silver:#c4c8cc;--silver-dim:#787d85;
+  --text:#a5a29a;
+  /* TOR I — Bronze / Stein / Lapis */
+  --chag:#CFC9B8;--chag-lt:#E8E3D4;--chag-dim:#8b8677;
+  --chag-bg:rgba(207,201,184,.06);--chag-bdr:rgba(207,201,184,.26);--chag-glow:rgba(207,201,184,.16);
+  /* SEFIRAH-NUANCE */
+  --bok:#8FA7B5;--bok-lt:#B4C6D0;--bok-bg:rgba(143,167,181,.07);--bok-bdr:rgba(143,167,181,.28);--bok-glow:rgba(143,167,181,.18);
+  /* MAQAM-AKZENT */
+  --acc:#A78462;--acc-lt:#CBA880;
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 16% 10%,rgba(207,201,184,.10) 0%,transparent 48%),radial-gradient(ellipse at 84% 26%,rgba(143,167,181,.07) 0%,transparent 42%),radial-gradient(ellipse at 10% 70%,rgba(167,132,98,.08) 0%,transparent 45%),radial-gradient(ellipse at 90% 84%,rgba(110,134,180,.06) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(12,14,17,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 12%,rgba(207,201,184,.28) 0%,transparent 100%),radial-gradient(1px 1px at 46% 6%,rgba(143,167,181,.30) 0%,transparent 100%),radial-gradient(1px 1px at 80% 18%,rgba(207,201,184,.24) 0%,transparent 100%),radial-gradient(1px 1px at 27% 44%,rgba(194,186,166,.22) 0%,transparent 100%),radial-gradient(1px 1px at 66% 60%,rgba(143,167,181,.20) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 14% 76%,rgba(207,201,184,.26) 0%,transparent 100%),radial-gradient(1px 1px at 91% 80%,rgba(143,167,181,.22) 0%,transparent 100%),radial-gradient(1px 1px at 37% 90%,rgba(194,186,166,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,9,11,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(207,201,184,.20);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(207,201,184,.16);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(207,201,184,.08);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--bok-lt);}
+.nav-sec a:hover,.nav-sec a:focus-visible{border-bottom-color:var(--bok);outline:none;}
+.wrap{max-width:1080px;margin:0 auto;padding:68px 44px 140px;position:relative;z-index:1;}
+.page-header{text-align:center;margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(207,201,184,.16);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag-dim);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:22px;opacity:.75;}
+.sefer-letter{font-family:'Frank Ruhl Libre',serif;font-size:1.35em;color:var(--chag);font-weight:900;display:inline-block;margin-bottom:8px;text-shadow:0 0 30px var(--chag-glow);letter-spacing:.04em;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.5em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.05em;text-shadow:0 0 80px rgba(207,201,184,.24),0 0 140px rgba(207,201,184,.10);margin-bottom:8px;line-height:1.18;}
+.page-sub-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;color:var(--chag-lt);direction:rtl;letter-spacing:.08em;margin-bottom:10px;opacity:.78;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1em;color:var(--silver-dim);margin-bottom:24px;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.meta-box{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:30px 0 0;}
+.meta-item{font-family:'Cormorant Garamond',serif;font-size:.80em;padding:6px 14px;border-radius:12px;background:rgba(207,201,184,.07);color:var(--chag-lt);border:1px solid rgba(207,201,184,.20);letter-spacing:.05em;}
+.meta-item.warn{background:rgba(200,32,32,.10);color:#ff9a8a;border-color:rgba(200,32,32,.28);}
+.sec-div{display:flex;align-items:center;gap:26px;margin:76px 0 44px;padding:22px 30px;border-radius:8px;position:relative;overflow:hidden;color:var(--bok-lt);background:var(--bok-bg);border:1px solid var(--bok-bdr);}
+.sec-div::before{content:'';position:absolute;inset:0;opacity:.10;z-index:0;background:radial-gradient(ellipse at 20% 50%,currentColor 0%,transparent 60%);}
+.sec-num{font-family:'Frank Ruhl Libre',serif;font-size:3.2em;font-weight:900;opacity:.18;flex-shrink:0;z-index:1;}
+.sec-info{flex:1;display:flex;flex-direction:column;gap:6px;z-index:1;}
+.sec-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:700;direction:rtl;letter-spacing:.06em;}
+.sec-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;opacity:.70;line-height:1.5;}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:38px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-item em{color:var(--bok-lt);font-style:italic;}
+.crit-he{font-family:'Frank Ruhl Libre',serif;direction:rtl;color:var(--parchment);font-size:.98em;display:block;margin:8px 0;line-height:1.8;}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;white-space:nowrap;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.song-card{background:var(--layer);border-radius:10px;margin-bottom:40px;overflow:hidden;border:1px solid var(--bok-bdr);transition:border-color .3s,box-shadow .3s;}
+.song-card:hover{border-color:var(--bok);box-shadow:0 8px 32px rgba(0,0,0,.34),0 0 48px var(--bok-glow);}
+.card-top{display:flex;align-items:center;gap:20px;padding:18px 26px;background:rgba(0,0,0,.24);border-bottom:1px solid rgba(255,255,255,.06);}
+.card-num{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;font-weight:700;direction:rtl;display:flex;align-items:center;gap:10px;color:var(--parchment);}
+.card-sefira{font-size:2em;opacity:.30;font-weight:900;}
+.card-titles{flex:1;display:flex;flex-direction:column;gap:4px;}
+.card-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;font-weight:700;direction:rtl;letter-spacing:.04em;color:var(--bok-lt);}
+.card-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);}
+.card-priority{flex-shrink:0;}
+.priority-badge{font-size:.70em;padding:5px 12px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-weight:600;background:rgba(207,201,184,.14);color:var(--chag-lt);border:1px solid rgba(207,201,184,.30);}
+.card-body{display:grid;grid-template-columns:1.15fr 1.15fr .8fr;gap:0;border-bottom:1px solid rgba(255,255,255,.05);}
+.col{padding:24px 22px;border-right:1px solid rgba(255,255,255,.05);}
+.col:last-child{border-right:none;}
+.col-head{font-family:'Frank Ruhl Libre',serif;font-size:.82em;font-weight:700;color:var(--parch-dim);letter-spacing:.06em;margin-bottom:12px;text-transform:uppercase;}
+.col-text{font-size:.93em;line-height:1.75;color:var(--text);}
+.col-text strong{color:var(--ivory-dim);font-weight:600;}
+.col-text em{color:var(--silver);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:rgba(143,167,181,.09);color:var(--bok-lt);border:1px solid rgba(143,167,181,.22);}
+.maqam-tag{font-family:'Cormorant Garamond',serif;font-size:.84em;padding:6px 14px;border-radius:12px;background:rgba(167,132,98,.11);color:var(--acc-lt);border:1px solid rgba(167,132,98,.30);display:inline-block;margin-top:10px;}
+.source-row{display:flex;gap:14px;padding:16px 26px;background:rgba(0,0,0,.20);align-items:flex-start;}
+.source-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:2px;color:var(--bok);}
+.source-row > div{flex:1;display:flex;flex-direction:column;gap:6px;}
+.source-he{font-family:'Frank Ruhl Libre',serif;font-size:.88em;direction:rtl;color:var(--parchment);line-height:1.6;}
+.source-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:var(--silver-dim);line-height:1.55;}
+.verse-box{padding:16px 26px;display:flex;gap:14px;align-items:flex-start;background:rgba(143,167,181,.045);border-top:1px solid rgba(143,167,181,.10);}
+.verse-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:4px;color:var(--bok);}
+.verse-he{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;direction:rtl;line-height:1.75;flex:1;color:var(--bok-lt);}
+.info-box{background:rgba(143,167,181,.05);border:1px solid rgba(143,167,181,.22);border-left:4px solid var(--bok);border-radius:8px;padding:22px 26px;margin:32px 0;}
+.info-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:6px;}
+.info-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-bottom:12px;}
+.info-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.info-body strong{color:var(--ivory-dim);}
+.info-body em{color:var(--bok-lt);font-style:italic;}
+.section-block{margin-bottom:34px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--bok-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:rgba(143,167,181,.08);border:1px solid rgba(143,167,181,.20);border-radius:6px 6px 0 0;border-bottom:none;}
+.section-label-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:rgba(143,167,181,.08);border:1px solid rgba(143,167,181,.20);border-top:none;border-bottom:none;letter-spacing:.04em;}
+.perf-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.83em;color:rgba(196,200,204,.56);line-height:1.7;padding:12px 18px;background:rgba(0,0,0,.28);border-left:1px solid rgba(143,167,181,.20);border-right:1px solid rgba(143,167,181,.20);}
+.lyrics-block{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.22);border:1px solid rgba(143,167,181,.20);border-top:none;border-bottom:none;}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,125,133,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.piyut-ref{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;background:rgba(207,201,184,.045);border:1px solid rgba(143,167,181,.20);border-top:1px solid rgba(207,201,184,.14);border-radius:0 0 6px 6px;}
+.piyut-ref-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:3px;color:var(--chag-lt);}
+.piyut-ref-body{flex:1;font-size:.86em;line-height:1.75;color:var(--text);}
+.piyut-ref-body strong{color:var(--ivory-dim);}
+.piyut-ref-body em{color:var(--chag-lt);font-style:italic;}
+.chazarah-box{background:rgba(207,201,184,.055);border:1px solid rgba(207,201,184,.24);border-radius:8px;padding:18px 22px;margin:30px 0;}
+.chazarah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.20em;text-transform:uppercase;color:var(--chag-lt);margin-bottom:10px;opacity:.85;}
+.chazarah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;direction:rtl;color:var(--ivory);line-height:1.95;text-shadow:0 0 30px var(--chag-glow);}
+.chazarah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-top:8px;line-height:1.7;}
+.tikkun-box{background:linear-gradient(135deg,rgba(143,167,181,.09),rgba(7,9,11,.88));border:2px solid rgba(143,167,181,.30);border-radius:10px;padding:26px 28px;margin:38px 0;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver);margin-bottom:10px;}
+.tikkun-src{font-family:'Frank Ruhl Libre',serif;font-size:.80em;direction:rtl;color:var(--parch-dim);margin-bottom:16px;line-height:1.7;}
+.tikkun-body{font-size:.95em;color:var(--text);line-height:1.88;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--bok-lt);font-style:italic;}
+.suno-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:24px 28px;margin:38px 0;}
+.suno-title{font-family:'Cormorant Garamond',serif;font-size:.74em;letter-spacing:.20em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:14px;}
+.suno-field{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;color:var(--chag-lt);margin:18px 0 8px;opacity:.80;}
+.suno-body{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:rgba(196,200,204,.62);line-height:1.75;}
+.suno-lyr{font-family:'Cormorant Garamond',serif;font-size:.84em;color:rgba(196,200,204,.55);line-height:1.85;white-space:pre-wrap;}
+.closing-box{background:linear-gradient(135deg,rgba(207,201,184,.10),rgba(143,167,181,.07),rgba(7,9,11,.92));border:3px solid rgba(207,201,184,.30);padding:40px;margin-top:70px;margin-bottom:40px;text-align:center;border-radius:14px;}
+.closing-he{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--ivory);direction:rtl;margin-bottom:18px;text-shadow:0 0 40px var(--chag-glow);line-height:1.6;}
+.closing-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02em;color:var(--silver);margin-bottom:22px;line-height:1.85;}
+.closing-stats{font-family:'Frank Ruhl Libre',serif;font-size:.92em;color:var(--text);direction:rtl;line-height:2.2;text-align:right;max-width:820px;margin:0 auto;}
+.closing-stats strong{color:var(--chag-lt);}
+.footer{margin-top:80px;padding:44px 0;border-top:1px solid rgba(207,201,184,.14);text-align:center;color:var(--silver-dim);}
+.footer-he{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;direction:rtl;color:var(--chag-lt);margin-bottom:20px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--parch-dim);margin-bottom:24px;letter-spacing:.04em;line-height:1.9;}
+.footer p{font-size:.90em;line-height:1.9;max-width:920px;margin:0 auto 18px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;color:var(--chag-lt);direction:rtl;margin-top:24px;letter-spacing:.14em;text-shadow:0 0 30px var(--chag-glow);}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none !important;}}
+@media(max-width:760px){
+  .card-body{grid-template-columns:1fr;}
+  .col{border-right:none;border-bottom:1px solid rgba(255,255,255,.05);}
+  .col:last-child{border-bottom:none;}
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(207,201,184,.08);}
+  .page-he{font-size:1.7em;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,125,133,.14);padding-top:14px;margin-top:10px;}
+  .closing-he{font-size:1.2em;}
+  .wrap{padding:48px 22px 100px;}
+  .sec-div{gap:14px;padding:18px 20px;}
+  .sec-title-he{font-size:1.2em;}
+}</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">מִשְׁמְרוֹת הַמִּקְדָּשׁ · ט׳</div>
+    <div class="nav-logo-sub">Kohanim &amp; Leviim · Organisation · Karte 09 / 24</div>
+  </div>
+  <div class="nav-sec"><a href="#bikoret">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#karte">כַּרְטִיס ט׳</a></div>
+  <div class="nav-sec"><a href="#piyut">הַפִּיּוּט</a></div>
+  <div class="nav-sec"><a href="#tikkun">מַעֲשֵׂה הַתִּקּוּן</a></div>
+  <div class="nav-sec"><a href="#hearot">הוֹרָאוֹת בִּיצוּעַ</a></div>
+  <div class="nav-sec"><a href="#mekorot">מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<div class="page-header">
+  <div class="eyebrow">מִשְׁמְרוֹת הַמִּקְדָּשׁ · שַׁעַר הַבְּגָדִים · תּוֹר ג׳ · כַּרְטִיס 09 / 24</div>
+  <div class="sefer-letter">ט</div>
+  <div class="page-he">אַרְבָּעָה בִּגְדֵי כֹּהֵן הֶדְיוֹט</div>
+  <div class="page-sub-he">יְסוֹד · מַקָּאם סַבָּא · כֻּתֹּנֶת · מִכְנָסַיִם · אַבְנֵט · מִגְבַּעַת · פִּשְׁתָּן</div>
+  <div class="page-de">Yesod — Vier Gewänder des gewöhnlichen Kohen · Standardausrüstung des Dienstes</div>
+  <p class="page-desc">
+    <strong>לְכָבוֹד וּלְתִפְאָרֶת — Zur Ehre und zur Zierde.</strong> Mit dieser Karte beginnt
+    Tor III. Tor I hat die Zeit gebaut, Tor II die Befehlskette und die Zuteilung. Hier kommt das
+    Material: <em>vier Kleidungsstücke sind die Standardausrüstung, und ohne sie ist der Dienst
+    nicht gültig.</em>
+    <br><br>
+    <strong>Vier Stücke, nicht drei und nicht fünf.</strong> Kutonet, Michnasajim, Migba'at und
+    Avnet — alle vier weißes Leinen, allein der Avnet trägt die Wollstickerei. Wer mit weniger als
+    vieren dient, heißt <em>mechussar begadim</em>, und sein Dienst ist ungültig. Kleidung ist in
+    diesem Projekt deshalb keine ästhetische Nebenspalte, sondern <strong>Personalmanagement</strong>:
+    ein standardisierter vollständiger Satz statt freier individueller Kleidung.
+    <br><br>
+    <strong>Und der Zustand zählt mit.</strong> Verschmutzt, zerrissen, zu lang oder zu kurz für
+    das Maß des Trägers — dann ist der Dienst nicht gültig. Genau diese Viererlogik erklärt später
+    die vier Fächer pro Mischmarah. Das Ankleiden ist ein <em>kontrollierter Übergang</em> vom
+    privaten zum institutionellen Dienst: eigenes Gewand ablegen, Tempelkleidung vollständig und
+    passend anlegen, danach in umgekehrter Ordnung zurückgeben.
+  </p>
+  <div class="meta-box">
+    <span class="meta-item">סְפִירָה · יְסוֹד</span>
+    <span class="meta-item">מַקָּאם סַבָּא</span>
+    <span class="meta-item">~56 BPM · Probenreferenz Assiya</span>
+    <span class="meta-item">Solo-Nylongitarre + Solostimme</span>
+    <span class="meta-item">Priorität: Ausrüstung</span>
+    <span class="meta-item">Tikkun-Handlung: genau eine</span>
+    <span class="meta-item warn">Nay: NEIN</span>
+    <span class="meta-item warn">Kein Raum — Ausgabe ist Karte 11</span>
+    <span class="meta-item warn">Trockener Puls, KEIN Triumph</span>
+  </div>
+</div>
+
+<!-- ══ QUELLENPRÜFUNG — VOR DEM LIED ══ -->
+<div class="sec-div" id="bikoret">
+  <span class="sec-num">א</span>
+  <div class="sec-info">
+    <span class="sec-title-he">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung vor dem Lied</span>
+    <span class="sec-sub">Beide Halacha-Nummern bestätigt · die Prompt-Vorlage nennt in der Zahlenprüfung ein falsches Kleidungsstück — korrigiert und begründet</span>
+  </div>
+</div>
+
+<div class="crit-box">
+  <div class="crit-title">כׇּל מָקוֹר נִבְדַּק לְחוּד</div>
+  <div class="crit-title-de">Leitquelle: Rambam, Hilchot Klei HaMikdash 8:1 und 8:4. Beide bestätigt. Eine Korrektur betrifft die Liste der vier Stücke, eine Präzisierung die Herkunft des Verbatim-Zitats.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bestätigt</span><strong>Rambam, Klei HaMikdash 8:1 — die vier Stücke.</strong>
+  <span class="crit-he">בִּגְדֵי כְהֻנָּה שְׁלוֹשָׁה מִינִים: בִּגְדֵי כֹּהֵן הֶדְיוֹט, וּבִגְדֵי זָהָב, וּבִגְדֵי לָבָן. בִּגְדֵי כֹּהֵן הֶדְיוֹט הֵם אַרְבָּעָה כֵּלִים: כֻּתֹּנֶת וּמִכְנָסַיִם וּמִגְבָּעוֹת וְאַבְנֵט; וְאַרְבַּעְתָּן שֶׁל פִּשְׁתָּן לְבָנִים, וְחוּטָן כָּפוּל שִׁשָּׁה, וְהָאַבְנֵט לְבַדּוֹ רָקוּם בְּצֶמֶר.</span>
+  Damit sind bestätigt: die <strong>Zahl vier</strong>, die vier <strong>Namen</strong>, das
+  Material <strong>weißes Leinen</strong> und die Sonderstellung des <strong>Avnet</strong> mit der
+  Wollstickerei — genau wie im Fahrplan beschrieben.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">korrigiert — Widerspruch innerhalb der Prompt-Vorlage</span><strong>מִצְנֶפֶת gehört nicht in diese Liste; richtig ist מִגְבַּעַת.</strong>
+  Die Prompt-Vorlage ist an dieser Stelle mit sich selbst uneins: der Stoffabschnitt und die
+  Tikkun-Handlung nennen <em>Migba'at</em>, die Zahlenprüfung dagegen
+  <em>„4 (Ketonet, Michnasajim, <span style="color:#ff8080">Mizneffet</span>, Awnet)"</em>. Nach
+  Rambam 8:1 und Schemot 28:40 trägt der gewöhnliche Kohen die <strong>מִגְבַּעַת</strong>; die
+  <strong>מִצְנֶפֶת</strong> steht bei Aharon (Schemot 28:4 und 28:37) und gehört im
+  Mischneh Torah zu den <em>Bigdei Lawan</em> des Kohen Gadol (8:3, Karte 10). Der Piyut singt
+  <em>מִגְבַּעַת</em>.
+  <br><strong>Woher die Verwirrung kommt — und wie Rambam sie auflöst:</strong> Mischna Yoma
+  bezeichnet den Kopfbund des gewöhnlichen Kohen ebenfalls als <em>מִצְנֶפֶת</em>. Rambam erklärt
+  in 8:2 ausdrücklich: <em>וּמִצְנֶפֶת הָאֲמוּרָה בְּאַהֲרֹן הִיא הַמִּגְבַּעַת הָאֲמוּרָה
+  בְּבָנָיו, אֶלָּא שֶׁכֹּהֵן גָּדוֹל צוֹנֵף בָּהּ … וּבָנָיו צוֹנְפִין בָּהּ כְּכוֹבַע,
+  וּלְפִיכָךְ נִקְרֵאת מִגְבַּעַת</em> — dasselbe Gewebe, verschiedene Wickelweise, daher zwei
+  Namen. Der Piyut nimmt genau diesen Satz in Beit Bet auf; damit ist die Korrektur nicht nur
+  behauptet, sondern im Lied begründet.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bestätigt</span><strong>Rambam, Klei HaMikdash 8:4 — das Verbatim-Zitat.</strong>
+  <span class="crit-he">בִּגְדֵי כְהֻנָּה מִצְוָתָן שֶׁיִּהְיוּ חֲדָשִׁים נָאִים וּמְשֻׁלָּשִׁים, כְּדֶרֶךְ בִּגְדֵי הַגְּדוֹלִים, שֶׁנֶּאֱמַר „לְכָבוֹד וּלְתִפְאָרֶת". הָיוּ מְטֻשְׁטָשִׁין אוֹ מְקֹרָעִין אוֹ אֲרֻכִּין יֶתֶר עַל מִדָּתוֹ אוֹ קְצָרִים פָּחוֹת מִמִּדָּתוֹ … וְעָבַד — עֲבוֹדָתוֹ פְּסוּלָה.</span>
+  Die Halacha-Nummer <em>8:4</em> ist bestätigt; sie trägt sowohl das Verbatim-Zitat als auch die
+  Zustandsregel, die der Fahrplan als „ordentlicher, passender Zustand" beschreibt. <strong>Das Wort
+  מְשֻׁלָּשִׁים wird im Lied bewusst nicht gesungen</strong>, weil seine Bedeutung
+  auslegungsbedürftig ist und eine Deutung hier eine Quelle behaupten würde, die nicht eindeutig
+  ist.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">präzisiert — der Vers steht zweimal</span><strong>לְכָבוֹד וּלְתִפְאָרֶת ist Schemot 28:2 und 28:40.</strong>
+  Die Fahrplankarte nennt keine Herkunft. Die Wendung erscheint im Tanach <strong>zweimal</strong>:
+  in Schemot 28:2 über die Gewänder <em>Aharons</em>, und in Schemot 28:40 am Ende des Verses über
+  die Gewänder <em>seiner Söhne</em> — dort, wo Kutonet, Avnet und Migba'ot aufgezählt werden. Für
+  diese Karte ist deshalb <strong>28:40</strong> die unmittelbar einschlägige Stelle, während
+  Rambam in 8:4 die Regel auf alle Bigdei Kehunah bezieht. Beide Stellen sind im Quellenapparat
+  geführt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bestätigt — der Organisations-Kern</span><strong>Ohne die vier ist der Dienst nicht gültig.</strong>
+  Rambam, Klei HaMikdash 10:4: <em>ein Kohen Gadol, der mit weniger als acht dieser Gewänder
+  dient, oder ein gewöhnlicher Kohen, der mit weniger als vieren dient, heißt </em>mechussar
+  begadim<em>, und sein Dienst ist ungültig.</em> Damit ist die Kernaussage der Karte belegt. Der
+  Piyut singt <strong>nur die Ungültigkeit des Dienstes</strong> und lässt die dort ebenfalls
+  genannte Strafandrohung weg — sie ist für eine Organisationskarte nicht nötig und würde den
+  nüchternen Ton brechen. Die Auslassung wird hier benannt. Die Halacha-Nummer 10:4 wurde über zwei
+  unabhängige Sekundärzitate derselben Stelle bestätigt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Zahlenprüfung — jede einzeln</span><strong>Vier, und sonst nichts.</strong>
+  <em>אַרְבָּעָה כֵּלִים</em> steht wörtlich in 8:1, und alle vier Namen sind dort einzeln belegt:
+  <strong>כֻּתֹּנֶת</strong> · <strong>מִכְנָסַיִם</strong> · <strong>מִגְבַּעַת</strong> ·
+  <strong>אַבְנֵט</strong>. Im Gesang steht die Zahl als Wort. Die <em>acht</em> des Kohen Gadol
+  wird in Beit Bet einmal genannt, weil die Rollengrenze sie braucht — sie ist in 8:2 belegt und
+  gehört inhaltlich Karte 10. <strong>Nicht gesungen</strong> werden: <em>חוּטָן כָּפוּל
+  שִׁשָּׁה</em> (die sechsfache Fadenzahl), die Maße von Mizneffet und Avnet aus dem weiteren
+  Kapitelverlauf und die Zahl sechsundneunzig — sie gehört Karte 11.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Rollengrenze geprüft</span><strong>Vier ≠ acht · und Ausgabe ≠ Ausrüstung.</strong>
+  Die vier des gewöhnlichen Kohen sind nicht die acht des Kohen Gadol (Karte 10) — und sie sind
+  auch nicht die vier weißen Jom-Kippur-Gewänder, obwohl deren Zahl gleich ist; das ist der
+  Gegenstand von Karte 10 und wird hier nur angedeutet, nicht ausgeführt.
+  <strong>Ausgabe und Fächer gehören Karte 11:</strong> der Piyut sagt das in Beit Bet ausdrücklich
+  negativ — <em>kein Fach und keiner, der ausgibt, nur das Gewand selbst</em> — und nennt weder die
+  sechsundneunzig Fächer noch das Rückgabeverfahren.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Raumprüfung</span><strong>Kein Raum.</strong>
+  Es kommt keine Lischkah vor, kein Kammername, keine Tür und kein Grundriss. Das Wort
+  <em>חַלּוֹן</em> erscheint in Beit Bet ausschließlich in der <strong>Verneinung</strong> — die
+  Fächer, in denen die Gewänder lagen, sind der Gegenstand von Karte 11 und werden hier nur
+  abgegrenzt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Korbanot-Abgrenzung</span><strong>Die Kleidung ist Dienstvoraussetzung, kein Ritualgegenstand.</strong>
+  Es kommt kein Korban-Schritt vor. <em>עֲבוֹדָה</em> erscheint als Dienstbegriff — <em>der Dienst
+  ist ungültig</em> —, nicht als Beschreibung eines Opfervorgangs. Auch die Herstellung der Gewänder
+  und ihre Finanzierung aus öffentlichen Mitteln bleiben außen vor.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">geprüft, bewusst ausgelassen</span><strong>Was auf demselben Kapitel steht und nicht hierher gehört.</strong>
+  Das Kilajim-Problem des Avnet (er ist mit Wolle bestickt und darf deshalb nur während des Dienstes
+  getragen werden) · die Wiederverwendung abgenutzter Michnasajim und Avnetim als Dochte · das
+  Verbot, verschmutzte Gewänder zu waschen · die Herkunft aller Gewänder aus öffentlichen Mitteln.
+  Alles geprüft, alles Klei HaMikdash 8, alles bewusst nicht vertont — diese Karte behandelt den
+  <em>vollständigen Satz</em>, nicht den Lebenszyklus des Gewands.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">Prompt-Defekt, offen genannt</span><strong>Tor-Angabe und Dateiname der Prompt-Vorlage.</strong>
+  Wie bei den Karten 05, 07 und 08 führt die Vorlage <em>[TOR-DE]: Tor ? · Begadim</em> und den
+  Dateinamen <em>Mishmarot_09_TorX_…</em> mit unaufgelöstem Platzhalter. Nach Projekt-Knowledge und
+  Fahrplan ist <strong>שַׁעַר הַבְּגָדִים = Tor III</strong>, und Karte 09 ist dessen erste Karte.
+  Die Seite führt Tor III, die Datei heißt
+  <em>Mishmarot_09_TorIII_Yesod_Vier_Gewaender_des_gewoehnlichen.html</em>. Prompt- und
+  Fahrplandateien bleiben unverändert.</div>
+</div>
+
+<!-- ══ FAHRPLAN-RÜCKBEZUG ══ -->
+<div class="sec-div" id="karte">
+  <span class="sec-num">ב</span>
+  <div class="sec-info">
+    <span class="sec-title-he">שַׁעַר הַבְּגָדִים — Tor III · der geprüfte Bestand der Fahrplankarte</span>
+    <span class="sec-sub">Tor III · Begadim — Kleidung, Ausgabe, Eignung und Dienstbereitschaft · erste Karte des Tores · Jesod · Malchut · Keter · Chochmah</span>
+  </div>
+</div>
+
+<div class="song-card">
+  <div class="card-top">
+    <div class="card-num"><span class="card-sefira">ט</span>יְסוֹד</div>
+    <div class="card-titles">
+      <span class="card-title-he">אַרְבָּעָה בִּגְדֵי כֹּהֵן הֶדְיוֹט</span>
+      <span class="card-title-de">Vier Gewänder des gewöhnlichen Kohen · Standardausrüstung des Dienstes</span>
+    </div>
+    <div class="card-priority"><span class="priority-badge">Ausrüstung</span></div>
+  </div>
+  <div class="card-body">
+    <div class="col">
+      <div class="col-head">Halacha &amp; Quellenkern</div>
+      <p class="col-text">Rambam nennt für den gewöhnlichen Kohen <strong>vier
+      Dienstgewänder</strong>: Kutonet, Michnasajim, Avnet und Migba'at. Die Grundstoffe sind weißes
+      Leinen; der Avnet enthält die besondere Stickerei.
+      <br><br>Für die Organisation bedeutet dies einen <strong>standardisierten vollständigen
+      Satz</strong>, nicht freie individuelle Kleidung. Die Gewänder müssen in ordentlichem,
+      passendem Zustand sein; verschmutzte, zerrissene oder unpassende Kleidung kann den Dienst
+      beeinträchtigen beziehungsweise ungültig machen — Rambam nennt ausdrücklich <em>zu lang</em>
+      und <em>zu kurz für sein Maß</em> als Untauglichkeitsgründe. Deshalb gehört Kleidungsausgabe
+      in das Personalmanagement, nicht in eine ästhetische Nebenspalte.</p>
+    </div>
+    <div class="col">
+      <div class="col-head">Organisation &amp; heutiger Tikkun</div>
+      <p class="col-text">Jeder Priester, der zum Dienst antritt, braucht <strong>vier voneinander
+      getrennt gelagerte Kategorien</strong>. Genau diese Viererlogik erklärt später die vier Fächer
+      pro Mischmarah — vierundzwanzig mal vier, Karte 11.
+      <br><br>Das Projekt zeigt Ankleiden als <strong>kontrollierten Übergang</strong> vom privaten
+      zum institutionellen Dienst: eigenes Gewand ablegen, Tempelkleidung vollständig und passend
+      anlegen, danach in umgekehrter Ordnung zurückgeben. Das ist derselbe Vorgang, der in Karte 08
+      bereits von der anderen Seite sichtbar wurde — wer nicht ausgelost war, legte die
+      Dienstkleidung ab und zog seine eigene an.
+      <br><br><strong>Tikkun-Handlung — genau eine:</strong> Merke die vier Wörter in Reihenfolge:
+      מִכְנָסַיִם · כֻּתֹּנֶת · אַבְנֵט · מִגְבַּעַת.</p>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">כֻּתֹּנֶת</span><span class="mitzva-tag">מִכְנָסַיִם</span>
+        <span class="mitzva-tag">אַבְנֵט</span><span class="mitzva-tag">מִגְבַּעַת</span>
+        <span class="mitzva-tag">פִּשְׁתָּן</span>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">סְפִירָה · מַקָּאם · תֶּמְפּוֹ</div>
+      <p class="col-text"><strong>יְסוֹד · סַבָּא</strong><br>
+      Jesod ist die Grundlage, auf der alles Weitere aufliegt — und genau das sind vier Stücke
+      Leinen: nicht der Dienst selbst, sondern seine Bedingung. Saba trägt das mit seiner engen,
+      gebeugten Sekunde als Schwellenklang: man steht angezogen da und hat noch nichts getan.
+      <br><br><strong>Die Sefirah bestimmt den Maqam.</strong> Saba trägt in diesem Zyklus auch
+      Keter (Karte 01, ~56 BPM, und Karte 11). Diese Karte liegt bei derselben Probenreferenz und
+      wird deshalb <em>nicht</em> über das Tempo, sondern über die Artikulation unterschieden:
+      Karte 01 ist eine Feststellung über eine Ordnung, Karte 09 eine Inventarliste. Trockener,
+      geordneter Puls — <strong>kein Triumph</strong>. Kleidung ist Ausrüstung.</p>
+      <span class="maqam-tag">Saba · ~56 BPM Probenreferenz · vier Stücke Leinen, und ohne das vierte fängt nichts an</span>
+    </div>
+  </div>
+  <div class="source-row">
+    <span class="source-tag">מָקוֹר</span>
+    <div>
+      <span class="source-he">רמב״ם הלכות כְּלֵי הַמִּקְדָּשׁ וְהָעוֹבְדִין בּוֹ ח׳:א׳ · ח׳:ב׳ · ח׳:ד׳ · י׳:ד׳ · שְׁמוֹת כ״ח:ב׳ · כ״ח:ד׳ · כ״ח:מ׳ · מִשְׁנָה יוֹמָא פֶּרֶק ז׳</span>
+      <span class="source-de">Rambam, Hilchot Klei HaMikdash 8:1 · 8:2 · 8:4 · 10:4 · Schemot 28:2 · 28:4 · 28:40 · Mischna Yoma, Perek 7</span>
+    </div>
+  </div>
+  <div class="verse-box">
+    <span class="verse-tag">כָּתוּב</span>
+    <span class="verse-he">שְׁמוֹת כ״ח:מ׳ · רמב״ם, כְּלֵי הַמִּקְדָּשׁ ח׳:ד׳ — „לְכָבוֹד וּלְתִפְאָרֶת"<br><span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:#787d85;direction:ltr;display:block;margin-top:6px;">Zur Ehre und zur Zierde. — Die Wendung steht zweimal in Schemot 28: in Vers 2 über Aharons Gewänder und in Vers 40 über die seiner Söhne. Für diese Karte ist Vers 40 die einschlägige Stelle.</span></span>
+  </div>
+</div>
+
+<!-- ══ DER PIYUT ══ -->
+<div class="sec-div" id="piyut">
+  <span class="sec-num">ג</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הַפִּיּוּט — שִׁבְעָה חֲלָקִים</span>
+    <span class="sec-sub">Original-Piyut · Petichah · Beit Alef · Beit Bet · Pizmon (3×) · Gescher · Si · Coda · Maqam Saba · Probenreferenz ~56 BPM · deutsche Übersetzung zeilenparallel</span>
+  </div>
+</div>
+
+<div class="chazarah-box">
+  <div class="chazarah-tag">פִּזְמוֹן · Der tragende Satz — dreimal, unverändert</div>
+  <div class="chazarah-he">לְכָבוֹד וּלְתִפְאָרֶת — חֲדָשִׁים, נָאִים, וּכְמִדָּתוֹ,<br>וְלֹא מְטֻשְׁטָשִׁים וְלֹא מְקֹרָעִים.</div>
+  <div class="chazarah-de">Zur Ehre und zur Zierde — neu, ansehnlich und nach seinem Maß, / und nicht verschmutzt und nicht zerrissen.
+  <br><br>Zeile 1 beginnt mit dem <em>Verbatim-Zitat</em> der Karte, zeichengenau; was nach dem
+  Gedankenstrich folgt, steht in Klei HaMikdash 8:4 unmittelbar davor beziehungsweise dahinter.
+  Zeile 2 nennt die beiden Untauglichkeitsgründe, die Rambam an derselben Stelle zuerst aufzählt.
+  Der Pizmon ist damit <strong>keine Preisung, sondern eine Zustandsprüfung</strong> — und genau so
+  ist er zu singen. Dreimal: nach Beit Alef, nach Beit Bet und nach dem Si. Zäsur vor dem
+  Gedankenstrich; auf <em>מְקֹרָעִים</em> ein trockener, abgesetzter Schlusston, kein Melisma.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">א · פְּתִיחָה — Petichah · vier Stücke Leinen, und ohne das vierte fängt nichts an</div>
+  <div class="section-label-de">[OPENING — Maqam Saba, solo nylon-string guitar, solo male voice, low-middle register, dry and orderly pulse, unmeasured — four linen garments lying one on top of the other, a man counting them before he dresses, and if one is missing the morning does not begin]</div>
+  <div class="perf-note">Gitarre allein zwei Takte, dann Stimme, tiefe bis mittlere Lage,
+  <em>mp</em>. Saba wird hier <strong>trocken</strong> genommen: kein Schwellenpathos, kein
+  Andachtston — es wird ein Stapel gezählt. Zeile 2 im Sprechduktus. Zeile 3 ist der Kern der Karte
+  und wird trotzdem leise gesungen; deutliche Zäsur vor <em>אֵין</em>, dann auf
+  <em>מַתְחִיל</em> ein abgesetzter Ton und Stille.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">אַרְבָּעָה בִּגְדֵי פִשְׁתָּן מֻנָּחִים זֶה עַל זֶה,</span>
+      <span class="line">וְאִישׁ מוֹנֶה אוֹתָם לִפְנֵי שֶׁהוּא לוֹבֵשׁ,</span>
+      <span class="line">וְאִם חָסֵר אֶחָד — אֵין הַבֹּקֶר מַתְחִיל.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Vier Leinengewänder liegen aufeinander,</span>
+      <span class="line">und einer zählt sie, bevor er sich anzieht,</span>
+      <span class="line">und fehlt eines — dann fängt der Morgen nicht an.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original, kein Zitat.</strong> Das Bild folgt dem Vorschlag
+    der Fahrplankarte (vier Stücke Leinen, und ohne das vierte fängt nichts an). Sachlich gedeckt
+    durch Klei HaMikdash 8:1 (<em>אַרְבָּעָה כֵּלִים … שֶׁל פִּשְׁתָּן</em>) und 10:4 (wer mit
+    weniger als vieren dient, dessen Dienst ist ungültig).
+    <br><strong>Raumregel eingehalten:</strong> die Gewänder liegen ausdrücklich nirgendwo — kein
+    Fach, keine Kammer, kein Regal; das ist Karte 11. Die Petichah <strong>erklärt nichts</strong>
+    und nennt kein einziges der vier Stücke beim Namen; die Liste beginnt erst in Abschnitt II.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ב · בֵּית א — Beit Alef · was organisatorisch tatsächlich geschieht</div>
+  <div class="section-label-de">[VERSE I — Rambam, Klei HaMikdash 8:1 and 10:4 — the garments of an ordinary priest are four items: tunic, breeches, headgear and sash, all four of white linen, the sash alone embroidered; and one who serves with fewer than four, his service is invalid, mf, plainly narrated]</div>
+  <div class="perf-note">Vier Zeilen im Grundpuls, <em>mf</em>, streng gleichmäßig — hier wird eine
+  Halacha referiert. <strong>Zeile 2 ist eine Inventarliste:</strong> je ein Anschlag pro Stück,
+  deutlich getrennt, kein Legato, keine Steigerung zum vierten hin. Zeile 3 nennt die Ausnahme des
+  Avnet ohne Nachdruck. Zeile 4 knapp und hart; auf <em>פְּסוּלָה</em> ein abgesetzter Ton, dann
+  unmittelbar der Pizmon.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">בִּגְדֵי כֹּהֵן הֶדְיוֹט הֵם אַרְבָּעָה כֵּלִים:</span>
+      <span class="line">כֻּתֹּנֶת וּמִכְנָסַיִם וּמִגְבַּעַת וְאַבְנֵט,</span>
+      <span class="line">וְאַרְבַּעְתָּן שֶׁל פִּשְׁתָּן לְבָנִים, וְהָאַבְנֵט לְבַדּוֹ רָקוּם בְּצֶמֶר,</span>
+      <span class="line">וְהָעוֹבֵד בְּפָחוֹת מֵאַרְבָּעָה — עֲבוֹדָתוֹ פְּסוּלָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Die Gewänder des gewöhnlichen Kohen sind vier Stücke:</span>
+      <span class="line">Kutonet und Michnasajim und Migba'ot und Avnet,</span>
+      <span class="line">und alle vier aus weißem Leinen, und allein der Avnet ist bestickt,</span>
+      <span class="line">und wer mit weniger als vieren dient — dessen Dienst ist ungültig.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Zeilen 1–3: Rambam, Klei HaMikdash 8:1 — nahezu wörtlich.</strong>
+    Die Reihenfolge der Aufzählung ist <strong>Rambams eigene</strong> und wird nicht umgestellt —
+    sie ist eine Bestandsliste, nicht die Reihenfolge des Anlegens; die Anlege-Reihenfolge steht im
+    Gescher und ist eine andere. Zwei Anpassungen, genannt: <em>חוּטָן כָּפוּל שִׁשָּׁה</em>
+    ausgelassen (eine Herstellungsangabe, die die Karte nicht braucht) · <em>רָקוּם בְּצֶמֶר</em>
+    auf <em>רָקוּם</em> gekürzt, weil das Kilajim-Thema des Avnet in einer eigenen Halacha desselben
+    Kapitels steht und hier eine zweite Ebene aufgemacht hätte.
+    <br><strong>Zeile 4: Klei HaMikdash 10:4, sinngleich</strong> — <em>ein gewöhnlicher Kohen, der
+    mit weniger als vieren dient … sein Dienst ist ungültig</em>. Der Begriff
+    <em>מְחֻסַּר בְּגָדִים</em> und die dort folgende Strafandrohung sind bewusst weggelassen; siehe
+    Quellenprüfung.
+    <br><strong>Zur Korrektur:</strong> gesungen wird <em>מִגְבָּעוֹת</em> nach Rambam und
+    Schemot 28:40, nicht <em>מִצְנֶפֶת</em> aus der Zahlenprüfung der Prompt-Vorlage.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ג · בֵּית ב — Beit Bet · vier und acht, und derselbe Stoff mit zwei Namen</div>
+  <div class="section-label-de">[VERSE II — the boundary — four for every priest and eight for the High Priest; the mitznefet spoken of with Aharon is the migba'at spoken of with his sons, only wound differently; and here there is no locker and nobody handing out, only the garment itself, mp, evenly spoken]</div>
+  <div class="perf-note">Register eine Spur tiefer, <em>mp</em> — dieser Abschnitt zieht zwei
+  Grenzen und wird deshalb nicht lauter, sondern genauer. Zeile 1 ohne Betonung auf
+  <em>וּשְׁמוֹנָה</em>: die Acht ist hier eine Abgrenzung, kein Aufstieg. Zeilen 2–3 sind ein
+  gedanklicher Bogen und werden ohne Zäsur dazwischen genommen; auf <em>מִגְבַּעַת</em> ein
+  abgesetzter Ton. Zeile 4 sehr leise, fast beiseitegesprochen. Danach der Pizmon zum zweiten Mal,
+  <em>mf</em>, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">אַרְבָּעָה לְכֹל כֹּהֵן הֶדְיוֹט, וּשְׁמוֹנָה בִּבְגָדֵי זָהָב לַכֹּהֵן הַגָּדוֹל,</span>
+      <span class="line">וְהַמִּצְנֶפֶת הָאֲמוּרָה בְּאַהֲרֹן הִיא הַמִּגְבַּעַת שֶׁבְּבָנָיו,</span>
+      <span class="line">אֶלָּא שֶׁבָּנָיו צוֹנְפִין בָּהּ כְּכוֹבַע — וּלְפִיכָךְ נִקְרֵאת מִגְבַּעַת.</span>
+      <span class="line">וְכָאן אֵין אָנוּ מוֹנִים חַלּוֹן וְלֹא מִי שֶׁמְּחַלֵּק — רַק אֶת הַבֶּגֶד עַצְמוֹ.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Vier für jeden Kohen, und acht für den Kohen Gadol,</span>
+      <span class="line">und die Mizneffet, die bei Aharon genannt ist, ist die Migba'at bei seinen Söhnen,</span>
+      <span class="line">nur dass seine Söhne sie wie eine Kappe winden — und darum heißt sie Migba'at.</span>
+      <span class="line">Und hier ist kein Fach und keiner, der ausgibt — nur das Gewand selbst.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Zeilen 2–3: Rambam, Klei HaMikdash 8:2 — nahezu wörtlich</strong>
+    (<em>וּמִצְנֶפֶת הָאֲמוּרָה בְּאַהֲרֹן הִיא הַמִּגְבַּעַת הָאֲמוּרָה בְּבָנָיו, אֶלָּא
+    שֶׁכֹּהֵן גָּדוֹל צוֹנֵף בָּהּ … וּבָנָיו צוֹנְפִין בָּהּ כְּכוֹבַע, וּלְפִיכָךְ נִקְרֵאת
+    מִגְבַּעַת</em>). Der Vergleich für die Wickelweise des Kohen Gadol ist ausgelassen, weil er ein
+    Bild einführt, das die Karte nicht braucht; die Auslassung ist bewusst.
+    <strong>Diese beiden Zeilen sind zugleich die Begründung der Korrektur</strong> gegenüber der
+    Prompt-Vorlage: derselbe Stoff, zwei Namen, zwei Trägergruppen.
+    <br><strong>Zeile 1</strong> nennt die Acht nach Klei HaMikdash 8:2; sie steht hier
+    ausschließlich zur Abgrenzung und wird in Karte 10 entfaltet.
+    <br><strong>Zeile 4 ist original</strong> und hält die zweite Rollengrenze im gesungenen Text
+    fest: Ausgabe und Fächer sind Karte 11. <em>חַלּוֹן</em> steht nur in der Verneinung — die
+    sechsundneunzig Fächer werden weder genannt noch gezählt.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ד · פִּזְמוֹן — Pizmon · dreimal, unverändert</div>
+  <div class="section-label-de">[REFRAIN ×3 — Exodus 28:40 and Rambam, Klei HaMikdash 8:4, verbatim — for honour and for beauty: new, fitting, and to his measure; not soiled and not torn, mf, same each time, no build, dry]</div>
+  <div class="perf-note">Der Pizmon steht nach Beit Alef, nach Beit Bet und nach dem Si — dreimal,
+  jedes Mal identisch, <em>mf</em>. <strong>Die größte Gefahr des ganzen Liedes:</strong>
+  <em>לְכָבוֹד וּלְתִפְאָרֶת</em> lädt zum Feiern ein, und das ist hier falsch — der Satz ist bei
+  Rambam der Grund für eine <em>Zustandsprüfung</em>. Deshalb: kein Crescendo, kein Vibrato zur
+  Erwärmung, kein Halteton auf <em>וּלְתִפְאָרֶת</em>. Zäsur vor dem Gedankenstrich; die drei
+  Adjektive je ein Anschlag; Zeile 2 trocken, auf <em>מְקֹרָעִים</em> abgesetzt.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">לְכָבוֹד וּלְתִפְאָרֶת — חֲדָשִׁים, נָאִים, וּכְמִדָּתוֹ,</span>
+      <span class="line">וְלֹא מְטֻשְׁטָשִׁים וְלֹא מְקֹרָעִים.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Zur Ehre und zur Zierde — neu, ansehnlich und nach seinem Maß,</span>
+      <span class="line">und nicht verschmutzt und nicht zerrissen.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Verbatim-Zitat der Karte:</strong>
+    <em>לְכָבוֹד וּלְתִפְאָרֶת</em> — zeichengenau, kein Wort geändert. Herkunft: Schemot 28:40
+    (über die Gewänder der Söhne Aharons) und 28:2 (über Aharon); Rambam zitiert die Wendung in
+    Klei HaMikdash 8:4.
+    <br><strong>Der Rest der beiden Zeilen folgt 8:4</strong>: <em>חֲדָשִׁים נָאִים</em> wörtlich ·
+    <em>וּכְמִדָּתוֹ</em> fasst die dortigen Untauglichkeitsgründe <em>אֲרֻכִּין יֶתֶר עַל
+    מִדָּתוֹ אוֹ קְצָרִים פָּחוֹת מִמִּדָּתוֹ</em> positiv zusammen · <em>מְטֻשְׁטָשִׁים</em> und
+    <em>מְקֹרָעִים</em> stehen wörtlich.
+    <br><strong>Bewusst nicht gesungen:</strong> <em>מְשֻׁלָּשִׁים</em> — die Bedeutung ist
+    auslegungsbedürftig, und eine Deutung im gesungenen Text würde eine Quelle behaupten, die an
+    dieser Stelle nicht eindeutig ist. Ebenfalls nicht gesungen: <em>כְּדֶרֶךְ בִּגְדֵי
+    הַגְּדוֹלִים</em>, weil der Vergleich in einer Organisationskarte als Standesaussage missklänge.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ה · גֶּשֶׁר — Gescher · מָה נַעֲשֶׂה עַכְשָׁו</div>
+  <div class="section-label-de">[VERSE III — the bridge — remember four words in the order of dressing: breeches, tunic, sash, headgear; and say them until you no longer need to count, mp, slower, each word attacked separately]</div>
+  <div class="perf-note">Tempo eine Spur zurück, <em>mp</em>. Zeile 1 ist eine echte Frage —
+  steigende Wendung auf <em>עֲבוֹדָה</em>, dann Pause. <strong>Zeile 3 ist die eigentliche
+  Handlung:</strong> vier Wörter, je ein Anschlag, gleiche Länge, gleiche Lautstärke, deutlich
+  getrennt — <em>kein</em> Legato und <em>kein</em> Crescendo zum vierten hin. Wer sie als Melodie
+  singt, hat aus einer Merkhilfe eine Litanei gemacht. Zeile 4 ruhig und leise.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְאֵין בֶּגֶד וְאֵין עֲבוֹדָה?</span>
+      <span class="line">נִזְכֹּר אַרְבַּע מִלִּים כְּסֵדֶר הַלְּבִישָׁה:</span>
+      <span class="line">מִכְנָסַיִם · כֻּתֹּנֶת · אַבְנֵט · מִגְבַּעַת,</span>
+      <span class="line">וְנֹאמַר אוֹתָן עַד שֶׁלֹּא נִצְטָרֵךְ לִסְפֹּר.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, da es kein Gewand gibt und keinen Dienst?</span>
+      <span class="line">Wir merken uns vier Wörter in der Reihenfolge des Anlegens:</span>
+      <span class="line">Michnasajim · Kutonet · Avnet · Migba'at,</span>
+      <span class="line">und wir sprechen sie, bis wir nicht mehr zählen müssen.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Genau eine Tikkun-Handlung, wörtlich aus der
+    Fahrplankarte:</strong> die vier Wörter in dieser Reihenfolge merken. Es ist eine
+    <strong>Erinnerungshandlung</strong>, keine simulierte Tempel-Avodah: es wird nichts angelegt
+    und nichts nachgestellt.
+    <br><strong>Die Reihenfolge ist nicht die von Beit Alef — und das ist beabsichtigt.</strong>
+    Klei HaMikdash 8:1 zählt die vier Stücke als <em>Bestand</em> auf; die Reihenfolge des Gescher
+    ist die des <em>Anlegens</em>: zuerst die Michnasajim, dann die Kutonet, dann der Avnet, zuletzt
+    der Kopfbund. Sie entspricht der Darstellung in Klei HaMikdash, Perek 10, wo das Umgürten dem
+    Winden des Kopfbunds vorangeht; die Halacha-Nummer wird bewusst nicht angegeben.
+    <br><em>אַרְבַּע מִלִּים</em> — die Zahl steht als Wort und zählt hier Wörter, nicht Gewänder.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ו · שִׂיא — Si · Organisation wird Verantwortung</div>
+  <div class="section-label-de">[VERSE IV — first person, restrained — when I am in a hurry I put on whatever comes to hand and say the heart is the main thing; the halacha said otherwise: first the garment, then the service, mf, not pious]</div>
+  <div class="perf-note">Wechsel in die erste Person, <em>mf</em>, wieder im Grundpuls. Zeile 2 gibt
+  eine bequeme Alltagsformel wieder und wird fast <em>gesprochen</em> — sie darf nicht schön
+  klingen. Zeile 3 ist zweiteilig, mit deutlicher Zäsur vor <em>קֹדֶם</em>; beide Hälften gleich
+  laut, keine Belehrung. Zeile 4 knapp; auf <em>מַתְחִיל</em> ein abgesetzter Ton. Danach der Pizmon
+  zum dritten und letzten Mal, <em>mf</em>, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וַאֲנִי, כְּשֶׁאֲנִי מְמַהֵר וְלוֹבֵשׁ מַה שֶּׁבָּא לְיָדִי,</span>
+      <span class="line">אוֹמֵר שֶׁהַלֵּב הוּא הָעִקָּר וְהַשְּׁאָר טָפֵל,</span>
+      <span class="line">וְהַהֲלָכָה אוֹמֶרֶת אַחֶרֶת: קֹדֶם הַבֶּגֶד, וְאַחַר כָּךְ הָעֲבוֹדָה;</span>
+      <span class="line">עַל כֵּן אֶבְדֹּק אֶת הַכְּלִי לִפְנֵי שֶׁאֲנִי מַתְחִיל.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und ich, wenn ich es eilig habe und anziehe, was mir in die Hand kommt,</span>
+      <span class="line">sage ich, das Herz sei die Hauptsache und der Rest nebensächlich,</span>
+      <span class="line">und die Halacha hat anders gesagt: zuerst das Gewand, dann der Dienst;</span>
+      <span class="line">darum prüfe ich das Gerät, bevor ich anfange.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original.</strong> Der Abschnitt zieht die Konsequenz aus
+    Klei HaMikdash 8:4 und 10:4, ohne eine Halacha zu behaupten: wenn ein unpassendes Gewand den
+    Dienst ungültig macht, dann ist die Prüfung der Ausrüstung selbst ein Teil des Dienstes und
+    keine Vorstufe davon. <em>כְּלִי</em> ist bewusst gewählt — Rambam nennt die Gewänder in 8:1
+    ebenfalls <em>כֵּלִים</em>, also Ausrüstungsstücke.
+    <br><strong>Kein Gottesname</strong>, kein Zukunftsbezug, keine Maschiach-Nennung. <strong>Nicht
+    fromm:</strong> der Abschnitt formuliert keine Herzensfrömmigkeit und auch nicht ihr Gegenteil,
+    sondern eine Reihenfolge. <em>הַלֵּב הוּא הָעִקָּר</em> steht ausdrücklich als <em>Zitat der
+    eigenen Bequemlichkeit</em> und nicht als Lehrsatz.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ז · קוֹדָה — Coda · Übergabe an Karte 10</div>
+  <div class="section-label-de">[CLOSING — five words, spoken almost, one attack and silence — and now, from the four, to the eight]</div>
+  <div class="perf-note">Fünf Wörter. Gitarre setzt aus; die Zeile steht allein. Kein Ritardando und
+  keine Schlusswendung — Jesod trägt weiter, es schließt nicht ab. Der letzte Ton auf
+  <em>הַשְּׁמוֹנָה</em> wird abgesetzt und nicht zur Finalis geführt; danach mindestens drei
+  Sekunden Stille. Die Coda öffnet Karte 10: von der Standardausrüstung zur Sonderausrüstung.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וְעַכְשָׁו מִן הָאַרְבָּעָה — אֶל הַשְּׁמוֹנָה.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und jetzt: von den vieren — zu den achten.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original, fünf Wörter, reicht an Karte 10
+    weiter</strong> (בִּגְדֵי כֹּהֵן גָּדוֹל — זָהָב וְלָבָן · Malchut · Maqam Hijaz). Sachlich
+    gedeckt durch Klei HaMikdash 8:2, wo die acht ausdrücklich als <em>die vier jedes Kohen</em>
+    plus vier weitere bestimmt werden — die Coda geht also innerhalb derselben Halacha weiter. Sie
+    <strong>greift dem nicht vor</strong>: sie nennt weder Me'il noch Ephod noch Choschen noch Ziz,
+    und sie erwähnt die vier weißen Jom-Kippur-Gewänder mit keinem Wort.</div>
+  </div>
+</div>
+
+<!-- ══ TIKKUN ══ -->
+<div class="sec-div" id="tikkun">
+  <span class="sec-num">ד</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מַעֲשֵׂה הַתִּקּוּן — genau eine Handlung</span>
+    <span class="sec-sub">Erinnerungshandlung · ausführbar, mit Verb und Objekt · keine simulierte Tempel-Avodah, kein Anlegen von Gewändern</span>
+  </div>
+</div>
+
+<div class="tikkun-box">
+  <div class="tikkun-title-he">אַרְבַּע מִלִּים כְּסֵדֶר הַלְּבִישָׁה — עַד שֶׁאֵינָן צְרִיכוֹת סְפִירָה</div>
+  <div class="tikkun-title-de">Merke die vier Wörter in Reihenfolge: מִכְנָסַיִם · כֻּתֹּנֶת · אַבְנֵט · מִגְבַּעַת</div>
+  <div class="tikkun-src">רמב״ם הלכות כְּלֵי הַמִּקְדָּשׁ ח׳:א׳ · ח׳:ד׳ · י׳:ד׳ · וּפֶרֶק י׳ בְּסֵדֶר הַלְּבִישָׁה · שְׁמוֹת כ״ח:מ׳</div>
+  <div class="tikkun-body">
+    <strong>Die Handlung, in drei Schritten:</strong>
+    <br>
+    <strong>1 · Vier Wörter, eine Reihenfolge.</strong> <em>Michnasajim · Kutonet · Avnet ·
+    Migba'at.</em> Von unten nach oben, so wie man sich tatsächlich anzieht. Nicht alphabetisch,
+    nicht nach Wichtigkeit, nicht in der Reihenfolge der Bestandsliste in 8:1 — die ist eine andere
+    und darf es sein.
+    <br>
+    <strong>2 · Sprechen, bis das Zählen aufhört.</strong> Solange man mitzählt, sind es vier
+    Einzelstücke; wenn die Reihe von selbst kommt, ist es ein <em>Satz</em>. Genau das ist der
+    Unterschied zwischen Kleidung und Ausrüstung, und er ist der ganze Inhalt dieser Karte.
+    <br>
+    <strong>3 · Nichts hinzufügen.</strong> Kein fünftes Wort, keine Farbe, keine Deutung, keine
+    Bedeutung der einzelnen Stücke. Wer der Migba'at eine Symbolik gibt, hat eine Quelle erfunden.
+    <br><br>
+    <strong>Warum genau diese Handlung:</strong> Der Piyut behauptet, dass ohne das vierte Stück der
+    Morgen nicht anfängt. Das ist keine Stimmung, sondern Halacha — wer mit weniger als vieren
+    dient, dessen Dienst ist ungültig. Eine Vollständigkeitsregel prüft man nicht durch Nachdenken,
+    sondern indem man die Liste so oft sagt, dass eine Lücke sofort auffällt.
+    <br><br>
+    <strong>Was der Tikkun nicht ist:</strong> kein Anlegen und kein Nachbilden von Gewändern, keine
+    Anfertigung, keine Zuordnung eines Stücks an eine heutige Person und keine Deutung der Stoffe.
+    Es ist eine Erinnerungshandlung an vier Wörtern — und sie bleibt es.
+  </div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="sec-div" id="hearot">
+  <span class="sec-num">ה</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הוֹרָאוֹת בִּיצוּעַ — Aufführungshinweise</span>
+    <span class="sec-sub">Tempo · Maqam · Register · Vokalführung · und was in diesem Lied nicht vorkommt</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">יְסוֹד בְּסַבָּא — צִיּוּד, לֹא תְּהִלָּה</div>
+  <div class="info-title-de">Jesod in Saba — Ausrüstung, keine Preisung</div>
+  <div class="info-body">
+    <strong>Tempo.</strong> Probenreferenz ~56 BPM — dieselbe wie Karte 01, aber <em>rubato</em>:
+    ein deutlicher, ungemessener Puls ohne Taktschlag, weil es kein Schlaginstrument gibt. Der
+    Fahrplan verlangt für diese Karte ausdrücklich einen <strong>trockenen, geordneten Puls</strong>;
+    die einzige Tempoänderung ist der Rückgang im Gescher.<br><br>
+    <strong>Die zentrale Warnung.</strong> <em>לְכָבוֹד וּלְתִפְאָרֶת</em> zieht Feierlichkeit an —
+    und das wäre hier falsch. Bei Rambam ist der Satz der Grund für eine <strong>Zustandsprüfung</strong>:
+    neu, ansehnlich, passend, nicht verschmutzt, nicht zerrissen. Kein Crescendo im Pizmon, kein
+    Halteton auf <em>וּלְתִפְאָרֶת</em>, kein Vibrato zur Erwärmung. <strong>Kein Triumph.</strong>
+    <br><br>
+    <strong>Register.</strong> Tief bis mittel, durchgehend. Kein Aufstieg in die hohe Lage, auch
+    nicht im Si. Beit Bet liegt am tiefsten.
+    <br><br>
+    <strong>Vokalführung.</strong> Haltetöne nur auf offenen Vokalen an Phrasenenden:
+    <em>מַתְחִיל</em>, <em>כְּלִים</em>, <em>הַלְּבִישָׁה</em>. In den beiden Aufzählungen —
+    Beit Alef Zeile 2 und Gescher Zeile 3 — <strong>keine Haltetöne und keine Ornamente</strong>: je
+    ein Anschlag pro Gewandnamen. Zahlwörter werden angeschlagen, nicht gehalten.
+    <br><br>
+    <strong>Dynamik.</strong> <em>mp</em> in der Petichah · <em>mf</em> in Beit Alef und im
+    Pizmon · <em>mp</em> in Beit Bet und im Gescher · <em>mf</em> im Si · die Coda gesprochen-nah.
+    Es gibt <strong>keine Steigerung</strong> über das Stück hinweg.<br></div>
+</div>
+
+<!-- ══ QUELLENAPPARAT ══ -->
+<div class="sec-div" id="mekorot">
+  <span class="sec-num">ו</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מְקוֹרוֹת — Quellenapparat</span>
+    <span class="sec-sub">Alle im Lied und in der Seite verwendeten Stellen, in der Reihenfolge ihrer Verbindlichkeit</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">מְקוֹרוֹת הַכַּרְטִיס</div>
+  <div class="info-title-de">Quellen dieser Karte</div>
+  <div class="info-body">
+    <strong>Leitquelle.</strong> Rambam, Mischneh Torah, Hilchot Klei HaMikdash weHaOwdin bo
+    <em>8:1</em> (die drei Gewandarten und die vier Stücke des gewöhnlichen Kohen; trägt Beit Alef)
+    und <em>8:4</em> (<em>חֲדָשִׁים נָאִים … לְכָבוֹד וּלְתִפְאָרֶת</em> und die
+    Untauglichkeitsgründe; trägt den Pizmon). Beide Halacha-Nummern geprüft und bestätigt.
+    <br><br>
+    <strong>Weitere Rambam-Stellen.</strong> <em>8:2</em> — die acht Gewänder des Kohen Gadol und
+    die Gleichsetzung von Mizneffet und Migba'at; trägt Beit Bet und begründet die Korrektur ·
+    <em>10:4</em> — <em>mechussar begadim</em>, der Dienst mit weniger als vier Gewändern ist
+    ungültig; trägt Beit Alef, Zeile 4. Die Nummer 10:4 wurde über zwei unabhängige Sekundärzitate
+    derselben Stelle bestätigt · <em>Perek 10</em> — die Reihenfolge des Anlegens, mit dem Avnet vor
+    dem Kopfbund; trägt den Gescher, <strong>ohne Halacha-Nummer geführt</strong>.
+    <br><br>
+    <strong>Tanach.</strong> Schemot 28:40 — <em>וְלִבְנֵי אַהֲרֹן תַּעֲשֶׂה כֻתֳּנֹת … וּמִגְבָּעוֹת
+    תַּעֲשֶׂה לָהֶם לְכָבוֹד וּלְתִפְאָרֶת</em>, die für diese Karte einschlägige Stelle · 28:2 —
+    dieselbe Wendung über Aharons Gewänder · 28:4 und 28:37 — die Mizneffet bei Aharon. Keiner der
+    Verse wird im gesungenen Text zitiert; die Wendung selbst steht über Rambam im Pizmon.
+    <br><br>
+    <strong>Mischna.</strong> Yoma, Perek 7 — der Kohen Gadol dient in acht Geräten und der
+    gewöhnliche in vieren. Herangezogen zur Klärung der Namensfrage, weil die Mischna dort für den
+    gewöhnlichen Kohen <em>מִצְנֶפֶת</em> schreibt; die Auflösung steht bei Rambam in 8:2. Die
+    Mischna-Nummer wird bewusst nicht angegeben.
+    <br><br>
+    <strong>Projektinterne Bezüge.</strong> Karte 08 (wer nicht ausgelost war, legte die
+    Dienstkleidung ab — derselbe Vorgang von der anderen Seite) · Karte 10 (die acht goldenen und
+    die vier weißen Gewänder) · Karte 11 (sechsundneunzig Fächer, Ausgabe und Rückgabe).
+    <br><br>
+    <strong>Nicht verwendet und deshalb auch nicht zitiert:</strong> keine kabbalistische Deutung
+    der Gewänder — Sefirah und Maqam sind der Rahmen dieses Zyklus, nicht ein Beleg für Halacha, und
+    eine Symbolik der vier Stücke würde hier eine Quelle behaupten, die nicht gelesen wurde · keine
+    Rashash-, Ramchal- oder Ben-Isch-Chai-Stelle · keine Angaben aus dem weiteren Verlauf von
+    Klei HaMikdash 8 zu Maßen, Dochten, Kilajim und Finanzierung.</div></div>
+
+<div class="closing-box">
+  <div class="closing-he">אַרְבָּעָה כֵּלִים — וּבְפָחוֹת מֵהֶם עֲבוֹדָתוֹ פְּסוּלָה</div>
+  <div class="closing-de">Karte 09 von vierundzwanzig · Beginn von Tor III. Vier Stücke Leinen sind
+  kein Schmuck, sondern die Bedingung des Dienstes — vollständig, passend, unbeschädigt. Und ohne
+  das vierte fängt der Morgen nicht an.</div>
+  <div class="closing-stats">
+    <strong>יְסוֹד</strong> · מַקָּאם <strong>סַבָּא</strong> · ‎~56 BPM · אִרְגּוּן, לֹא קׇרְבָּן · תִּקּוּן: <strong>מַעֲשֵׂה זִכָּרוֹן</strong><br>
+    שִׁבְעָה חֲלָקִים · פִּזְמוֹן שָׁלֹשׁ פְּעָמִים · בְּלִי הַגְבָּרָה · בְּלִי נִצָּחוֹן<br>
+    כֻּתֹּנֶת · מִכְנָסַיִם · מִגְבַּעַת · אַבְנֵט — אַרְבָּעָה שֶׁל פִּשְׁתָּן<br>
+    כְּסֵדֶר הַלְּבִישָׁה: מִכְנָסַיִם · כֻּתֹּנֶת · אַבְנֵט · מִגְבַּעַת<br>
+    גִּיטָרָה יְחִידָה · קוֹל גֶּבֶר יְחִידִי · בְּלִי תֻּפִּים · בְּלִי מַקְהֵלָה
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-he">מִשְׁמְרוֹת הַמִּקְדָּשׁ · כֹּהֲנִים וּלְוִיִּם · שַׁעַר הַבְּגָדִים · כַּרְטִיס ט׳</div>
+  <div class="footer-chain">יְסוֹד · מַלְכוּת · כֶּתֶר · חָכְמָה — אַרְבַּעַת שַׁעֲרֵי הַבְּגָדִים</div>
+  <p>
+    Quellen: Rambam, Mischneh Torah, Hilchot Klei HaMikdash weHaOwdin bo 8:1 · 8:2 · 8:4 · 10:4 ·
+    Perek 10 (Reihenfolge des Anlegens, ohne Halacha-Nummer) · Schemot 28:2 · 28:4 · 28:40 ·
+    Mischna Yoma, Perek 7.
+    Verbatim-Zitat zeichengenau. Die Zahlenprüfung der Prompt-Vorlage nennt <em>Mizneffet</em>;
+    richtig ist nach Rambam 8:1 und Schemot 28:40 die <em>Migba'at</em> — die Korrektur steht in der
+    Quellenprüfung und wird im Lied selbst begründet. Alle Kürzungen und Auslassungen sind in den
+    piyut-ref-Boxen der betroffenen Abschnitte ausgewiesen.
+  </p>
+  <p>
+    Sephardische Quellenhierarchie · Jerusalem / Raschasch-Rahmen als heutiger Tikkun-Rahmen, nicht
+    als historische Dienstordnung · die antike Tempelorganisation folgt Tanach, Mischna, Bavli und
+    Rambam ·Sefirah bestimmt den Maqam (Jesod → Saba) · genau eine Tikkun-Handlung ·
+    vier Gewänder des gewöhnlichen Kohen und acht des Kohen Gadol getrennt geführt · Ausgabe und
+    Fächer nicht vorweggenommen · keine Gewandsymbolik · Korban-Mechanik nicht dupliziert ·
+    Tor-Angabe gegenüber der Prompt-Vorlage korrigiert (Tor III) · Stand August 2026.
+  </p>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+</div>
+
+
+</body></html>

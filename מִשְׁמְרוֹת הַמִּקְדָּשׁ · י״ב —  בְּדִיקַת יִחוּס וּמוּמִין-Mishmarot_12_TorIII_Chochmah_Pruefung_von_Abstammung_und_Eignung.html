@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="he-IL"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>בְּדִיקַת יִחוּס וּמוּמִין · חָכְמָה · מַקָּאם רָאסְט · Mishmarot HaMikdash · Karte 12 / 24</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;700;900&amp;family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#07090B;--deep:#0C0E11;--layer:#111418;--card:#0F1216;
+  --parchment:#efe9db;--parch-dim:#c2baa6;
+  --ivory:#f2ecdd;--ivory-dim:#a49c88;
+  --silver:#c4c8cc;--silver-dim:#787d85;
+  --text:#a5a29a;
+  /* TOR I — Bronze / Stein / Lapis */
+  --chag:#8FA7B5;--chag-lt:#BFD2DC;--chag-dim:#5f7280;
+  --chag-bg:rgba(143,167,181,.06);--chag-bdr:rgba(143,167,181,.26);--chag-glow:rgba(143,167,181,.16);
+  /* SEFIRAH-NUANCE */
+  --bok:#A78462;--bok-lt:#CBA880;--bok-bg:rgba(167,132,98,.07);--bok-bdr:rgba(167,132,98,.28);--bok-glow:rgba(167,132,98,.18);
+  /* MAQAM-AKZENT */
+  --acc:#C8A860;--acc-lt:#E3C888;
+  --p-high:#c82020;--p-mid:#c87c18;--p-low:#4a7858;--p-ref:#4060a0;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--silver);font-family:'EB Garamond',serif;overflow-x:hidden;line-height:1.85;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 16% 10%,rgba(143,167,181,.10) 0%,transparent 48%),radial-gradient(ellipse at 84% 26%,rgba(167,132,98,.07) 0%,transparent 42%),radial-gradient(ellipse at 10% 70%,rgba(200,168,96,.08) 0%,transparent 45%),radial-gradient(ellipse at 90% 84%,rgba(110,134,180,.06) 0%,transparent 42%),radial-gradient(ellipse at 50% 50%,rgba(12,14,17,.86) 0%,transparent 70%);}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 9% 12%,rgba(143,167,181,.28) 0%,transparent 100%),radial-gradient(1px 1px at 46% 6%,rgba(167,132,98,.30) 0%,transparent 100%),radial-gradient(1px 1px at 80% 18%,rgba(143,167,181,.24) 0%,transparent 100%),radial-gradient(1px 1px at 27% 44%,rgba(194,186,166,.22) 0%,transparent 100%),radial-gradient(1px 1px at 66% 60%,rgba(167,132,98,.20) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 14% 76%,rgba(143,167,181,.26) 0%,transparent 100%),radial-gradient(1px 1px at 91% 80%,rgba(167,132,98,.22) 0%,transparent 100%),radial-gradient(1px 1px at 37% 90%,rgba(194,186,166,.18) 0%,transparent 100%);}
+.nav{position:sticky;top:0;z-index:200;background:rgba(7,9,11,.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(143,167,181,.20);display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-weight:900;padding:12px 22px;border-right:1px solid rgba(143,167,181,.16);white-space:nowrap;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:1px;}
+.nav-logo-main{font-size:.98em;color:var(--chag-lt);letter-spacing:.04em;direction:rtl;}
+.nav-logo-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.50em;color:var(--silver-dim);font-weight:300;letter-spacing:.14em;direction:ltr;}
+.nav-sec{display:flex;align-items:stretch;border-right:1px solid rgba(143,167,181,.08);flex-shrink:0;}
+.nav-sec a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.72em;text-decoration:none;padding:0 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;display:flex;align-items:center;color:var(--bok-lt);}
+.nav-sec a:hover,.nav-sec a:focus-visible{border-bottom-color:var(--bok);outline:none;}
+.wrap{max-width:1080px;margin:0 auto;padding:68px 44px 140px;position:relative;z-index:1;}
+.page-header{text-align:center;margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(143,167,181,.16);position:relative;}
+.page-header::after{content:'✦ ✡ ✦';position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--bg);padding:0 22px;color:var(--chag-dim);font-size:.52em;letter-spacing:.65em;}
+.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.76em;color:var(--chag-lt);letter-spacing:.26em;text-transform:uppercase;margin-bottom:22px;opacity:.75;}
+.sefer-letter{font-family:'Frank Ruhl Libre',serif;font-size:1.35em;color:var(--chag);font-weight:900;display:inline-block;margin-bottom:8px;text-shadow:0 0 30px var(--chag-glow);letter-spacing:.04em;}
+.page-he{font-family:'Frank Ruhl Libre',serif;font-size:2.5em;font-weight:900;color:var(--ivory);direction:rtl;letter-spacing:.05em;text-shadow:0 0 80px rgba(143,167,181,.24),0 0 140px rgba(143,167,181,.10);margin-bottom:8px;line-height:1.18;}
+.page-sub-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;color:var(--chag-lt);direction:rtl;letter-spacing:.08em;margin-bottom:10px;opacity:.78;}
+.page-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1em;color:var(--silver-dim);margin-bottom:24px;}
+.page-desc{font-size:.99em;color:var(--text);line-height:1.96;max-width:840px;margin:0 auto;text-align:left;}
+.page-desc strong{color:var(--ivory-dim);}
+.page-desc em{color:var(--chag-lt);font-style:italic;}
+.meta-box{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:30px 0 0;}
+.meta-item{font-family:'Cormorant Garamond',serif;font-size:.80em;padding:6px 14px;border-radius:12px;background:rgba(143,167,181,.07);color:var(--chag-lt);border:1px solid rgba(143,167,181,.20);letter-spacing:.05em;}
+.meta-item.warn{background:rgba(200,32,32,.10);color:#ff9a8a;border-color:rgba(200,32,32,.28);}
+.sec-div{display:flex;align-items:center;gap:26px;margin:76px 0 44px;padding:22px 30px;border-radius:8px;position:relative;overflow:hidden;color:var(--bok-lt);background:var(--bok-bg);border:1px solid var(--bok-bdr);}
+.sec-div::before{content:'';position:absolute;inset:0;opacity:.10;z-index:0;background:radial-gradient(ellipse at 20% 50%,currentColor 0%,transparent 60%);}
+.sec-num{font-family:'Frank Ruhl Libre',serif;font-size:3.2em;font-weight:900;opacity:.18;flex-shrink:0;z-index:1;}
+.sec-info{flex:1;display:flex;flex-direction:column;gap:6px;z-index:1;}
+.sec-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:700;direction:rtl;letter-spacing:.06em;}
+.sec-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.92em;opacity:.70;line-height:1.5;}
+.crit-box{background:rgba(200,32,32,.05);border:1px solid rgba(200,32,32,.26);border-left:4px solid #c82020;border-radius:8px;padding:22px 26px;margin:38px 0;}
+.crit-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:#ff9a8a;direction:rtl;margin-bottom:4px;}
+.crit-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:var(--silver-dim);margin-bottom:14px;}
+.crit-item{font-size:.92em;color:var(--text);line-height:1.8;margin-bottom:12px;padding-left:16px;border-left:1px solid rgba(200,32,32,.20);}
+.crit-item:last-child{margin-bottom:0;}
+.crit-item strong{color:var(--ivory-dim);}
+.crit-item em{color:var(--bok-lt);font-style:italic;}
+.crit-he{font-family:'Frank Ruhl Libre',serif;direction:rtl;color:var(--parchment);font-size:.98em;display:block;margin:8px 0;line-height:1.8;}
+.crit-flag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;padding:2px 9px;border-radius:9px;margin-right:8px;white-space:nowrap;}
+.f-ok{background:rgba(74,120,88,.18);color:#90d0a8;border:1px solid rgba(74,120,88,.34);}
+.f-warn{background:rgba(200,124,24,.16);color:#ffb060;border:1px solid rgba(200,124,24,.32);}
+.f-corr{background:rgba(200,32,32,.16);color:#ff8080;border:1px solid rgba(200,32,32,.32);}
+.song-card{background:var(--layer);border-radius:10px;margin-bottom:40px;overflow:hidden;border:1px solid var(--bok-bdr);transition:border-color .3s,box-shadow .3s;}
+.song-card:hover{border-color:var(--bok);box-shadow:0 8px 32px rgba(0,0,0,.34),0 0 48px var(--bok-glow);}
+.card-top{display:flex;align-items:center;gap:20px;padding:18px 26px;background:rgba(0,0,0,.24);border-bottom:1px solid rgba(255,255,255,.06);}
+.card-num{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;font-weight:700;direction:rtl;display:flex;align-items:center;gap:10px;color:var(--parchment);}
+.card-sefira{font-size:2em;opacity:.30;font-weight:900;}
+.card-titles{flex:1;display:flex;flex-direction:column;gap:4px;}
+.card-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.20em;font-weight:700;direction:rtl;letter-spacing:.04em;color:var(--bok-lt);}
+.card-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);}
+.card-priority{flex-shrink:0;}
+.priority-badge{font-size:.70em;padding:5px 12px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-weight:600;background:rgba(143,167,181,.14);color:var(--chag-lt);border:1px solid rgba(143,167,181,.30);}
+.card-body{display:grid;grid-template-columns:1.15fr 1.15fr .8fr;gap:0;border-bottom:1px solid rgba(255,255,255,.05);}
+.col{padding:24px 22px;border-right:1px solid rgba(255,255,255,.05);}
+.col:last-child{border-right:none;}
+.col-head{font-family:'Frank Ruhl Libre',serif;font-size:.82em;font-weight:700;color:var(--parch-dim);letter-spacing:.06em;margin-bottom:12px;text-transform:uppercase;}
+.col-text{font-size:.93em;line-height:1.75;color:var(--text);}
+.col-text strong{color:var(--ivory-dim);font-weight:600;}
+.col-text em{color:var(--silver);font-style:italic;}
+.mitzva-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+.mitzva-tag{font-family:'Frank Ruhl Libre',serif;font-size:.74em;padding:4px 10px;border-radius:10px;direction:rtl;background:rgba(167,132,98,.09);color:var(--bok-lt);border:1px solid rgba(167,132,98,.22);}
+.maqam-tag{font-family:'Cormorant Garamond',serif;font-size:.84em;padding:6px 14px;border-radius:12px;background:rgba(200,168,96,.11);color:var(--acc-lt);border:1px solid rgba(200,168,96,.30);display:inline-block;margin-top:10px;}
+.source-row{display:flex;gap:14px;padding:16px 26px;background:rgba(0,0,0,.20);align-items:flex-start;}
+.source-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:2px;color:var(--bok);}
+.source-row > div{flex:1;display:flex;flex-direction:column;gap:6px;}
+.source-he{font-family:'Frank Ruhl Libre',serif;font-size:.88em;direction:rtl;color:var(--parchment);line-height:1.6;}
+.source-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.84em;color:var(--silver-dim);line-height:1.55;}
+.verse-box{padding:16px 26px;display:flex;gap:14px;align-items:flex-start;background:rgba(167,132,98,.045);border-top:1px solid rgba(167,132,98,.10);}
+.verse-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:4px;color:var(--bok);}
+.verse-he{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;direction:rtl;line-height:1.75;flex:1;color:var(--bok-lt);}
+.info-box{background:rgba(167,132,98,.05);border:1px solid rgba(167,132,98,.22);border-left:4px solid var(--bok);border-radius:8px;padding:22px 26px;margin:32px 0;}
+.info-title{font-family:'Frank Ruhl Libre',serif;font-size:1.0em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:6px;}
+.info-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-bottom:12px;}
+.info-body{font-size:.94em;color:var(--text);line-height:1.85;}
+.info-body strong{color:var(--ivory-dim);}
+.info-body em{color:var(--bok-lt);font-style:italic;}
+.section-block{margin-bottom:34px;}
+.section-label{font-family:'Frank Ruhl Libre',serif;font-size:1.02em;font-weight:700;color:var(--bok-lt);direction:rtl;letter-spacing:.05em;padding:10px 18px;background:rgba(167,132,98,.08);border:1px solid rgba(167,132,98,.20);border-radius:6px 6px 0 0;border-bottom:none;}
+.section-label-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.80em;color:var(--silver-dim);padding:0 18px 10px;background:rgba(167,132,98,.08);border:1px solid rgba(167,132,98,.20);border-top:none;border-bottom:none;letter-spacing:.04em;}
+.perf-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.83em;color:rgba(196,200,204,.56);line-height:1.7;padding:12px 18px;background:rgba(0,0,0,.28);border-left:1px solid rgba(167,132,98,.20);border-right:1px solid rgba(167,132,98,.20);}
+.lyrics-block{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;padding:18px 18px 20px;background:rgba(0,0,0,.22);border:1px solid rgba(167,132,98,.20);border-top:none;border-bottom:none;}
+.lyrics-he,.lyrics-de{display:flex;flex-direction:column;gap:6px;}
+.lyrics-he{direction:rtl;text-align:right;}
+.lyrics-de{border-left:1px solid rgba(120,125,133,.16);padding-left:28px;}
+.lyrics-he .line{font-family:'Frank Ruhl Libre',serif;font-size:1.16em;color:var(--parchment);line-height:1.95;letter-spacing:.02em;}
+.lyrics-de .line{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver-dim);line-height:1.75;}
+.piyut-ref{display:flex;gap:14px;align-items:flex-start;padding:14px 18px;background:rgba(143,167,181,.045);border:1px solid rgba(167,132,98,.20);border-top:1px solid rgba(143,167,181,.14);border-radius:0 0 6px 6px;}
+.piyut-ref-tag{font-family:'Frank Ruhl Libre',serif;font-size:.68em;font-weight:700;direction:rtl;letter-spacing:.08em;text-transform:uppercase;flex-shrink:0;padding-top:3px;color:var(--chag-lt);}
+.piyut-ref-body{flex:1;font-size:.86em;line-height:1.75;color:var(--text);}
+.piyut-ref-body strong{color:var(--ivory-dim);}
+.piyut-ref-body em{color:var(--chag-lt);font-style:italic;}
+.chazarah-box{background:rgba(143,167,181,.055);border:1px solid rgba(143,167,181,.24);border-radius:8px;padding:18px 22px;margin:30px 0;}
+.chazarah-tag{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.20em;text-transform:uppercase;color:var(--chag-lt);margin-bottom:10px;opacity:.85;}
+.chazarah-he{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;direction:rtl;color:var(--ivory);line-height:1.95;text-shadow:0 0 30px var(--chag-glow);}
+.chazarah-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:var(--silver-dim);margin-top:8px;line-height:1.7;}
+.tikkun-box{background:linear-gradient(135deg,rgba(167,132,98,.09),rgba(7,9,11,.88));border:2px solid rgba(167,132,98,.30);border-radius:10px;padding:26px 28px;margin:38px 0;}
+.tikkun-title-he{font-family:'Frank Ruhl Libre',serif;font-size:1.10em;font-weight:700;color:var(--bok-lt);direction:rtl;margin-bottom:4px;}
+.tikkun-title-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.90em;color:var(--silver);margin-bottom:10px;}
+.tikkun-src{font-family:'Frank Ruhl Libre',serif;font-size:.80em;direction:rtl;color:var(--parch-dim);margin-bottom:16px;line-height:1.7;}
+.tikkun-body{font-size:.95em;color:var(--text);line-height:1.88;}
+.tikkun-body strong{color:var(--ivory-dim);}
+.tikkun-body em{color:var(--bok-lt);font-style:italic;}
+.suno-box{background:rgba(255,255,255,.022);border:1px solid rgba(255,255,255,.09);border-radius:10px;padding:24px 28px;margin:38px 0;}
+.suno-title{font-family:'Cormorant Garamond',serif;font-size:.74em;letter-spacing:.20em;text-transform:uppercase;color:var(--silver-dim);margin-bottom:14px;}
+.suno-field{font-family:'Cormorant Garamond',serif;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;color:var(--chag-lt);margin:18px 0 8px;opacity:.80;}
+.suno-body{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.88em;color:rgba(196,200,204,.62);line-height:1.75;}
+.suno-lyr{font-family:'Cormorant Garamond',serif;font-size:.84em;color:rgba(196,200,204,.55);line-height:1.85;white-space:pre-wrap;}
+.closing-box{background:linear-gradient(135deg,rgba(143,167,181,.10),rgba(167,132,98,.07),rgba(7,9,11,.92));border:3px solid rgba(143,167,181,.30);padding:40px;margin-top:70px;margin-bottom:40px;text-align:center;border-radius:14px;}
+.closing-he{font-family:'Frank Ruhl Libre',serif;font-size:1.5em;font-weight:900;color:var(--ivory);direction:rtl;margin-bottom:18px;text-shadow:0 0 40px var(--chag-glow);line-height:1.6;}
+.closing-de{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02em;color:var(--silver);margin-bottom:22px;line-height:1.85;}
+.closing-stats{font-family:'Frank Ruhl Libre',serif;font-size:.92em;color:var(--text);direction:rtl;line-height:2.2;text-align:right;max-width:820px;margin:0 auto;}
+.closing-stats strong{color:var(--chag-lt);}
+.footer{margin-top:80px;padding:44px 0;border-top:1px solid rgba(143,167,181,.14);text-align:center;color:var(--silver-dim);}
+.footer-he{font-family:'Frank Ruhl Libre',serif;font-size:1.1em;direction:rtl;color:var(--chag-lt);margin-bottom:20px;}
+.footer-chain{font-family:'Frank Ruhl Libre',serif;font-size:.95em;direction:rtl;color:var(--parch-dim);margin-bottom:24px;letter-spacing:.04em;line-height:1.9;}
+.footer p{font-size:.90em;line-height:1.9;max-width:920px;margin:0 auto 18px;}
+.footer-amen{font-family:'Frank Ruhl Libre',serif;font-size:1.22em;color:var(--chag-lt);direction:rtl;margin-top:24px;letter-spacing:.14em;text-shadow:0 0 30px var(--chag-glow);}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none !important;}}
+@media(max-width:760px){
+  .card-body{grid-template-columns:1fr;}
+  .col{border-right:none;border-bottom:1px solid rgba(255,255,255,.05);}
+  .col:last-child{border-bottom:none;}
+  .nav{flex-direction:column;align-items:stretch;}
+  .nav-sec{border-right:none;border-bottom:1px solid rgba(143,167,181,.08);}
+  .page-he{font-size:1.7em;}
+  .lyrics-block{grid-template-columns:1fr;}
+  .lyrics-de{border-left:none;padding-left:0;border-top:1px solid rgba(120,125,133,.14);padding-top:14px;margin-top:10px;}
+  .closing-he{font-size:1.2em;}
+  .wrap{padding:48px 22px 100px;}
+  .sec-div{gap:14px;padding:18px 20px;}
+  .sec-title-he{font-size:1.2em;}
+}</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-main">מִשְׁמְרוֹת הַמִּקְדָּשׁ · י״ב</div>
+    <div class="nav-logo-sub">Kohanim &amp; Leviim · Organisation · Karte 12 / 24</div>
+  </div>
+  <div class="nav-sec"><a href="#bikoret">בְּדִיקַת הַמְּקוֹרוֹת</a></div>
+  <div class="nav-sec"><a href="#karte">כַּרְטִיס י״ב</a></div>
+  <div class="nav-sec"><a href="#piyut">הַפִּיּוּט</a></div>
+  <div class="nav-sec"><a href="#tikkun">מַעֲשֵׂה הַתִּקּוּן</a></div>
+  <div class="nav-sec"><a href="#hearot">הוֹרָאוֹת בִּיצוּעַ</a></div>
+  <div class="nav-sec"><a href="#mekorot">מְקוֹרוֹת</a></div>
+</div>
+
+<div class="wrap">
+
+<div class="page-header">
+  <div class="eyebrow">מִשְׁמְרוֹת הַמִּקְדָּשׁ · שַׁעַר הַבְּגָדִים · תּוֹר ג׳ · כַּרְטִיס 12 / 24</div>
+  <div class="sefer-letter">יב</div>
+  <div class="page-he">בְּדִיקַת יִחוּס וּמוּמִין</div>
+  <div class="page-sub-he">חָכְמָה · מַקָּאם רָאסְט · יִחוּס · מוּם · לִשְׁכַּת הַגָּזִית · בֵּית דִּין · כְּשֵׁרוּת</div>
+  <div class="page-de">Chochmah — Prüfung von Abstammung und körperlicher Eignung · Lischkat HaGazit als Personalfilter</div>
+  <p class="page-desc">
+    <strong>שֶׁלֹּא נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן — dass sich kein Makel im Samen Aharons
+    gefunden hat.</strong> Drei Karten lang ging es um Ausrüstung: vier Gewänder, acht und vier,
+    sechsundneunzig Fächer. Diese Karte schließt Tor III mit der Frage, die vor allem anderen steht:
+    <em>wer darf sie überhaupt anlegen?</em>
+    <br><br>
+    <strong>Der Tempel kennt Credentialing.</strong> In der Lischkat HaGazit saß der Große
+    Gerichtshof und beurteilte die priesterliche Abstammung. Wer nicht zugelassen wurde, kleidete
+    sich in Schwarz und ging; wer als geeignet befunden wurde, kleidete sich in Weiß, trat ein und
+    diente mit seinen Brüdern, den Kohanim. Zugehörigkeit zur Familie allein ersetzt also nicht
+    jede Prüfung.
+    <br><br>
+    <strong>Drei Fragen, die nicht eine sind.</strong> Priesterliche Abstammung · körperliche
+    Dienstfähigkeit · rituelle Reinheit. Sie können sich überschneiden, sind aber nicht identisch
+    und werden auch nicht am selben Ort und nicht vom selben Gremium entschieden. Diese Karte
+    behandelt das als <em>Qualifikations- und Zulassungsprozess</em> — ohne Personen zu entwürdigen
+    und ohne über die Quelle hinaus medizinische Kategorien zu erfinden. Die Mum-Listen sind lang;
+    hier wird keine einzige aufgezählt.
+  </p>
+  <div class="meta-box">
+    <span class="meta-item">סְפִירָה · חָכְמָה</span>
+    <span class="meta-item">מַקָּאם רָאסְט</span>
+    <span class="meta-item">~66 BPM · Probenreferenz Assiya</span>
+    <span class="meta-item">Solo-Nylongitarre + Solostimme</span>
+    <span class="meta-item">Priorität: Eignung</span>
+    <span class="meta-item">Tikkun-Handlung: genau eine</span>
+    <span class="meta-item warn">Nay: NEIN</span>
+    <span class="meta-item warn">KEINE Zahl behaupten</span>
+    <span class="meta-item warn">Keine Mum-Liste</span>
+  </div>
+</div>
+
+<!-- ══ QUELLENPRÜFUNG ══ -->
+<div class="sec-div" id="bikoret">
+  <span class="sec-num">א</span>
+  <div class="sec-info">
+    <span class="sec-title-he">בְּדִיקַת הַמְּקוֹרוֹת — Quellenprüfung vor dem Lied</span>
+    <span class="sec-sub">Leitquelle und Raum bestätigt · die deutsche Übersetzung des Verbatim-Zitats in der Prompt-Vorlage ist falsch und wird korrigiert · die Rollengrenze erweist sich als Quellenbefund</span>
+  </div>
+</div>
+
+<div class="crit-box">
+  <div class="crit-title">כׇּל מָקוֹר נִבְדַּק לְחוּד</div>
+  <div class="crit-title-de">Leitquelle: Mischna Middot 5:4 · Rambam, Hilchot Bi'at HaMikdash. Die Mischna ist wörtlich bestätigt, einschließlich der Kammer. Eine Korrektur betrifft die Übersetzung, eine Präzisierung die Reichweite der Stelle.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bestätigt — Wortlaut, Stellenangabe und Kammer</span><strong>Mischna Middot 5:4.</strong>
+  <span class="crit-he">לִשְׁכַּת הַגָּזִית — שָׁם הָיְתָה סַנְהֶדְרִי גְדוֹלָה שֶׁל יִשְׂרָאֵל יוֹשֶׁבֶת וְדָנָה אֶת הַכְּהֻנָּה. וְכֹהֵן שֶׁנִּמְצָא בּוֹ פְּסוּל — לוֹבֵשׁ שְׁחוֹרִים וּמִתְעַטֵּף שְׁחוֹרִים וְיוֹצֵא וְהוֹלֵךְ לוֹ. וְשֶׁלֹּא נִמְצָא בּוֹ פְּסוּל — לוֹבֵשׁ לְבָנִים וּמִתְעַטֵּף לְבָנִים, נִכְנָס וּמְשַׁמֵּשׁ עִם אֶחָיו הַכֹּהֲנִים. וְיוֹם טוֹב הָיוּ עוֹשִׂים, שֶׁלֹּא נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן.</span>
+  Damit ist das <strong>Verbatim-Zitat zeichengenau belegt</strong>, und ebenso die <strong>Raumangabe</strong>:
+  die Fahrplanfrage <em>„ob Lischkat HaGasit oder ein anderer Raum"</em> ist eindeutig entschieden —
+  <strong>Middot trägt die Lischkat HaGasit ausdrücklich</strong>. Sie ist damit die einzige
+  Ortsangabe dieser Karte und wird im Piyut verwendet. Die Mischna schließt das Traktat Middot ab;
+  im gedruckten Talmudband steht sie auf Blatt 37b.</div>
+
+  <div class="crit-item"><span class="crit-flag f-corr">korrigiert — die Übersetzung der Prompt-Vorlage</span><strong>Der Satz spricht nicht von <em>ihm</em>, sondern von Aharons Samen insgesamt.</strong>
+  Die Vorlage übersetzt <em>„Es wurde kein Makel in seiner Zugehörigkeit zum Samen Aharons
+  gefunden."</em> Das ist grammatisch und sachlich nicht haltbar: <em>בְּזַרְעוֹ שֶׁל אַהֲרֹן</em>
+  heißt <strong>„im Samen Aharons"</strong> — das Possessivsuffix gehört zu <em>Aharon</em>, nicht
+  zum geprüften Kohen. Der Satz ist keine Feststellung über den Einzelnen, sondern der Grund für
+  einen <strong>Festtag</strong>: <em>וְיוֹם טוֹב הָיוּ עוֹשִׂים</em> — man beging einen Festtag
+  darüber, dass sich in der Nachkommenschaft Aharons <em>kein</em> Untauglicher gefunden hatte. Die
+  Prüfung endete also im Regelfall nicht mit einer Zurückweisung, sondern mit einer Feier. Der
+  Piyut singt beide Halbsätze zusammen, damit die Aussage nicht verkehrt herum ankommt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">bewusst nicht gesungen</span><strong>Die Segensformel der Mischna.</strong>
+  Die Mischna fährt fort: <em>וְכָךְ הָיוּ אוֹמְרִים: „בָּרוּךְ הַמָּקוֹם בָּרוּךְ הוּא, שֶׁלֹּא
+  נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן …"</em> Diese Formel enthält eine Gottesbezeichnung und
+  wird deshalb im gesungenen Text <strong>nicht</strong> verwendet — die Projektregel lässt im
+  Piyut keinen Gottesnamen zu. Der Piyut singt ausschließlich den Kausalsatz, der zugleich das
+  Verbatim-Zitat der Karte ist, sowie <em>וְיוֹם טוֹב הָיוּ עוֹשִׂין</em>. Die Auslassung ist
+  bewusst und wird hier benannt, nicht versteckt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Rollengrenze — als Quellenbefund, nicht als Setzung</span><strong>Jichus ≠ Mum: Middot 5:4 trägt nur das erste Verfahren.</strong>
+  Der Fahrplan sagt, es seien zwei Verfahren. Die Prüfung bestätigt das auf die schärfste denkbare
+  Weise: <strong>Middot 5:4 nennt die körperliche Eignung mit keinem Wort.</strong> Der Große
+  Gerichtshof in der Lischkat HaGasit <em>דָּן אֶת הַכְּהֻנָּה</em> — er beurteilt die
+  <em>Abstammung</em>. Die Mumim haben eine ganz andere Quellenlage: sie stehen in Hilchot Bi'at
+  HaMikdash und sind dort ein eigenes Rechtsgebiet mit eigenen Folgen; dass sie in derselben Kammer
+  von demselben Gremium entschieden worden wären, ist an dieser Stelle <strong>nicht belegt</strong>.
+  Der Piyut hält die Trennung deshalb streng: Beit Alef spielt in der Kammer und spricht nur von
+  Jichus; Beit Bet nennt die zweite Frage, ohne sie in dieselbe Kammer zu setzen.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">präzisiert — die Prüfung galt auch den Leviim</span><strong>Ein Paralleltext erweitert den Gegenstand.</strong>
+  Die Tosefta zu Chagigah formuliert dieselbe Szene mit einem Zusatz: dort sitzt man und prüft
+  <em>יַחְסֵי כְהֻנָּה וְיַחְסֵי לְוִיָּה</em> — die Abstammungsverhältnisse der Priesterschaft
+  <strong>und der Levitenschaft</strong>. Für dieses Projekt ist das bemerkenswert, weil es die
+  Prüfung als allgemeines Zulassungsverfahren des Tempelpersonals ausweist und nicht als reine
+  Kohen-Angelegenheit. <strong>Im Lied wird es dennoch nicht gesungen</strong>: die Projektregel
+  verlangt, Kohen- und Levi-Rollen nicht zu vermischen, und die Leviim haben in diesem Zyklus ein
+  eigenes Tor. Vermerkt, nicht vertont.</div>
+
+  <div class="crit-item"><span class="crit-flag f-warn">Stellenangabe ohne Nummer geführt</span><strong>Rambam, Hilchot Bi'at HaMikdash — Perakim, keine Halachot.</strong>
+  Der Prompt nennt <em>Bi'at HaMikdasch 6–8 (Mumim)</em>. Der Sachgehalt ist bestätigt: die
+  Mum-Systematik steht in diesen Kapiteln, und Kapitel 7 enthält nachweislich die Aufzählung der
+  einzelnen Mumim. <strong>Einzelne Halacha-Nummern werden nicht angegeben</strong>, weil für diese
+  Karte keine einzelne Halacha gebraucht wird und eine geratene Nummer gegen die Projektregel
+  verstieße. Geführt wird deshalb: <em>Hilchot Bi'at HaMikdash, Perakim 6–8</em>.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Zahlenprüfung — es wird keine Zahl behauptet</span><strong>Keine Mum-Zahl, keine Mum-Liste.</strong>
+  Der Fahrplan verbietet beides ausdrücklich, und der Piyut hält sich daran: <strong>kein einziger
+  Mum wird genannt</strong>, weder als Beispiel noch als Kategorie mit Namen. Die überlieferten
+  Gesamtzahlen der Mumim schwanken je nach Zählweise erheblich; deshalb steht auch keine Zahl in
+  der Quellenprüfung. Die einzige Zahl im gesungenen Text ist die <strong>Drei</strong> der drei
+  Prüffelder — und die ist keine Quellenangabe, sondern die Struktur der Tikkun-Handlung; sie wird
+  in der piyut-ref des Gescher ausdrücklich als solche markiert. Auch die Zusammensetzung des
+  Großen Gerichtshofs wird nicht beziffert: die Einundsiebzig gehören Karte 05 und werden hier
+  nicht wiederholt.</div>
+
+  <div class="crit-item"><span class="crit-flag f-ok">Raumprüfung</span><strong>Die Lischkat HaGasit ist belegt — und bleibt die einzige Ortsangabe.</strong>
+  Middot 5:4 trägt sie ausdrücklich als Sitz des Gerichtshofs. Verwendet wird ausschließlich der
+  <em>Name</em> und die <em>Funktion</em> — kein Maß, keine Lage, keine Tür, kein Grundriss und
+  nichts über ihre halachische Doppelstellung. Ebenfalls nicht übernommen: die anderen Kammern, die
+  dieselbe Mischna in ihrer Umgebung aufzählt.</div>
+</div>
+
+<!-- ══ FAHRPLAN-RÜCKBEZUG ══ -->
+<div class="sec-div" id="karte">
+  <span class="sec-num">ב</span>
+  <div class="sec-info">
+    <span class="sec-title-he">שַׁעַר הַבְּגָדִים — Tor III · der geprüfte Bestand der Fahrplankarte</span>
+    <span class="sec-sub">Tor III · Begadim — Kleidung, Ausgabe, Eignung und Dienstbereitschaft · vierte und letzte Karte des Tores · Jesod · Malchut · Keter · Chochmah</span>
+  </div>
+</div>
+
+<div class="song-card">
+  <div class="card-top">
+    <div class="card-num"><span class="card-sefira">יב</span>חָכְמָה</div>
+    <div class="card-titles">
+      <span class="card-title-he">בְּדִיקַת יִחוּס וּמוּמִין</span>
+      <span class="card-title-de">Prüfung von Abstammung und körperlicher Eignung · Lischkat HaGazit als Personalfilter</span>
+    </div>
+    <div class="card-priority"><span class="priority-badge">Eignung</span></div>
+  </div>
+  <div class="card-body">
+    <div class="col">
+      <div class="col-head">Halacha &amp; Quellenkern</div>
+      <p class="col-text">Mischna Middot beschreibt in der <strong>Lischkat HaGazit</strong> eine
+      institutionelle Prüfung der priesterlichen Eignung. Dort sitzt der Große Gerichtshof und
+      beurteilt priesterliche Abstammung. Wer für den Priesterdienst aufgrund der Prüfung nicht
+      zugelassen wird, verlässt den Dienstkreis; wer als geeignet befunden wird, tritt in weißer
+      Kleidung ein.
+      <br><br>Körperliche Mängel besitzen ebenfalls eigene halachische Folgen für die
+      Dienstfähigkeit — <strong>aber aus einer anderen Quelle</strong>: die Mumim-Systematik gehört
+      zu Hilchot Bi'at HaMikdash und wird hier nur als Organisationsschnittstelle geführt.
+      <br><br>Diese Karte behandelt das als Qualifikations- und Zulassungsprozess, <strong>ohne
+      Personen zu entwürdigen</strong> und ohne über die Quelle hinaus medizinische Kategorien zu
+      erfinden.</p>
+    </div>
+    <div class="col">
+      <div class="col-head">Organisation &amp; heutiger Tikkun</div>
+      <p class="col-text">Der Tempel kennt damit nicht nur Dienstpläne, sondern
+      <strong>Credentialing</strong>: Zugehörigkeit zur Familie allein ersetzt nicht jede Prüfung.
+      <br><br>Das Projekt trennt drei Fragen: <strong>priesterliche Abstammung, körperliche
+      Dienstfähigkeit und rituelle Reinheit</strong>. Sie können sich überschneiden, sind aber nicht
+      identisch — und sie haben unterschiedliche Quellen, unterschiedliche Verfahren und
+      unterschiedliche Folgen. Wer sie zu einem einzigen Wort wie „würdig" zusammenzieht, hat drei
+      Rechtsgebiete verloren.
+      <br><br>Damit schließt Tor III: erst die Ausrüstung (09–11), dann die Zulassung dessen, der
+      sie anlegt.
+      <br><br><strong>Tikkun-Handlung — genau eine:</strong> Notiere drei getrennte Prüffelder:
+      יִחוּס · מוּם · טָהֳרָה. Verbinde sie nicht zu einem einzigen Begriff.</p>
+      <div class="mitzva-tags">
+        <span class="mitzva-tag">יִחוּס</span><span class="mitzva-tag">מוּם</span>
+        <span class="mitzva-tag">לִשְׁכַּת הַגָּזִית</span><span class="mitzva-tag">בֵּית דִּין</span>
+        <span class="mitzva-tag">כְּשֵׁרוּת</span>
+      </div>
+    </div>
+    <div class="col">
+      <div class="col-head">סְפִירָה · מַקָּאם · תֶּמְפּוֹ</div>
+      <p class="col-text"><strong>חָכְמָה · רָאסְט</strong><br>
+      Chochmah ist der erste Schnitt — der Punkt, an dem aus einem Ganzen Unterscheidungen werden.
+      Genau das tut ein Zulassungsverfahren: es trennt, wo vorher nur „Priesterfamilie" stand. Rast
+      trägt das klar und aufrecht, ohne die gebeugte Sekunde des Saba.
+      <br><br><strong>Die Sefirah bestimmt den Maqam.</strong> Rast trägt in diesem Zyklus auch
+      Chochmah in Karte 02 (bei derselben Probenreferenz) und Tiferet in den Karten 06 und 23. Diese
+      Karte liegt in Lage und Tempo neben Karte 02; unterschieden wird über die Artikulation — dort
+      ein Dienstplan, hier eine <em>Entscheidung über Menschen</em>, und deshalb noch
+      zurückhaltender.
+      <br><br>Nicht dramatisch, nicht mitleidig, nicht triumphal: der Ton ist administrativ und
+      konkret. Das ist bei diesem Stoff eine Schutzmaßnahme.</p>
+      <span class="maqam-tag">Rast · ~66 BPM Probenreferenz · ein Raum, in dem entschieden wird, wer morgen antritt</span>
+    </div>
+  </div>
+  <div class="source-row">
+    <span class="source-tag">מָקוֹר</span>
+    <div>
+      <span class="source-he">מִשְׁנָה מִדּוֹת ה׳:ד׳ (מִדּוֹת ל״ז ע״ב) · תּוֹסֶפְתָּא חֲגִיגָה (יַחְסֵי כְהֻנָּה וְלְוִיָּה) · רמב״ם הלכות בִּיאַת הַמִּקְדָּשׁ, פְּרָקִים ו׳–ח׳ (מוּמִין)</span>
+      <span class="source-de">Mischna Middot 5:4 (Middot 37b) · Tosefta Chagigah (Abstammung von Kohanim und Leviim) · Rambam, Hilchot Bi'at HaMikdash, Perakim 6–8 (Mumim)</span>
+    </div>
+  </div>
+  <div class="verse-box">
+    <span class="verse-tag">כָּתוּב</span>
+    <span class="verse-he">מִשְׁנָה מִדּוֹת ה׳:ד׳ — „וְיוֹם טוֹב הָיוּ עוֹשִׂים, שֶׁלֹּא נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן"<br><span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.86em;color:#787d85;direction:ltr;display:block;margin-top:6px;">Und einen Festtag begingen sie darüber, dass sich kein Untauglicher im Samen Aharons gefunden hatte. — Der Satz spricht von Aharons Nachkommenschaft insgesamt, nicht vom geprüften Einzelnen; siehe Quellenprüfung.</span></span>
+  </div>
+</div>
+
+<!-- ══ DER PIYUT ══ -->
+<div class="sec-div" id="piyut">
+  <span class="sec-num">ג</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הַפִּיּוּט — שִׁבְעָה חֲלָקִים</span>
+    <span class="sec-sub">Original-Piyut · Petichah · Beit Alef · Beit Bet · Pizmon (3×) · Gescher · Si · Coda · Maqam Rast · Probenreferenz ~66 BPM · deutsche Übersetzung zeilenparallel</span>
+  </div>
+</div>
+
+<div class="chazarah-box">
+  <div class="chazarah-tag">פִּזְמוֹן · Der tragende Satz — dreimal, unverändert</div>
+  <div class="chazarah-he">שֶׁלֹּא נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן —<br>וְיוֹם טוֹב הָיוּ עוֹשִׂין בַּיּוֹם הַהוּא.</div>
+  <div class="chazarah-de">Dass sich kein Untauglicher im Samen Aharons gefunden hat — / und einen Festtag begingen sie an jenem Tag.
+  <br><br>Zeile 1 ist das <em>Verbatim-Zitat</em> aus Mischna Middot 5:4, zeichengenau. Zeile 2 gibt
+  die unmittelbar davorstehende Wendung derselben Mischna wieder — <em>וְיוֹם טוֹב הָיוּ
+  עוֹשִׂים</em> — und ist nötig, damit der Satz nicht als Urteil über einen Einzelnen missverstanden
+  wird: er ist der <strong>Grund für einen Festtag</strong>. Dreimal gesungen: nach Beit Alef, nach
+  Beit Bet und nach dem Si. Zäsur vor dem Gedankenstrich; auf <em>הַהוּא</em> ein ruhiger,
+  abgesetzter Schlusston — <strong>kein Jubel</strong>: der Festtag wird berichtet, nicht begangen.</div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">א · פְּתִיחָה — Petichah · ein Raum, in dem entschieden wird, wer morgen antritt</div>
+  <div class="section-label-de">[OPENING — Maqam Rast, solo nylon-string guitar, solo male voice, middle register, plain and restrained, unmeasured — a chamber where men sit; there is no altar there and no fire; one man stands before them and waits, and what they say will decide who stands tomorrow]</div>
+  <div class="perf-note">Gitarre allein zwei Takte, dann Stimme, mittlere Lage, <em>mp</em>. Rast
+  wird hier gerade und ungeschmückt genommen. <strong>Zeile 1 darf keine Spannung aufbauen</strong>
+  — die beiden Verneinungen sind Ortsangaben, keine Andeutung. Zeile 2 sehr ruhig; das Warten wird
+  nicht ausgekostet. Zeile 3 sachlich, ohne Drohung im Ton; auf <em>מָחָר</em> ein offener Ton,
+  dann Stille.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">בְּלִשְׁכָּה אַחַת יוֹשְׁבִים, וְאֵין שָׁם מִזְבֵּחַ וְאֵין אֵשׁ,</span>
+      <span class="line">וְאִישׁ עוֹמֵד לִפְנֵיהֶם וּמַמְתִּין,</span>
+      <span class="line">וּמַה שֶּׁיֹּאמְרוּ — יִקְבַּע אִם יַעֲמֹד לָעֲבוֹד מָחָר.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">In einer Kammer sitzen Männer; dort gibt es weder Altar noch Feuer.</span>
+      <span class="line">Ein Mann steht vor ihnen und wartet.</span>
+      <span class="line">Was sie entscheiden, wird bestimmen, ob er morgen zum Dienst antreten kann.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original, kein Zitat.</strong> Das Bild folgt dem Vorschlag
+    der Fahrplankarte (ein Sitzungsraum, in dem entschieden wird, wer morgen antritt). Sachlich
+    gedeckt durch Middot 5:4: dort <em>sitzt</em> der Gerichtshof und <em>beurteilt die
+    Priesterschaft</em>.
+    <br><strong>Zur Raumregel:</strong> die Kammer wird hier bewusst noch <em>nicht benannt</em> —
+    der Name fällt erst in Abschnitt II, weil die Petichah nichts erklären soll. Die beiden
+    Verneinungen in Zeile 1 sind zugleich die Korbanot-Abgrenzung im gesungenen Text: an diesem Ort
+    wird verwaltet, nicht dargebracht.
+    <br>Die Petichah nennt weder <em>Jichus</em> noch <em>Mum</em> noch ein Urteil und spricht nicht
+    über den Wartenden, sondern über das Verfahren.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ב · בֵּית א — Beit Alef · was organisatorisch tatsächlich geschieht</div>
+  <div class="section-label-de">[VERSE I — Mishnah Middot 5:4 — in the Chamber of Hewn Stone the great court sat and judged the priesthood; a priest in whom a disqualification was found dressed in black and went out, and one in whom none was found dressed in white, entered and served with his brothers the priests, mf, plainly narrated]</div>
+  <div class="perf-note">Vier Zeilen im Grundpuls, <em>mf</em>, ohne Rubato — hier wird eine Mischna
+  referiert. <strong>Zeilen 2 und 3 sind ein Paar und müssen exakt gleich behandelt werden:</strong>
+  gleiche Länge, gleiche Lautstärke, gleiche Phrasierung. Wer die schwarze Zeile schwerer singt als
+  die weiße, hat ein Urteil gefällt, das der Text nicht fällt. Kein Absinken der Linie auf
+  <em>וְהוֹלֵךְ לוֹ</em>. Auf <em>הַכֹּהֲנִים</em> ein offener Halteton, dann der Pizmon.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">בְּלִשְׁכַּת הַגָּזִית יָשְׁבָה סַנְהֶדְרִי גְדוֹלָה וְדָנָה אֶת הַכְּהֻנָּה,</span>
+      <span class="line">כֹּהֵן שֶׁנִּמְצָא בּוֹ פְּסוּל — לוֹבֵשׁ שְׁחוֹרִים וְיוֹצֵא וְהוֹלֵךְ לוֹ,</span>
+      <span class="line">וְשֶׁלֹּא נִמְצָא בּוֹ פְּסוּל — לוֹבֵשׁ לְבָנִים וְנִכְנָס,</span>
+      <span class="line">וּמְשַׁמֵּשׁ עִם אֶחָיו הַכֹּהֲנִים.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">In der Lischkat HaGasit saß der Große Gerichtshof und beurteilte die Priesterschaft,</span>
+      <span class="line">ein Kohen, in dem ein Makel gefunden wurde — kleidet sich in Schwarz und geht hinaus,</span>
+      <span class="line">und in dem keiner gefunden wurde — kleidet sich in Weiß und tritt ein,</span>
+      <span class="line">und dient mit seinen Brüdern, den Kohanim.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Mischna Middot 5:4 — nahezu wörtlich.</strong> Anpassungen,
+    jede genannt: <em>שָׁם הָיְתָה … יוֹשֶׁבֶת</em> ist in Zeile 1 zu <em>יָשְׁבָה</em>
+    zusammengezogen · das doppelte <em>וּמִתְעַטֵּף שְׁחוֹרִים</em> beziehungsweise
+    <em>וּמִתְעַטֵּף לְבָנִים</em> ist ausgelassen, weil die Wiederholung im Gesang die beiden
+    Zeilen unterschiedlich lang gemacht hätte — und ihre <em>gleiche Länge</em> ist hier die
+    inhaltliche Aussage. Kein Sinnwechsel, keine Verschärfung.
+    <br><strong>Zur Raumangabe:</strong> <em>לִשְׁכַּת הַגָּזִית</em> ist die einzige Ortsangabe
+    dieses Liedes und ausdrücklich zugelassen, weil Middot sie an genau dieser Stelle trägt. Keine
+    Maße, keine Lage, keine weiteren Kammern.
+    <br><strong>Zur Reichweite:</strong> die Mischna spricht hier ausschließlich von der
+    <em>Abstammung</em> — <em>וְדָנָה אֶת הַכְּהֻנָּה</em>. Körperliche Eignung kommt in dieser
+    Strophe deshalb nicht vor; sie ist Gegenstand von Beit Bet und hat eine andere Quelle.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ג · בֵּית ב — Beit Bet · drei Fragen, und keine ersetzt die andere</div>
+  <div class="section-label-de">[VERSE II — the boundary — two examinations, and they are not one: this one asks where he comes from, that one asks what is in his body; and there is a third that asks whether he is pure today, mp, evenly spoken, no list of blemishes]</div>
+  <div class="perf-note">Register eine Spur tiefer, <em>mp</em> — dieser Abschnitt zieht die Grenze
+  der Karte und wird nicht lauter, sondern genauer. <strong>Zeile 2 ist zweiteilig und streng
+  symmetrisch</strong>: beide Hälften gleich lang, gleich laut, mit einer Zäsur dazwischen. Zeile 3
+  hängt sich ohne Steigerung an. Zeile 4 wird ganz trocken gesungen — sie ist die Aussage der
+  Karte und darf nicht wie eine Mahnung klingen. Danach der Pizmon zum zweiten Mal, <em>mf</em>,
+  unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">שְׁנֵי תְּחֻמִים בִּכְשֵׁרוּת הַכֹּהֵן, וְעוֹד מַצָּב אֶחָד לַיּוֹם:</span>
+      <span class="line">הָאֶחָד הַיִּחוּס, וְהָאַחֵר הַמּוּם,</span>
+      <span class="line">וְהַשְּׁלִישִׁי הוּא טֹהֳרָה — אִם רָאוּי הוּא לַעֲבוֹד הַיּוֹם;</span>
+      <span class="line">וְאֵין שֵׁם אֶחָד לִשְׁלָשְׁתָּם.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Zwei Bereiche betreffen die Eignung des Kohen, und daneben gibt es einen weiteren Zustand für den jeweiligen Tag:</span>
+      <span class="line">der eine ist die Abstammung, der andere der körperliche Makel;</span>
+      <span class="line">der dritte ist die rituelle Reinheit — ob er heute zum Dienst geeignet ist.</span>
+      <span class="line">Diese drei Dinge dürfen nicht unter einem einzigen Begriff zusammengezogen werden.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original — die Rollengrenze der Karte, ohne Belehrung.</strong>
+    Sachlich gedeckt durch die Quellenlage selbst: <em>Jichus</em> steht in Middot 5:4 und wird dort
+    vom Großen Gerichtshof entschieden; <em>Mum</em> steht in Hilchot Bi'at HaMikdash, Perakim 6–8
+    und ist ein eigenes Rechtsgebiet; <em>Taharah</em> ist ein drittes. Der Piyut behauptet
+    <strong>nicht</strong>, dass alle drei in derselben Kammer entschieden wurden — er sagt nur,
+    dass es drei verschiedene Fragen sind.
+    <br><strong>Keine Mum-Liste, keine Zahl:</strong> Zeile 2 formuliert die zweite Prüfung
+    ausschließlich als <em>Frage</em> — <em>מַה בְּגוּפוֹ</em> — und nennt keinen einzigen Mum,
+    keine Kategorie und keine Zahl. Das ist die ausdrückliche Vorgabe der Karte und zugleich eine
+    Frage des Anstands: über die Körper von Menschen wird hier nicht inventarisiert.
+    <br><em>שְׁתֵּי בְּדִיקוֹת</em> und <em>שְׁלִישִׁית</em> zählen Verfahren, nicht Quellen;
+    die Struktur folgt der Tikkun-Handlung der Fahrplankarte.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ד · פִּזְמוֹן — Pizmon · dreimal, unverändert</div>
+  <div class="section-label-de">[REFRAIN ×3 — Mishnah Middot 5:4, verbatim — that no disqualification was found in the seed of Aharon; and they kept a festive day on that day, mf, same each time, no build, reported not celebrated]</div>
+  <div class="perf-note">Der Pizmon steht nach Beit Alef, nach Beit Bet und nach dem Si — dreimal,
+  jedes Mal identisch, <em>mf</em>. Zäsur vor dem Gedankenstrich. <strong>Die entscheidende
+  Anweisung:</strong> <em>יוֹם טוֹב</em> wird <em>berichtet</em>, nicht begangen — kein Aufhellen,
+  kein Crescendo, kein Vibrato. Zweite Zeile eine Spur ruhiger als die erste; auf <em>הַהוּא</em>
+  ein abgesetzter Ton. Kein Melisma.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">שֶׁלֹּא נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן —</span>
+      <span class="line">וְיוֹם טוֹב הָיוּ עוֹשִׂין בַּיּוֹם הַהוּא.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Dass sich kein Untauglicher im Samen Aharons gefunden hat —</span>
+      <span class="line">und einen Festtag begingen sie an jenem Tag.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Zeile 1: Verbatim-Zitat, Mischna Middot 5:4</strong> —
+    zeichengenau, kein Wort geändert. <strong>Zeile 2</strong> gibt die unmittelbar vorangehende
+    Wendung derselben Mischna wieder (<em>וְיוֹם טוֹב הָיוּ עוֹשִׂים</em>); ergänzt ist nur
+    <em>בַּיּוֹם הַהוּא</em> als Atem- und Schlusswendung.
+    <br><strong>Warum Zeile 2 nicht fehlen darf:</strong> allein gesungen klingt der Kausalsatz wie
+    ein Urteil über den Wartenden aus der Petichah. In der Mischna ist er das Gegenteil — der Grund
+    für einen Festtag über die Nachkommenschaft Aharons als ganze. Die Prompt-Vorlage übersetzt ihn
+    an dieser Stelle falsch; siehe Quellenprüfung.
+    <br><strong>Bewusst ausgespart:</strong> die anschließende Segensformel der Mischna, weil sie
+    eine Gottesbezeichnung enthält und der gesungene Text in diesem Projekt keinen Gottesnamen
+    führt.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ה · גֶּשֶׁר — Gescher · מָה נַעֲשֶׂה עַכְשָׁו</div>
+  <div class="section-label-de">[VERSE III — the bridge — write three separate fields on one page: lineage, blemish, purity; and do not join them into a single word, mp, slower, the three names attacked separately]</div>
+  <div class="perf-note">Tempo eine Spur zurück, <em>mp</em>. Zeile 1 ist eine echte Frage —
+  steigende Wendung auf <em>בֵּית דִּין</em>, dann Pause. <strong>Zeile 3 sind drei einzelne
+  Anschläge</strong>: gleiche Länge, gleiches Gewicht, deutlich getrennt, kein Legato und keine
+  Steigerung zum dritten hin — die Trennung <em>ist</em> die Handlung. Zeile 4 ruhig und knapp; auf
+  <em>אֶחָד</em> ein abgesetzter Ton.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">מָה נַעֲשֶׂה עַכְשָׁו, וְאֵין לִשְׁכָּה וְאֵין בֵּית דִּין?</span>
+      <span class="line">נִכְתֹּב שְׁלֹשָׁה שָׂדוֹת נִפְרָדִים בְּדַף אֶחָד:</span>
+      <span class="line">יִחוּס · מוּם · טָהֳרָה,</span>
+      <span class="line">וְלֹא נְחַבֵּר אוֹתָם לְמֻשָּׂג אֶחָד.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Was tun wir jetzt, da es keine Kammer gibt und kein Gericht?</span>
+      <span class="line">Wir schreiben drei getrennte Felder auf ein Blatt:</span>
+      <span class="line">Jichus · Mum · Taharah,</span>
+      <span class="line">und wir verbinden sie nicht zu einem einzigen Begriff.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Genau eine Tikkun-Handlung, wörtlich aus der
+    Fahrplankarte:</strong> drei getrennte Prüffelder notieren — <em>יִחוּס · מוּם · טָהֳרָה</em> —
+    und sie nicht zu einem einzigen Begriff verbinden. Es ist eine <strong>Lern- und
+    Ordnungshandlung</strong>, keine simulierte Tempel-Avodah: es wird geschrieben, und niemand
+    wird geprüft.
+    <br><strong>Zur Zahl drei:</strong> sie zählt die <em>Felder dieser Übung</em> und ist keine
+    Quellenangabe. Die Karte verbietet ausdrücklich, Zahlen zu behaupten — deshalb kommt im ganzen
+    Lied keine andere Zahl vor, insbesondere keine Zahl von Mumim und keine Zusammensetzung des
+    Gerichtshofs.
+    <br>Zeile 4 ist die Handlung selbst: nicht das Schreiben, sondern das Nichtverbinden. Ein
+    Sammelwort wie <em>würdig</em> oder <em>tauglich</em> wäre genau der Fehler, den die drei Felder
+    verhindern sollen.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ו · שִׂיא — Si · Organisation wird Verantwortung</div>
+  <div class="section-label-de">[VERSE IV — first person, restrained — when I say "he is fit" or "he is unfit" I have mixed three questions into one word, and a person is not one word, mf, not pious and not sentimental]</div>
+  <div class="perf-note">Wechsel in die erste Person, <em>mf</em>, wieder im Grundpuls. <strong>Der
+  heikelste Abschnitt der Karte:</strong> er handelt davon, wie man über Menschen redet, und darf
+  deshalb weder mitleidig noch moralisch klingen. Zeile 1 enthält zwei Zitate der eigenen Rede und
+  wird <em>gesprochen</em>, beide Hälften gleich. Zeile 3 ist sehr kurz und bekommt trotzdem keinen
+  Nachdruck. Zeile 4 sachlich; auf <em>בְּדִיּוּק</em> beim zweiten Mal ein abgesetzter Ton. Danach
+  der Pizmon zum dritten und letzten Mal, <em>mf</em>, unverändert.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וַאֲנִי, כְּשֶׁאֲנִי אוֹמֵר „הוּא כָּשֵׁר" אוֹ „הוּא פָּסוּל",</span>
+      <span class="line">אֲנִי מְעָרֵב שָׁלֹשׁ שְׁאֵלוֹת בְּמִלָּה אַחַת,</span>
+      <span class="line">וְאָדָם אֵינוֹ מִלָּה אַחַת;</span>
+      <span class="line">עַל כֵּן אֶשְׁאַל בְּדִיּוּק, וְאָשִׁיב בְּדִיּוּק.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und ich, wenn ich sage „er ist tauglich" oder „er ist untauglich",</span>
+      <span class="line">vermische ich drei Fragen in einem einzigen Wort,</span>
+      <span class="line">und ein Mensch ist kein einziges Wort;</span>
+      <span class="line">darum frage ich genau, und antworte ich genau.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original.</strong> Der Abschnitt zieht die Konsequenz aus der
+    Rollengrenze, ohne eine Halacha zu behaupten: wenn drei Prüfungen drei verschiedene Fragen
+    stellen, dann ist jedes Sammelurteil eine Ungenauigkeit — und bei einem Verfahren, das über
+    Menschen entscheidet, ist Ungenauigkeit kein kleiner Fehler.
+    <br><em>כָּשֵׁר</em> und <em>פָּסוּל</em> stehen ausdrücklich als <strong>Zitate der eigenen
+    Rede</strong> in Anführungszeichen und nicht als Urteil des Liedes. <em>פָּסוּל</em> ist der
+    Begriff der Mischna und wird deshalb nicht vermieden, aber auch nicht auf einen Menschen
+    angewandt.
+    <br><strong>Kein Gottesname</strong>, kein Zukunftsbezug, keine Maschiach-Nennung, kein
+    Eigenname, keine Mum-Nennung. Nicht fromm und nicht sentimental: der Abschnitt endet bei einer
+    Sprachregel, nicht bei einem Gefühl.</div>
+  </div>
+</div>
+
+<div class="section-block">
+  <div class="section-label">ז · קוֹדָה — Coda · Übergabe an Karte 13 und Abschluss von Tor III</div>
+  <div class="section-label-de">[CLOSING — five words, spoken almost, one attack and silence — and now, from the examination, to the song]</div>
+  <div class="perf-note">Fünf Wörter. Gitarre setzt aus; die Zeile steht allein. Kein Ritardando —
+  aber der letzte Ton auf <em>הַשִּׁיר</em> darf zur Finalis geführt werden: diese Karte schließt
+  Tor III ab. Danach mindestens drei Sekunden Stille. Die Coda öffnet Tor IV: von der Zulassung des
+  Einzelnen zum Chor auf dem Duchan.</div>
+  <div class="lyrics-block">
+    <div class="lyrics-he">
+      <span class="line">וְעַכְשָׁו מִן הַבְּדִיקָה — אֶל הַשִּׁיר.</span>
+    </div>
+    <div class="lyrics-de">
+      <span class="line">Und jetzt: von der Prüfung — zum Gesang.</span>
+    </div>
+  </div>
+  <div class="piyut-ref">
+    <span class="piyut-ref-tag">מְקוֹר</span>
+    <div class="piyut-ref-body"><strong>Original, fünf Wörter, reicht an Karte 13
+    weiter</strong> (שִׁירַת הַלְוִיִּם עַל הַדּוּכָן · Bina · Maqam Bayat) und schließt zugleich
+    Tor III ab. Die Coda <strong>greift dem nicht vor</strong>: sie nennt weder Leviim noch Duchan
+    noch eine Mindestbesetzung. <em>Nebenbefund aus der Quellenprüfung:</em> ein Paralleltext der
+    Tosefta erstreckt die Abstammungsprüfung ausdrücklich auch auf die Leviim — die Übergabe ist
+    also sachlich enger, als sie klingt; im Lied wird das nicht ausgesprochen, weil Kohen- und
+    Levi-Rollen in diesem Projekt nicht in derselben Zeile stehen.</div>
+  </div>
+</div>
+
+<!-- ══ TIKKUN ══ -->
+<div class="sec-div" id="tikkun">
+  <span class="sec-num">ד</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מַעֲשֵׂה הַתִּקּוּן — genau eine Handlung</span>
+    <span class="sec-sub">Lern- und Ordnungshandlung · ausführbar, mit Verb und Objekt · keine simulierte Prüfung, keine Beurteilung von Menschen</span>
+  </div>
+</div>
+
+<div class="tikkun-box">
+  <div class="tikkun-title-he">שְׁלֹשָׁה שָׂדוֹת נִפְרָדִים — וְלֹא לְחַבְּרָם לְמֻשָּׂג אֶחָד</div>
+  <div class="tikkun-title-de">Notiere drei getrennte Prüffelder: יִחוּס · מוּם · טָהֳרָה. Verbinde sie nicht zu einem einzigen Begriff</div>
+  <div class="tikkun-src">מִשְׁנָה מִדּוֹת ה׳:ד׳ · רמב״ם הלכות בִּיאַת הַמִּקְדָּשׁ, פְּרָקִים ו׳–ח׳</div>
+  <div class="tikkun-body">
+    <strong>Die Handlung, in drei Schritten:</strong>
+    <br>
+    <strong>1 · Drei Felder, ein Blatt.</strong> Nebeneinander: <em>Jichus</em> · <em>Mum</em> ·
+    <em>Taharah</em>. Nebeneinander und nicht untereinander — untereinander entstünde eine
+    Rangfolge, und die gibt es hier nicht.
+    <br>
+    <strong>2 · Unter jedes Feld genau eine Zeile: die Frage.</strong> <em>Woher kommt er?</em> —
+    <em>Was ist an seinem Körper?</em> — <em>Ist er heute rein?</em> Nur die Frage. Keine Antwort,
+    keine Kriterien, keine Liste. Wer unter <em>Mum</em> anfängt aufzuzählen, hat die Karte
+    verlassen.
+    <br>
+    <strong>3 · Zwischen die Felder eine Linie ziehen.</strong> Das ist der eigentliche Tikkun. Die
+    drei Fragen haben verschiedene Quellen, verschiedene Verfahren und verschiedene Folgen; die
+    Linie hält fest, dass sie sich überschneiden <em>können</em>, ohne dasselbe zu sein.
+    <br><br>
+    <strong>Warum genau diese Handlung:</strong> Middot 5:4 zeigt eine Institution, die eine sehr
+    eng begrenzte Frage stellt — <em>die Priesterschaft beurteilen</em>, also die Abstammung. Alles
+    andere steht anderswo. Wer die drei Fragen nebeneinander schreibt, sieht sofort, wie viel ein
+    einziges Sammelwort verdecken würde, und wie leicht aus einem Verfahren ein Urteil über einen
+    Menschen wird.
+    <br><br>
+    <strong>Was der Tikkun nicht ist:</strong> keine Prüfung irgendeiner Person, keine Anwendung auf
+    heutige Kohanim, keine Sammlung von Mumim, keine Abstammungsrecherche und keine Aussage darüber,
+    wer heute wozu berechtigt wäre. Es ist eine Lernhandlung an drei Wörtern — und sie bleibt es.
+  </div>
+</div>
+
+<!-- ══ AUFFÜHRUNGSHINWEISE ══ -->
+<div class="sec-div" id="hearot">
+  <span class="sec-num">ה</span>
+  <div class="sec-info">
+    <span class="sec-title-he">הוֹרָאוֹת בִּיצוּעַ — Aufführungshinweise</span>
+    <span class="sec-sub">Tempo · Maqam · Register · Vokalführung · und was in diesem Lied nicht vorkommt</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">חָכְמָה בְּרָאסְט — הַחִתּוּךְ שֶׁנּוֹגֵעַ בִּבְנֵי אָדָם</div>
+  <div class="info-title-de">Chochmah in Rast — der Schnitt, der Menschen betrifft</div>
+  <div class="info-body">
+    <strong>Tempo.</strong> Probenreferenz ~66 BPM, aber <em>rubato</em>: ein deutlicher,
+    ungemessener Puls ohne Taktschlag, weil es kein Schlaginstrument gibt. Die einzige
+    Tempoänderung ist der Rückgang im Gescher.<br><br>
+    <strong>Die zentrale Warnung.</strong> Dieser Stoff kippt in zwei Richtungen. Nach der einen
+    wird er <em>mitleidig</em> — die schwarze Zeile schwerer als die weiße, ein Absinken auf
+    <em>וְהוֹלֵךְ לוֹ</em>. Nach der anderen wird er <em>triumphal</em> — ein Aufhellen auf
+    <em>יוֹם טוֹב</em>. Beides ist untersagt: die beiden Zeilen in Beit Alef sind exakt gleich zu
+    behandeln, und der Festtag im Pizmon wird berichtet, nicht begangen.
+    <br><br>
+    <strong>Register.</strong> Mittlere Lage durchgehend, in Beit Bet eine Spur tiefer. Kein
+    Aufstieg in die hohe Lage, auch nicht im Si.
+    <br><br>
+    <strong>Vokalführung.</strong> Haltetöne nur auf offenen Vokalen an Phrasenenden:
+    <em>מָחָר</em>, <em>הַכֹּהֲנִים</em>, <em>הַהוּא</em>. In der Aufzählung des Gescher
+    <strong>keine Haltetöne und keine Ornamente</strong>: drei Wörter, drei Anschläge. Keine
+    Melismen.
+    <br><br>
+    <strong>Dynamik.</strong> <em>mp</em> in der Petichah · <em>mf</em> in Beit Alef und im
+    Pizmon · <em>mp</em> in Beit Bet und im Gescher · <em>mf</em> im Si · die Coda gesprochen-nah.
+    <strong>Keine Steigerung</strong> über das Stück hinweg.<br></div>
+</div>
+
+<!-- ══ QUELLENAPPARAT ══ -->
+<div class="sec-div" id="mekorot">
+  <span class="sec-num">ו</span>
+  <div class="sec-info">
+    <span class="sec-title-he">מְקוֹרוֹת — Quellenapparat</span>
+    <span class="sec-sub">Alle im Lied und in der Seite verwendeten Stellen, in der Reihenfolge ihrer Verbindlichkeit</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <div class="info-title">מְקוֹרוֹת הַכַּרְטִיס</div>
+  <div class="info-title-de">Quellen dieser Karte</div>
+  <div class="info-body">
+    <strong>Leitquelle.</strong> Mischna Middot 5:4 — die Schlussmischna des Traktats; im gedruckten
+    Talmudband Blatt 37b. Sie trägt die Petichah, Beit Alef, das Verbatim-Zitat, beide Zeilen des
+    Pizmon und die Raumangabe. Wortlaut und Stellenangabe geprüft und bestätigt.
+    <br><br>
+    <strong>Rambam.</strong> Hilchot Bi'at HaMikdash, <strong>Perakim 6–8</strong> — die
+    Mumim-Systematik. Trägt die zweite Frage in Beit Bet, <strong>ohne Halacha-Nummern und ohne eine
+    einzige Aufzählung</strong>. Für diese Karte ist ausschließlich relevant, <em>dass</em> es ein
+    eigenes Rechtsgebiet mit eigener Quelle ist — nicht, was darin steht.
+    <br><br>
+    <strong>Paralleltext, vermerkt aber nicht vertont.</strong> Tosefta zu Chagigah — dieselbe Szene
+    in der Lischkat HaGasit, dort ausdrücklich <em>יַחְסֵי כְהֻנָּה וְיַחְסֵי לְוִיָּה</em>, also
+    auch die Abstammung der Leviim. Genannt, weil es die Reichweite des Verfahrens zeigt; nicht
+    gesungen, weil Kohen- und Levi-Rollen in diesem Projekt getrennt geführt werden.
+    <br><br>
+    <strong>Bewusst ausgespart.</strong> Die Segensformel der Mischna (<em>בָּרוּךְ … שֶׁלֹּא נִמְצָא
+    פְסוּל …</em>) — sie enthält eine Gottesbezeichnung und darf nach der Projektregel nicht in den
+    gesungenen Text · die weiteren Kammern, die dieselbe Mischna in ihrer Umgebung aufzählt · die
+    Erörterungen zur halachischen Doppelstellung der Lischkat HaGasit · die Frage, bei welcher
+    Gelegenheit im Leben eines Kohen die Prüfung stattfand, zu der die Quellen unterschiedliche
+    Angaben machen.
+    <br><br>
+    <strong>Projektinterne Bezüge.</strong> Karte 05 (der Große Gerichtshof als Instanz — dort die
+    Einundsiebzig, hier nicht wiederholt) · Karte 08 (die Lischkat HaGasit als Ort des Pajs — derselbe
+    Raum, eine andere Funktion) · Karten 09 bis 11 (die Ausrüstung, deren Träger hier zugelassen
+    wird) · Karte 13 (Beginn des Levitentores).
+    <br><br>
+    <strong>Nicht verwendet und deshalb auch nicht zitiert:</strong> keine kabbalistische Deutung
+    von Abstammung oder Makel · keine Rashash-, Ramchal- oder Ben-Isch-Chai-Stelle, weil für diese
+    Karte keine gelesen wurde · keine genealogische Literatur und keine Aussage über heutige
+    Kohanim.</div></div>
+
+<div class="closing-box">
+  <div class="closing-he">וְיוֹם טוֹב הָיוּ עוֹשִׂין — שֶׁלֹּא נִמְצָא פְסוּל בְּזַרְעוֹ שֶׁל אַהֲרֹן</div>
+  <div class="closing-de">Karte 12 von vierundzwanzig · Abschluss von Tor III. Vor dem Dienst steht
+  eine Prüfung — und sie ist nicht eine, sondern drei: woher er kommt, was an seinem Körper ist, ob
+  er heute rein ist. Drei Fragen, drei Quellen, drei Verfahren. Und ein Mensch ist kein einziges
+  Wort.</div>
+  <div class="closing-stats">
+    <strong>חָכְמָה</strong> · מַקָּאם <strong>רָאסְט</strong> · ‎~66 BPM · אִרְגּוּן, לֹא קׇרְבָּן · תִּקּוּן: <strong>מַעֲשֵׂה סֵדֶר</strong><br>
+    שִׁבְעָה חֲלָקִים · פִּזְמוֹן שָׁלֹשׁ פְּעָמִים · בְּלִי הַגְבָּרָה<br>
+    לִשְׁכַּת הַגָּזִית · סַנְהֶדְרִי גְדוֹלָה · וְדָנָה אֶת הַכְּהֻנָּה<br>
+    יִחוּס · מוּם · טָהֳרָה — שְׁלֹשָׁה שָׂדוֹת נִפְרָדִים · בְּלִי רְשִׁימַת מוּמִין<br>
+    גִּיטָרָה יְחִידָה · קוֹל גֶּבֶר יְחִידִי · בְּלִי תֻּפִּים · בְּלִי מַקְהֵלָה
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-he">מִשְׁמְרוֹת הַמִּקְדָּשׁ · כֹּהֲנִים וּלְוִיִּם · שַׁעַר הַבְּגָדִים · כַּרְטִיס י״ב</div>
+  <div class="footer-chain">יְסוֹד · מַלְכוּת · כֶּתֶר · חָכְמָה — אַרְבַּעַת שַׁעֲרֵי הַבְּגָדִים · סִיּוּם תּוֹר ג׳</div>
+  <p>
+    Quellen: Mischna Middot 5:4 (Middot 37b) · Tosefta zu Chagigah · Rambam, Hilchot Bi'at
+    HaMikdash, Perakim 6–8.
+    Verbatim-Zitat zeichengenau. Die deutsche Übersetzung der Prompt-Vorlage
+    („in seiner Zugehörigkeit zum Samen Aharons") ist grammatisch und sachlich unzutreffend und in
+    der Quellenprüfung korrigiert; der Satz spricht von Aharons Nachkommenschaft insgesamt und ist
+    der Grund für einen Festtag. Die Segensformel der Mischna ist bewusst ausgespart. Alle Kürzungen
+    und Auslassungen stehen in den piyut-ref-Boxen der betroffenen Abschnitte.
+  </p>
+  <p>
+    Sephardische Quellenhierarchie · Jerusalem / Raschasch-Rahmen als heutiger Tikkun-Rahmen, nicht
+    als historische Dienstordnung · die antike Tempelorganisation folgt Tanach, Mischna, Bavli und
+    Rambam · Sefirah bestimmt den Maqam (Chochmah → Rast) · genau eine Tikkun-Handlung ·
+    Jichus, Mum und Taharah getrennt geführt · keine Mum-Liste und keine Zahl behauptet ·
+    Lischkat HaGasit als einzige Raumangabe, weil Middot sie trägt · Korban-Mechanik nicht
+    dupliziert · Tor-Angabe gegenüber der Prompt-Vorlage korrigiert (Tor III) · Stand August 2026.
+  </p>
+  <div class="footer-amen">אָמֵן · יִבָּנֶה הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ · יָבוֹא מָשִׁיחַ בֶּן דָּוִד · אָמֵן</div>
+</div>
+
+</div>
+
+
+</body></html>
